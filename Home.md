@@ -4,6 +4,6 @@
 
 **Current Pages and their Completion:**
 * [Player Mutations](https://github.com/TheBlueTemplar/Path_Of_The_Vattghern_Public/wiki/Player-Mutations)✅
-
+* [Credits](https://github.com/TheBlueTemplar/Path_Of_The_Vattghern_Public/wiki/z_Credits)🚧
 
 *Feel free to contribute in any way that you want here, by opening a request and editing this document*
