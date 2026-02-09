@@ -3,7 +3,7 @@
 *Currently WIP, i've added a page about all the Player Mutations, largely thanks to help from another user (credits below)
 
 **Current Pages and their Completion:**
-* [Player Mutations](https://github.com/TheBlueTemplar/Path_Of_The_Vattghern_Public/wiki/Player-Mutations)✅
+* [Player Mutations](https://github.com/TheBlueTemplar/Path_Of_The_Vattghern_Public/wiki/01_Player-Mutations)✅
 * [Credits](https://github.com/TheBlueTemplar/Path_Of_The_Vattghern_Public/wiki/z_Credits)🚧
 
 *Feel free to contribute in any way that you want here, by opening a request and editing this document*
