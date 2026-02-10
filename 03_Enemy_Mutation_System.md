@@ -19,6 +19,8 @@
   * Similarly, people of the south cant have the unhold mutations
   * In general, the mutation groups are divided into (All, South, North), and also the following groups: (Melee, Ranged, Swarm, Tank) Depending on enemy type, and what would most benefit them. (so group examples can be TankNorth, or RangedSouth etc.)
   * Beasts are an exception on this rule, as the mutation groups for each beast kind are tailored specifically for them. Of course, beasts cannot have their own mutation (no alps with alp mutation)
+ <img width="175" height="175" alt="Screenshot_255" src="https://github.com/user-attachments/assets/9b86145d-c2fc-4641-958c-9a565738d1f1" />
+ 
 -----
 ### Appearance of Enemy Mutations
 * The appearance of enemy mutations depends on multiple different factors, like the game's combat difficulty, mod settings, and other mechanics of PoV
