@@ -1,0 +1,2 @@
+For more information, visit the PoV Discord Server
+Interested to contribute to the wiki? You are free to open a PR (check [this](https://github.com/TheBlueTemplar/Path_Of_The_Vattghern_Public/blob/main/CONTRIBUTING.md) and [this](https://github.com/TheBlueTemplar/Path_Of_The_Vattghern_Public/blob/main/CODE_OF_CONDUCT.md) beforehand)
