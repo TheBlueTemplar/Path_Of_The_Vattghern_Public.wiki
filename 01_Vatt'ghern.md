@@ -126,5 +126,6 @@
 |     <img width="56" height="56" alt="pov_champion_slayer" src="https://github.com/user-attachments/assets/907505d2-f9f0-4273-ab6c-ef9a953072d0" /> | `Champion Slayer` | `V` | Gain `+15%` Attack, Damage and Sign Intensity against Champion Enemies. Also get `+20%` Training in Camp |
 |     <img width="56" height="56" alt="pov_stabilized_mutations" src="https://github.com/user-attachments/assets/a376dadb-5d52-4134-ba68-561a1eabd1fe" /> | `Stabilized Mutations` | `VI` | Able to use `1` More Mutagen. Mutation Aftermath duration reduced by `3` days. Gain a Veteran Levelup |
 
-
-
+### Vatt'ghern Signs & Sign Intensity
+* Vatt'ghern signs are unlocked by the relevant perks (as shown above). 
+* Their overall power is decided by a new stat: **Sign Intensity** (more info on this below)
