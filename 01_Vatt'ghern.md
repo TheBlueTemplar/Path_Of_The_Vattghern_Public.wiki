@@ -50,3 +50,7 @@
     * Veteran: 100%
     * Expert: 110%
     * Legendary: 120%
+  * This chance is then modified depending on the person's traits. Each "healthy" trait reduces death chance by 15%, while each "unhealthy" trait increases it by +15%
+    * Healthy Traits: Athletic, Iron Lungs, Strong, Touch, Lucky
+    * Unhealthy Traits: Ailing, Asthmatic, Bleeder, Fat, Fragile, Old
+  * Finally, if the person has the Survivor trait, death chance will always be 0%
