@@ -118,12 +118,12 @@
 
 | Icon | Name | Tier | Effect |
 | :--- | :--- | :--- | :--- |
-| | `Vatt\'ghern Signs: Offense` | `I` | |
-| | `Vatt\'ghern Signs: Defense` | `II` | |
-| | `Vatt\'ghern Signs: Control` | `III` | |
-| | `Vatt\'ghern Sign Mastery` | `IV` | |
-| | `Champion Slayer` | `V` | |
-| | `Stabilized Mutations` | `VI` | |
+| | `Vatt\'ghern Signs: Defense` | `I` | Grants Access to the `Quen` and `Yrden` Signs. Also gives `+2%` Sign Intensity |
+| | `Vatt\'ghern Signs: Control` | `II` | Grants Access to the `Aard` and `Axii` Signs. Also gives `+2%` Sign Intensity |
+| | `Vatt\'ghern Signs: Offense` | `III` | Grants Access to the `Igni` and `Bront` Signs. Also gives `+2%` Sign Intensity |
+| | `Vatt\'ghern Sign Mastery` | `IV` | Grants `+20%` Sign intensity. Casting signs costs `-1` AP and `-25%` Fatigue. Sign cooldown reduced by `1` Turn |
+| | `Champion Slayer` | `V` | Gain `+15%` Attack, Damage and Sign Intensity against Champion Enemies. Also get `+20%` Training in Camp |
+| | `Stabilized Mutations` | `VI` | Able to use `1` More Mutagen. Mutation Aftermath duration reduced by `3` days. Gain a Veteran Levelup |
 
 
 
