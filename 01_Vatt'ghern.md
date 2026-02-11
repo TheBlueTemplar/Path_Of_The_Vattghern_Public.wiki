@@ -118,12 +118,12 @@
 
 | Icon | Name | Tier | Effect |
 | :--- | :--- | :--- | :--- |
-| <img width="56" height="56" alt="pov_sign_defense" src="https://github.com/user-attachments/assets/c17b6ba7-f489-4dd8-b180-65cfa09d81be" /> | `Vatt\'ghern Signs: Defense` | `I` | Grants Access to the `Quen` and `Yrden` Signs. Also gives `+2%` Sign Intensity |
-| <img width="56" height="56" alt="pov_sign_control" src="https://github.com/user-attachments/assets/85baed57-0aec-49d2-9689-d76f31d6ed94" /> | `Vatt\'ghern Signs: Control` | `II` | Grants Access to the `Aard` and `Axii` Signs. Also gives `+2%` Sign Intensity |
-| <img width="56" height="56" alt="pov_sign_offense" src="https://github.com/user-attachments/assets/dd3364bc-a32e-45b3-b514-724efa62dc7f" /> | `Vatt\'ghern Signs: Offense` | `III` | Grants Access to the `Igni` and `Bront` Signs. Also gives `+2%` Sign Intensity |
-| <img width="56" height="56" alt="pov_sign_mastery" src="https://github.com/user-attachments/assets/ffc2fffa-eaf2-43a5-aae4-ca6445e5014f" /> | `Vatt\'ghern Sign Mastery` | `IV` | Grants `+20%` Sign intensity. Casting signs costs `-1` AP and `-25%` Fatigue. Sign cooldown reduced by `1` Turn |
-| <img width="56" height="56" alt="pov_champion_slayer" src="https://github.com/user-attachments/assets/907505d2-f9f0-4273-ab6c-ef9a953072d0" /> | `Champion Slayer` | `V` | Gain `+15%` Attack, Damage and Sign Intensity against Champion Enemies. Also get `+20%` Training in Camp |
-| <img width="56" height="56" alt="pov_stabilized_mutations" src="https://github.com/user-attachments/assets/a376dadb-5d52-4134-ba68-561a1eabd1fe" /> | `Stabilized Mutations` | `VI` | Able to use `1` More Mutagen. Mutation Aftermath duration reduced by `3` days. Gain a Veteran Levelup |
+|     <img width="56" height="56" alt="pov_sign_defense" src="https://github.com/user-attachments/assets/c17b6ba7-f489-4dd8-b180-65cfa09d81be" /> | `Vatt\'ghern Signs: Defense` | `I` | Grants Access to the `Quen` and `Yrden` Signs. Also gives `+2%` Sign Intensity |
+|     <img width="56" height="56" alt="pov_sign_control" src="https://github.com/user-attachments/assets/85baed57-0aec-49d2-9689-d76f31d6ed94" /> | `Vatt\'ghern Signs: Control` | `II` | Grants Access to the `Aard` and `Axii` Signs. Also gives `+2%` Sign Intensity |
+|     <img width="56" height="56" alt="pov_sign_offense" src="https://github.com/user-attachments/assets/dd3364bc-a32e-45b3-b514-724efa62dc7f" /> | `Vatt\'ghern Signs: Offense` | `III` | Grants Access to the `Igni` and `Bront` Signs. Also gives `+2%` Sign Intensity |
+|     <img width="56" height="56" alt="pov_sign_mastery" src="https://github.com/user-attachments/assets/ffc2fffa-eaf2-43a5-aae4-ca6445e5014f" /> | `Vatt\'ghern Sign Mastery` | `IV` | Grants `+20%` Sign intensity. Casting signs costs `-1` AP and `-25%` Fatigue. Sign cooldown reduced by `1` Turn |
+|     <img width="56" height="56" alt="pov_champion_slayer" src="https://github.com/user-attachments/assets/907505d2-f9f0-4273-ab6c-ef9a953072d0" /> | `Champion Slayer` | `V` | Gain `+15%` Attack, Damage and Sign Intensity against Champion Enemies. Also get `+20%` Training in Camp |
+|     <img width="56" height="56" alt="pov_stabilized_mutations" src="https://github.com/user-attachments/assets/a376dadb-5d52-4134-ba68-561a1eabd1fe" /> | `Stabilized Mutations` | `VI` | Able to use `1` More Mutagen. Mutation Aftermath duration reduced by `3` days. Gain a Veteran Levelup |
 
 
 
