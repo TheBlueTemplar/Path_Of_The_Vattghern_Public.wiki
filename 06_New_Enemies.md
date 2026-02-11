@@ -103,3 +103,53 @@
   * Gets bonus AP, HP, and Armor 
 * Tips
   * Extremely dangerous, prioritize attacking with range, injuring them, and cc. Alternatively, close the gap quickly
+
+## Faction: Mercenaries
+
+### Mercenary Gunner
+<img width="200" height="175" alt="Screenshot_262" src="https://github.com/user-attachments/assets/02c50392-24e2-4b5c-ac28-2c85b022113b" />
+
+
+* Description
+  * Practically, a more powerful version of the brigand gunner from above.
+* Appearance
+  * They appear in low numbers wherever you can find mercenaries.
+    * PoV adds mercenaries to noble parties, caravans and some other places, so these gunners might find their way there too!
+* Base Stats
+
+| Icon | Stat | Value | Scale Bonus (Day 200) | Legendary Bonus (Day 200) |
+| :--- | :--- | :--- | :--- | :--- |
+| <img width="30" height="30" alt="xp_received" src="https://github.com/user-attachments/assets/97b036f3-0904-422d-893a-751180f6352f" /> | `XP` | 325 | --- | --- |
+| <img width="30" height="30" alt="action_points" src="https://github.com/user-attachments/assets/2c2eb6e9-5da2-4d85-a8d1-34088cde4d38" /> | `Action Points` | 9 | --- | --- |
+| <img width="30" height="30" alt="health" src="https://github.com/user-attachments/assets/9fe7c716-adac-48d0-9454-18dfba62c371" /> | `Hitpoints` | 80 | +20 | +10 |
+| <img width="30" height="30" alt="bravery" src="https://github.com/user-attachments/assets/002192e0-d251-4c60-843b-0d97970456e5" /> | `Resolve` | 70 | +12 | +10 |
+| <img width="30" height="30" alt="fatigue" src="https://github.com/user-attachments/assets/6d48a40d-f8e1-46db-94ea-1a4eafa0abfb" /> | `Fatigue` | 150 | --- | --- |
+| <img width="30" height="30" alt="melee_skill" src="https://github.com/user-attachments/assets/3dbdfa57-6739-4412-85b9-492f126e84d2" /> | `Melee Skill` | 70 | +5 | +7 |
+| <img width="30" height="30" alt="ranged_skill" src="https://github.com/user-attachments/assets/f9ace0ea-53e9-4912-8ef5-8e41eb1263f8" /> | `Ranged Skill` | 70 | +10 | +10 |
+| <img width="30" height="30" alt="melee_defense" src="https://github.com/user-attachments/assets/f8baa9b8-bda1-43b2-ba5d-75739674fcc1" /> | `Melee Defense` | 10 | +4 | +5 |
+| <img width="30" height="30" alt="ranged_defense" src="https://github.com/user-attachments/assets/a1da11ff-6619-47a9-a06b-dd0d87d3f237" /> | `Ranged Defense` | 14 | +10 | +7 |
+| <img width="30" height="30" alt="initiative" src="https://github.com/user-attachments/assets/d2a339b3-070f-4b9b-9764-fe11ed3e1526" /> | `Initiative` | 110 | +8 | --- |
+| <img width="30" height="30" alt="armor_body" src="https://github.com/user-attachments/assets/f176da59-9eb6-4cd0-81df-8d2dc61b1c81" /> | `Base Body Armor` | 0 | --- | --- |
+| <img width="30" height="30" alt="armor_head" src="https://github.com/user-attachments/assets/fa44aee5-7d8d-4074-b569-e11bf25ba88b" /> | `Base Head Armor` | 0 | --- | --- |
+| <img width="30" height="30" alt="fatigue" src="https://github.com/user-attachments/assets/25fd7b0e-cc12-44d0-a6d1-eb09c2921fa4" /> | `Fatigue Recovery` | 22 | --- | --- |
+
+* Bonus Stats
+  * Until 200 (Scaling): +10% Damage
+* Skills
+  * Base: Rotation, Recover, Overwhelm
+  * Scaled: Quick Hands, Bullseye, Lithe, Lone Wolf
+  * Legendary: Ballistics, Point Blank, Crippling Strikes, Feint
+* Equipment
+  * Weapon (Main): Feuerbushe (Weaker Handgonne), Ammo Bag
+  * Weapon (Secondaty): Arming Sword / Flail / Handaxe / Morning Star
+  * Weapon (Secondary): (25% chance) Buckler, (25% chance) Steel Buckler
+  * Armor: `175 - 255`
+  * Helmet: `155 - 220`
+* Additional Loot
+  * None
+* Champion Variant
+  * Gets named feuerbushe
+  * Gets fearsome perk
+  * Gets bonus Ranged attack and defense, resolve, and direct damage
+* Tips
+  * They can be easily outranged, also vulnerable to cc, or rain.
