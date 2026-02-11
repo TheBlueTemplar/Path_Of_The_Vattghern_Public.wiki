@@ -90,6 +90,7 @@
 ### Vatt'ghern Trait
 * The vatt'ghern trait is automatically added to anyone who successfully uses the ToG (or to Vatt'ghern backgrounds, that start with it)
 * This trait enables the Vatt'ghern to make use of Vatt'ghern Specific items (like the medallion, or legendary silver sword), grants a new Perk Group (Vatt'ghern Perks), grants access to Vatt'ghern Contracts (Special Contract Category) and allows some further interaction by unlocking events and ambitions
+* It also allows the Vatt'ghern to use Mutagens and obtain mutations. Refer to the Player Mutations article for details
 * Also, this trait increases the Vatt'ghern's chance to survive by being struck down by +33%
 * Finally, and most importantly, the trait increases most important stats of the Vatt'ghern (including a new one), these are: Action Points, Damage, Regeneration, Initiative, Resolve, Sign Intensity, Daily Wage
   * These stats are increased in a scaling manner. They scale primarily with the Vatt'ghern's Lifetime Kills, and secondarily with the Vatt'ghern's total active mutations.
