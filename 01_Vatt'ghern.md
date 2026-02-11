@@ -34,6 +34,7 @@
     * Corpse dissection also yields these parts, making farming them more effective
     * Alternatively, there are some events and encounters that might lead the player to get some of these items
     * Also, these items can be found at Alchemists or Black Markets, but they are expensive and rare 
+* Somewhere along this point, you should probably also take the Ambition to get a Vatt'ghern, as its reward (Vatt'ghern medallion) will prove quite useful
 * After finding these items, all that remains is to craft the ToG, and use it on a brother. But there are some things to consider...
 
 ### Using the Trial of the Grasses
@@ -85,3 +86,10 @@
 * If you manage to deal with all these, Congrats! You got a Vatt'ghern!
 
 ## Vatt'ghern - Trait and Mechanics
+*As stated earlier, a vatt'ghern is a powerful mutant, with access to many new skills, passives, perks, and overall is tied to many of PoV's mechanics*
+### Vatt'ghern Trait
+* The vatt'ghern trait is automatically added to anyone who successfully uses the ToG (or to Vatt'ghern backgrounds, that start with it)
+* This trait enables the Vatt'ghern to make use of Vatt'ghern Specific items (like the medallion, or legendary silver sword), grants a new Perk Group (Vatt'ghern Perks), grants access to Vatt'ghern Contracts (Special Contract Category) and allows some further interaction by unlocking events and ambitions
+* Also, this trait increases the Vatt'ghern's chance to survive by being struck down by +33%
+* Finally, and most importantly, the trait increases most important stats of the Vatt'ghern (including a new one), these are: Action Points, Damage, Initiative, Resolve, Sign Intensity, Daily Wage
+  * These stats are increased in a scaling manner. They scale with the Vatt'ghern's Lifetime Kills, and total active mutations. 
