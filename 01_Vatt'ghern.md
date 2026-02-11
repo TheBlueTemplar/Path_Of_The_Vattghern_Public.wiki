@@ -83,3 +83,5 @@
   * Each time the same brother gets this injury again, the injury will last for 1-2 less days, so with more mutations, the user is getting more resistant to their aftermath
   * On a side note, items or events that instantly cure injuries will also work in this case!
 * If you manage to deal with all these, Congrats! You got a Vatt'ghern!
+
+## Vatt'ghern - Trait and Mechanics
