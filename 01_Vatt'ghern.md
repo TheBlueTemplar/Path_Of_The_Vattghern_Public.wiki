@@ -146,6 +146,7 @@
 * Sign intensity increases sign damage by 1% for each point, and the chance to apply effects also by 1% per point (so 10% Sign intensity = +10% Damage, +10% Application chance)
   * There are also more interactions with Sign Intensity, these will be presented below
 * Vattghern signs that calculate hit chance, will use either the caster's Melee Skill or Ranged Skill, whichever is higher
+* The player's current Sign Intensity is shown in the tooltips of the skills that use it (The Signs)
 
 <img width="56" height="56" alt="pov_active_igni" src="https://github.com/user-attachments/assets/dab6027e-3e3b-408b-a2b7-e95bba1b5a19" />
 
