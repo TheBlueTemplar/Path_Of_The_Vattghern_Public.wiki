@@ -55,3 +55,51 @@
   * Gets bonus Ranged attack and defense, resolve, and direct damage
 * Tips
   * They can be easily outranged, also vulnerable to cc, or rain.
+
+### Rogue Seer
+<img width="144" height="131" alt="Screenshot_261" src="https://github.com/user-attachments/assets/ca988f46-b8b0-4707-9bdf-b421e0a2c463" />
+
+* Description
+  * Enemy wizards pretty much. Can be a very big threat, as they can do big damage, but also use powerful crowd control skills, like stun you from a distance. Think of the seer background, but fighting against it.
+* Appearance
+  * As the scaling increases, they will appear - in very low numbers - in:
+    * Brigand roamers, camps and armies
+    * Mercenary Bands
+* Base Stats
+
+| Icon | Stat | Value | Scale Bonus (Day 200) | Legendary Bonus (Day 200) |
+| :--- | :--- | :--- | :--- | :--- |
+| <img width="30" height="30" alt="xp_received" src="https://github.com/user-attachments/assets/97b036f3-0904-422d-893a-751180f6352f" /> | `XP` | 600 | --- | --- |
+| <img width="30" height="30" alt="action_points" src="https://github.com/user-attachments/assets/2c2eb6e9-5da2-4d85-a8d1-34088cde4d38" /> | `Action Points` | 10 | --- | --- |
+| <img width="30" height="30" alt="health" src="https://github.com/user-attachments/assets/9fe7c716-adac-48d0-9454-18dfba62c371" /> | `Hitpoints` | 60 | +20 | +10 |
+| <img width="30" height="30" alt="bravery" src="https://github.com/user-attachments/assets/002192e0-d251-4c60-843b-0d97970456e5" /> | `Resolve` | 80 | +12 | +15 |
+| <img width="30" height="30" alt="fatigue" src="https://github.com/user-attachments/assets/6d48a40d-f8e1-46db-94ea-1a4eafa0abfb" /> | `Fatigue` | 175 | --- | --- |
+| <img width="30" height="30" alt="melee_skill" src="https://github.com/user-attachments/assets/3dbdfa57-6739-4412-85b9-492f126e84d2" /> | `Melee Skill` | 60 | +4 | +7 |
+| <img width="30" height="30" alt="ranged_skill" src="https://github.com/user-attachments/assets/f9ace0ea-53e9-4912-8ef5-8e41eb1263f8" /> | `Ranged Skill` | 70 | +7 | +7 |
+| <img width="30" height="30" alt="melee_defense" src="https://github.com/user-attachments/assets/f8baa9b8-bda1-43b2-ba5d-75739674fcc1" /> | `Melee Defense` | 5 | +4 | +5 |
+| <img width="30" height="30" alt="ranged_defense" src="https://github.com/user-attachments/assets/a1da11ff-6619-47a9-a06b-dd0d87d3f237" /> | `Ranged Defense` | 5 | +10 | +7 |
+| <img width="30" height="30" alt="initiative" src="https://github.com/user-attachments/assets/d2a339b3-070f-4b9b-9764-fe11ed3e1526" /> | `Initiative` | 145 | +10 | +7 |
+| <img width="30" height="30" alt="armor_body" src="https://github.com/user-attachments/assets/f176da59-9eb6-4cd0-81df-8d2dc61b1c81" /> | `Base Body Armor` | 10 | --- | --- |
+| <img width="30" height="30" alt="armor_head" src="https://github.com/user-attachments/assets/fa44aee5-7d8d-4074-b569-e11bf25ba88b" /> | `Base Head Armor` | 10 | --- | --- |
+| <img width="30" height="30" alt="fatigue" src="https://github.com/user-attachments/assets/25fd7b0e-cc12-44d0-a6d1-eb09c2921fa4" /> | `Fatigue Recovery` | 22 | --- | --- |
+
+* Bonus Stats
+  * Until 200 (Scaling): +13% Damage
+* Skills
+  * Actives: Magic Missile, Daze, Stun, Chain Lighting, Revolt, Entice
+  * Base: Recover, Nimble, Staff Spins, Overwhelm, Staff Focus
+  * Scaled: True Believer, Terrifying Visage, Relentless, Anticipation, Lone Wolf
+  * Legendary: Second Wind, Alert, Clarity, Feint
+* Equipment
+  * Weapon (Main): Rough Staff (Weaker Mystic Staff)
+  * Weapon (Secondaty): None
+  * Armor: `90 - 140`
+  * Helmet: `95 - 120`
+* Additional Loot
+  * (15%) - Ancient Scroll
+* Champion Variant
+  * Gets named Rough Staff (Bonus spell damage)
+  * Gets fearsome, Crippling Strikes, Dodge perks
+  * Gets bonus AP, HP, and Armor 
+* Tips
+  * Extremely dangerous, prioritize attacking with range, injuring them, and cc. Alternatively, close the gap quickly
