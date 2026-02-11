@@ -55,3 +55,11 @@
     * Healthy Traits: Athletic, Iron Lungs, Strong, Touch, Lucky
     * Unhealthy Traits: Ailing, Asthmatic, Bleeder, Fat, Fragile, Old
   * Finally, if the person has the Survivor trait, death chance will always be 0%
+#### Mood Penalty
+* Using the Trial of the Grasses can reduce the mood of potentially the entire company!
+  * To begin with, if the user dies from using the ToG, there will be a big party-wide mood penalty (-2)
+  * If the ToG is used successfully, then each brother has a chance to lose a little, to a decent amount of mood, depending on their resolve and traits (Penalty can be: -0.5,-1,-1.5).
+    * If the brother has over 70 Resolve, or they have the "Brave", "Fearless", or "Vatt'ghern" traits, then they get the minimum penalty of -0.5
+    * If the brother has less than 35 Resolve, or have the "Craven", "Dastard", "Fainthearted", "Superstitious", or "Fears Mutants", then they get the max penalty of -1.5
+    * If the brother belongs to neither of the above cases, then they lose -1.0 mood instead
+  * Needless to say, that an unprepared company can easily crumble even with a successful use of the ToG. It is recommended to have your company in high spirits before you proceed. That could be done by winning battles and ambitions, resting, or drinking in the tavern for example.
