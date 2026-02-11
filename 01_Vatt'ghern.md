@@ -127,5 +127,83 @@
 |     <img width="56" height="56" alt="pov_stabilized_mutations" src="https://github.com/user-attachments/assets/a376dadb-5d52-4134-ba68-561a1eabd1fe" /> | `Stabilized Mutations` | `VI` | Able to use `1` More Mutagen. Mutation Aftermath duration reduced by `3` days. Gain a Veteran Levelup |
 
 ### Vatt'ghern Signs & Sign Intensity
-* Vatt'ghern signs are unlocked by the relevant perks (as shown above). 
-* Their overall power is decided by a new stat: **Sign Intensity** (more info on this below)
+*Vatt'ghern signs are magical attacks that are usable by the Vatt'ghern, and are unlocked by the relevant perks (as shown above). Their overall power is decided by a new stat: **Sign Intensity** (more info on this below)*
+
+#### Sign Intensity
+*Before I talk in detail about Vatt'ghern Signs, it is important to clarify what Sign Intensity actually is, what it does, and how does one increase it*
+* Sign Intensity boosts the main aspects of Vatt'ghern signs. Mainly, the damage they do, and the chance they have to inflict status effects and other interactions with them in general.
+* Sign Intensity has a default value of 0 for every character. It is increased by the following factors:
+  * Vatt'ghern Trait: Up to +15 - +20% from the trait itself
+  * Sign Perks: Each grants +2% (6 total)
+  * Sign Mastery Perk: Grants +20%
+  * Champion Slayer Perk: +15% (Only vs champions)
+  * Vatt'ghern Sword: +5%
+  * Hexe Mutation: +10% (+20% if upgraded)
+* Sign intensity is reduced by 70% while under the effect of mutation aftermath!
+
+#### Vatt'ghern Signs
+* For clarification: All values presented here are the "base" values, which are modified by Sign Intensity and Sign Mastery* 
+* Sign intensity increases sign damage by 1% for each point, and the chance to apply effects also by 1% per point (so 10% Sign intensity = +10% Damage, +10% Application chance)
+  * There are also more interactions with Sign Intensity, these will be presented below
+* Vattghern signs that calculate hit chance, will use either the caster's Melee Skill or Ranged Skill, whichever is higher
+
+<img width="56" height="56" alt="pov_active_igni" src="https://github.com/user-attachments/assets/dab6027e-3e3b-408b-a2b7-e95bba1b5a19" />
+
+* **Igni**
+  * **Ap Cost:** `4`
+  * **Fatigue Cost:** `20` 
+  * **Damage:** `40 - 55`, `15%` Armor ignore, `115%` Armor Effectiveness, `Fire` Damagem `-5%` Hit Chance
+  * **Target:** Sweep-Type attack, 1 Range. Can Hit up to 3 Targets.
+  * **Effect:** Chance to cause enemies hit to `burn` for `20%` of the damage dealt to both HP and armor. Base chance is `35%`. (Burning increases enemy initiative, but reduces their attack, damage and vision)
+  * **Description:** Cast a sweeping flame on nearby opponents, damaging them with the chance of causing them severe burning
+
+<img width="56" height="56" alt="pov_active_bront" src="https://github.com/user-attachments/assets/db4914a3-5e18-4a8f-9fa5-013a8da2fcba" />
+
+* **Bront**
+  * **Ap Cost:** `4`
+  * **Fatigue Cost:** `20` 
+  * **Damage:** `15 - 25`, `100%` Armor ignore, `0%` Armor Effectiveness, `Direct` Damage, `100%` Hit Chance
+  * **Target:** Targeted Attack, 5 Range. Attack chains to nearby enemies. Can Hit 2 Targets (+1 for every 15% Sign Intensity).
+  * **Effect:** Does a negative morale check on enemies hit. Morale check starts at -15 Difficulty, and gets +1 for each point of sign intensity.
+  * **Description:** Cast thunder upon your enemies, which chains to multiple ones, and can also frighten them
+
+<img width="56" height="56" alt="pov_active_aard" src="https://github.com/user-attachments/assets/a8358b8e-67d3-4ff6-ae9e-251c119598b6" />
+
+* **Aard**
+  * **Ap Cost:** `4`
+  * **Fatigue Cost:** `20` 
+  * **Damage:** `15 - 25`, `20%` Armor ignore, `125%` Armor Effectiveness, `Blunt` Damage, `-10% Hit Chance`
+  * **Target:** Aoe Attack (Like Handgonne), 1 Range. Can Hit up to 6 Targets.
+  * **Effect:** Has 30% base chance to knock back an opponent, and 40% base chance to stagger them.
+  * **Description:** Cast a thick, powerful wind gust on your enemies, causing them minor damage, and pushing them back
+
+<img width="56" height="56" alt="pov_active_axii" src="https://github.com/user-attachments/assets/4d9db023-9529-4183-8baa-9147a0fafa2b" />
+
+* **Axii**
+  * **Ap Cost:** `4`
+  * **Fatigue Cost:** `20` 
+  * **Damage:** None, `100%` Hit Chance
+  * **Target:** Targeted Attack, 5 Range. Single Target.
+  * **Effect:** Target has the following 3 (base) chances to get the following: 65% to baffle, 50% to daze, 40% to stun
+  * **Description:** Directly attack an enemy's will, completely stopping them on their track, and leaving them open
+
+<img width="56" height="56" alt="pov_active_quen" src="https://github.com/user-attachments/assets/1006349b-7dd0-4852-b158-7b6496cb2801" />
+
+* **Quen**
+  * **Ap Cost:** `4`
+  * **Fatigue Cost:** `20` 
+  * **Damage:** None (on cast), `100%` Hit Chance
+  * **Target:** Self.
+  * **Effect:** User gets a shield that blocks `50% + 1% per Sign Intensity` Damage from the next attack, and then reflects that damage on the opponent. Reflected damage increases by 25% of Sign intensity (so 10% sign intensity = +2.5% Damage Reflection) 
+  * **Description:** Cast a magical shield on yourself, gaining protection from damage once, and also reflecting it on the opponent
+
+<img width="56" height="56" alt="pov_active_yrden" src="https://github.com/user-attachments/assets/f8f2c038-cd63-404f-9aff-e647cdfb46ff" />
+
+* **Yrden**
+  * **Ap Cost:** `6`
+  * **Fatigue Cost:** `30` 
+  * **Damage:** None (on cast), `100%` Hit Chance
+  * **Target:** Ground, AOE Effect. 1 Range (+1 per 15% Sign Intensity).
+  * **Effect:** Cast the Yrden trap on the selected tile, and every tile around it. Enemies trapped in the Yrden Sign lose 40% Initiative, 10% Attack and Defense, And if they are mutants, most of their buffs and special skills are disabled. The trap lasts for 1 Turn (+1 for every 30% Intensity)
+  * **Description:** Cast a magical glyph trap on the ground, disabling enemies and their unique abilities
+
