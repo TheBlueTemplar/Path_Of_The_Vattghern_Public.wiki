@@ -93,18 +93,18 @@
 * Also, this trait increases the Vatt'ghern's chance to survive by being struck down by +33%
 * Finally, and most importantly, the trait increases most important stats of the Vatt'ghern (including a new one), these are: Action Points, Damage, Regeneration, Initiative, Resolve, Sign Intensity, Daily Wage
   * These stats are increased in a scaling manner. They scale primarily with the Vatt'ghern's Lifetime Kills, and secondarily with the Vatt'ghern's total active mutations.
-  * The lifetime kills scaling factor has a cap at 250 kills. There is no cap for the active mutations factor.
+  * The lifetime kills scaling factor has a cap at 200 kills (350 kills for daily wage). There is no cap for the active mutations factor.
     * That means, that there is effectively a Soft-Cap of this scaling at 250 kills, and after that bonuses slightly increase depending on active mutations.
-  * Below There is a table, explaining the stats, their starting and Softcapped values, and also their scaling factors
+  * Below There is a table, explaining the stats, their starting (assuming 0 kills) and Softcapped values, and also their scaling factors
 
 #### Vatt'ghern Trait Stats Table
 
 | Icon | Stat | Start Value | Softcapped Value | Kills for Increase | Bonus per Mutation |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| <img width="30" height="30" alt="action_points" src="https://github.com/user-attachments/assets/d279e9c2-7e8e-4e48-8868-d2559a587b3a" />| `Action Points` | | | | | | | | | |
-| <img width="30" height="30" alt="damage_dealt" src="https://github.com/user-attachments/assets/69fc1107-3504-4152-af8d-4cf9a4a66df5" /> | `Damage` | | | | | | | | | |
-| <img width="30" height="30" alt="health" src="https://github.com/user-attachments/assets/3d5ef010-06ed-46e8-97e7-3da025cd162a" /> | `Regeneration%` | | | | | | | | | |
-| <img width="30" height="30" alt="initiative" src="https://github.com/user-attachments/assets/b685be01-63e9-4303-84c5-d79ee7827216" /> | `Initiative` | | | | | | | | | |
-| <img width="30" height="30" alt="bravery" src="https://github.com/user-attachments/assets/0577935c-0975-4efd-b3fb-7a33092abc7d" /> | `Resolve` | | | | | | | | | |
-| <img width="40" height="40" alt="pov_intensity" src="https://github.com/user-attachments/assets/666db002-7545-42f2-b98c-5eea707e69b8" /> | `Sign Intensity` | | | | | | | | | |
-| <img width="34" height="34" alt="money2" src="https://github.com/user-attachments/assets/c33bacd8-06d5-4dcf-bc63-56d3643d09f4" /> | `Daily Wage` | | | | | | | | | |
+| <img width="30" height="30" alt="action_points" src="https://github.com/user-attachments/assets/d279e9c2-7e8e-4e48-8868-d2559a587b3a" />| `Action Points` | +1 | +2 | 200 | 0.03 |
+| <img width="30" height="30" alt="damage_dealt" src="https://github.com/user-attachments/assets/69fc1107-3504-4152-af8d-4cf9a4a66df5" /> | `Damage` | +1% | +15% | 14 | 0.5 |
+| <img width="30" height="30" alt="health" src="https://github.com/user-attachments/assets/3d5ef010-06ed-46e8-97e7-3da025cd162a" /> | `Regeneration%` | +1% | +15% | 14 | ~1 |
+| <img width="30" height="30" alt="initiative" src="https://github.com/user-attachments/assets/b685be01-63e9-4303-84c5-d79ee7827216" /> | `Initiative` | +2% | +12% | 22 | ~1 |
+| <img width="30" height="30" alt="bravery" src="https://github.com/user-attachments/assets/0577935c-0975-4efd-b3fb-7a33092abc7d" /> | `Resolve` | +5% | +20% | 13 | 1.5 |
+| <img width="40" height="40" alt="pov_intensity" src="https://github.com/user-attachments/assets/666db002-7545-42f2-b98c-5eea707e69b8" /> | `Sign Intensity` | +1% | +15% | 14 | 1.5 |
+| <img width="34" height="34" alt="money2" src="https://github.com/user-attachments/assets/c33bacd8-06d5-4dcf-bc63-56d3643d09f4" /> | `Daily Wage` | +25% | +200% | 2 | --- |
