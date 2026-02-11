@@ -109,4 +109,4 @@
 | <img width="40" height="40" alt="pov_intensity" src="https://github.com/user-attachments/assets/666db002-7545-42f2-b98c-5eea707e69b8" /> | `Sign Intensity` | +1% | +15% | 14 | 1.5 |
 | <img width="34" height="34" alt="money2" src="https://github.com/user-attachments/assets/c33bacd8-06d5-4dcf-bc63-56d3643d09f4" /> | `Daily Wage` | +25% | +200% | 2 | --- |
 
-*As you can see from the table, the main deciding factor is Lifetime kills. The mutation count initially makes these stats reach their cap faster, and then provides a slight bonus. On a typical vattghern for example, max damage bonus on max kills and with some mutations would be somewhere around +18%*
+*As you can see from the table, the main deciding factor is Lifetime kills. The mutation count initially makes these stats reach their cap faster, and then provides a slight bonus. On a typical vattghern for example, max damage bonus on max kills and with some mutations would be somewhere around +18%. In the case of action points, active mutations just helps with getting the second one faster*
