@@ -63,3 +63,21 @@
     * If the brother has less than 35 Resolve, or have the "Craven", "Dastard", "Fainthearted", "Superstitious", or "Fears Mutants", then they get the max penalty of -1.5
     * If the brother belongs to neither of the above cases, then they lose -1.0 mood instead
   * Needless to say, that an unprepared company can easily crumble even with a successful use of the ToG. It is recommended to have your company in high spirits before you proceed. That could be done by winning battles and ambitions, resting, or drinking in the tavern for example.
+#### Mutation Aftermath Injury
+* Upon successful use of the ToG, surviving its lethality and horror, then the user of the Mutation - Now a Vatt'ghern - has to deal with one more thing before they are ready to roll, and that is the "Mutation Aftermath"
+  * This injury heavily reduces all the combat stats of the Vatt'ghern, and for a long time. Here are the stats reduced and by how much:
+    * Hitpoints: - 50%
+    * Resolve: - 60%
+    * Initiative: - 60%
+    * Fatigue: - 60%
+    * Melee Skill: - 60%
+    * Ranged Skill: - 60%
+    * Melee Defense: - 60%
+    * Ranged Defense: - 50%
+    * Sign Intensity: - 70%
+    * Vision: - 3
+    * Food Consumed (Daily): +100%
+  * This injury can last for many days, maybe even more than 15!
+  * ... It is treatable though, cutting its duration in half, but that will either cost lots of money or lots of medicine. Making use of injury time reducing effects is highly recommended (including one new Vatt'ghern Perk)
+  * This injury also applies every time the Vatt'ghern uses a mutagen. But there is a silver lining
+  * Each time the same brother gets this injury again, the injury will last for 1-2 less days, so with more mutations, the user is getting more resistant to their aftermath
