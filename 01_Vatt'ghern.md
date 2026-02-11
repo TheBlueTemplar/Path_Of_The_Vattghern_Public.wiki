@@ -43,6 +43,7 @@
   * PoV Mutant Background
   * People with Anatomist Mutations
   * (if playing with SSU) People with active Sequences
+#### Death Chance
 * Other then this, **those using the ToG have a chance to die instead**
   * This death chance has a base value, which is then modifier according to the characters level and traits, to decide the final death chance
   * Base death chance depends on the game's combat difficulty
