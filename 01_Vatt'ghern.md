@@ -91,8 +91,20 @@
 * The vatt'ghern trait is automatically added to anyone who successfully uses the ToG (or to Vatt'ghern backgrounds, that start with it)
 * This trait enables the Vatt'ghern to make use of Vatt'ghern Specific items (like the medallion, or legendary silver sword), grants a new Perk Group (Vatt'ghern Perks), grants access to Vatt'ghern Contracts (Special Contract Category) and allows some further interaction by unlocking events and ambitions
 * Also, this trait increases the Vatt'ghern's chance to survive by being struck down by +33%
-* Finally, and most importantly, the trait increases most important stats of the Vatt'ghern (including a new one), these are: Action Points, Damage, Initiative, Resolve, Sign Intensity, Daily Wage
+* Finally, and most importantly, the trait increases most important stats of the Vatt'ghern (including a new one), these are: Action Points, Damage, Regeneration, Initiative, Resolve, Sign Intensity, Daily Wage
   * These stats are increased in a scaling manner. They scale primarily with the Vatt'ghern's Lifetime Kills, and secondarily with the Vatt'ghern's total active mutations.
   * The lifetime kills scaling factor has a cap at 250 kills. There is no cap for the active mutations factor.
     * That means, that there is effectively a Soft-Cap of this scaling at 250 kills, and after that bonuses slightly increase depending on active mutations.
-  * Below There is a table, explaining the stats, their starting and softcapped values, and also their scaling factors
+  * Below There is a table, explaining the stats, their starting and Softcapped values, and also their scaling factors
+
+#### Vatt'ghern Trait Stats Table
+
+| Icon | Stat | Start Value | Softcapped Value | Kills for Increase | Bonus per Mutation |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| <img width="30" height="30" alt="action_points" src="https://github.com/user-attachments/assets/d279e9c2-7e8e-4e48-8868-d2559a587b3a" />| `Action Points` | | | | | | | | | |
+| <img width="30" height="30" alt="damage_dealt" src="https://github.com/user-attachments/assets/69fc1107-3504-4152-af8d-4cf9a4a66df5" /> | `Damage` | | | | | | | | | |
+| <img width="30" height="30" alt="health" src="https://github.com/user-attachments/assets/3d5ef010-06ed-46e8-97e7-3da025cd162a" /> | `Regeneration%` | | | | | | | | | |
+| <img width="30" height="30" alt="initiative" src="https://github.com/user-attachments/assets/b685be01-63e9-4303-84c5-d79ee7827216" /> | `Initiative` | | | | | | | | | |
+| <img width="30" height="30" alt="bravery" src="https://github.com/user-attachments/assets/0577935c-0975-4efd-b3fb-7a33092abc7d" /> | `Resolve` | | | | | | | | | |
+| <img width="40" height="40" alt="pov_intensity" src="https://github.com/user-attachments/assets/666db002-7545-42f2-b98c-5eea707e69b8" /> | `Sign Intensity` | | | | | | | | | |
+| <img width="34" height="34" alt="money2" src="https://github.com/user-attachments/assets/c33bacd8-06d5-4dcf-bc63-56d3643d09f4" /> | `Daily Wage` | | | | | | | | | |
