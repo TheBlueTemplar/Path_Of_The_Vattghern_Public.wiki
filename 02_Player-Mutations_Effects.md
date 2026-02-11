@@ -1,5 +1,20 @@
 # Player Mutations
-blah blah other shit
+*Players can use mutations in one of the two ways: On a vattghern, or on a mutant. Vattghern can be made, as described in previous articles, and mutants are a background the player can hire. This part will focus on the Vatt'ghern, but also refer to the Mutants where needed*
+
+### Mutation Limit
+* Only a specific amount of mutations can be applied on each background
+  * Vattghern can have 1 Mutation + 1 for every 7 levels
+    * They can raise that limit by 1, with the "Stabilised Mutations" Perk
+    * Also, not all mutations are subject to this limit (see the table below)
+  * Mutants can have 2 mutations. Considering they start with one, that means they can get one more
+
+### Using Mutagens & Risks
+* Mutagens can only be used by vattghern or mutants, and they also shouldn't have anatomist or SSU mutations
+* On use, mutagens add the Mutation Aftermath injury (see Player Mutations Article for that)
+* On top of that, when using a mutagen, there is a chance for some brothers to suffer a mood drop. Specifically:
+  * If a brother has the fear mutants or hate mutants traits, they will always get -0.5 mood.
+  * If a brother has less than 50 bravery and isn't a Vatt'ghern or a Mutant, they they have a 30% chance to get -0.5 mood.
+
 # All Vatt'ghern Mutations Table
 *Some Important Notes:*
 * `base` mutations are the normal ones you get in your playthrough. Only consumable by the `Vatt'ghern` and `Mutant`. Affected By Mutation Limit
