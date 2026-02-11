@@ -118,12 +118,12 @@
 
 | Icon | Name | Tier | Effect |
 | :--- | :--- | :--- | :--- |
-| | | `I` | |
-| | | `II` | |
-| | | `III` | |
-| | | `IV` | |
-| | | `V` | |
-| | | `VI` | |
+| | `Vatt\'ghern Signs: Offense` | `I` | |
+| | `Vatt\'ghern Signs: Defense` | `II` | |
+| | `Vatt\'ghern Signs: Control` | `III` | |
+| | `Vatt\'ghern Sign Mastery` | `IV` | |
+| | `Champion Slayer` | `V` | |
+| | `Stabilized Mutations` | `VI` | |
 
 
 
