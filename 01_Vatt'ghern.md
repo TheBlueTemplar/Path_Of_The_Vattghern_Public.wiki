@@ -1,1 +1,52 @@
-# Vatt'ghern
+## Vatt'ghern - What is it
+*"Vatt'ghern" means "Witcher" in elder speech, so vatt'ghern are essentially witchers. Of course, the mod uses the witcher universe as an inspiration, and builds its own vision around the vatt'ghern and how they would fit in the universe of battle brothers. In game, they are represented as powerful, mutated warriors, with capabilities and potential far greater than most other mercenaries. They get access to unique skills, items, accessories and magic - all of them aiding them in and out of battle. Some origins aside, the legendary Vatt'ghern are supposed to require quite the effort to acquire, making getting one sort of a mid-late game overarching goal.*
+
+## Vatt'ghern - How to get
+*Getting a vattghern is a multi-step process requiring planning and effort, while also interacting with many of the mechanics that PoV has to offer. These include: crafting, corpses and their dissection, unlocking mechanics via special events, encounters, and all these fitting along the usual legends game loop. Other articles in this wiki cover these mechanics and how they work, so refer to them if you want details*
+
+*Before we proceed, its important to clarify that there is also an alternative way to get a Vatt'ghern, via some specific starting origins: These are:*
+* "Path of the Vattghern" Scenario - starts with one
+* "Solo Vatt'ghern" Scenario - starts with one
+* "Random Solo/Trio/Party" Scenario - random brothers may also be vattghern
+
+*The rest of this article is going to focus on how to get a Vatt'ghern in a more typical playthrough (any of the other scenarios) It is also critical to mention that **PoV is designed to be played this way**, the aforementioned starting scenarios are more of a kickstart into the mod, and don't fully represent PoV as a whole*
+
+### Getting a Vatt'ghern - Starting Process
+* When starting a game, your first goal should be to kill your first mutant. This will happen quite quickly and naturally, and will trigger PoV's first "story" event, with some lore flavor text, unlocking corpse and mutagen drops, and then describing the next player's objective.
+* The player's next objective is to get a mutagen item. Mutagens are the items used to add special mutations to a vatt'ghern.
+  * This objective usually requires more effort than the previous one, as the main way to get mutagens is via corpse dissection, or in rare cases get one as a loot drop if you are lucky, or buy one if you are rich
+  * To do corpse dissection, one needs to have the following perks enabled in one of the bros of the company: `Field Triage` and `Potion Brewer`. 
+  * Via dissecting corpses, the player has a decent chance to get mutagens
+* After obtaining a mutagen, the player will get PoV's second "story" event, which explains that the next step is to craft the `Trial of the Grasses` and Use it
+
+### Getting a Vatt'ghern - Trial of the Grasses
+* The Trial of the Grasses (ToG) is a volatile, powerful mutagenic concoction that is meant to turn one into a vattghern, unlocking their potential and priming them for further mutagen use
+* Crafting it requires a range of different items, these are:
+  * 1x Distilled Alcohol
+  * 1x Alp Third Eye
+  * 1x Sulfurous Rocks
+  * 1x Poison Gland
+  * 1x Unhold Heart
+  * 1x Adrenaline Gland
+  * 1x Ghoul Brain
+    * The Distilled alcohol is crafted with any combination of 2 alcoholic items
+    * The other items are monster parts, so you can guess what is the main way to get them
+    * Corpse dissection also yields these parts, making farming them more effective
+    * Alternatively, there are some events and encounters that might lead the player to get some of these items
+    * Also, these items can be found at Alchemists or Black Markets, but they are expensive and rare 
+* After finding these items, all that remains is to craft the ToG, and use it on a brother. But there are some things to consider...
+
+### Using the Trial of the Grasses
+*As it was stated previously, the ToG is a very volatile potion, which can make it very dangerous to a player who is unprepared. The one using it goes through a great ordeal, which can also terrify an unprepared company. Here are the details:*
+
+* Some people will not be able to use the ToG at all. These are:
+  * PoV Mutant Background
+  * People with Anatomist Mutations
+  * (if playing with SSU) People with active Sequences
+* Other then this, **those using the ToG have a chance to die instead**
+  * This death chance has a base value, which is then modifier according to the characters level and traits, to decide the final death chance
+  * Base death chance depends on the game's combat difficulty
+    * Beginner: 80%
+    * Veteran: 100%
+    * Expert: 110%
+    * Legendary: 120%
