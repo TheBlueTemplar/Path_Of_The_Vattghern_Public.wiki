@@ -22,7 +22,7 @@
    * (27%) Geists
    * (9%) Hollenhunds
    * (11%) Swertgeists
-   * (6%) Rustungheists
+   * (6%) Rustungheists 
    * (5%) Banshees
    * (42%) The Possessed (7 Variants)
    * There is also a fixed amount of:
