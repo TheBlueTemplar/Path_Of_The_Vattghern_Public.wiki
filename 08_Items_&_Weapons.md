@@ -124,9 +124,62 @@
 
 ### Bow
 
+#### Silver Arrows
+<img width="70" height="70" alt="pov_silver_arrows_quiver" src="https://github.com/user-attachments/assets/57cb8aa1-50d7-4f61-b145-2f83d22d1582" />
+
+* **Description:** A quiver of arrows whose tips are coated with silver, especially effective against beasts, mutants, and the supernatural, but weak against armor. Is automatically refilled after each battle if you have enough ammunition.
+* **Value:** 1750
+* **Ammo:** 10
+* **Effect:** 
+   * +30% Damage vs Beasts and Undead. Gain half of that bonus vs Mutants
+   * Against these enemies, attacks can injure them 15 - 20% more easily
+   * Does -10% Damage vs other enemies
+   * -20% Damage vs Armor
+* **How to Obtain:** Found in Fletchers
+
 ### Crossbow
 
+#### Silver Bolts
+<img width="70" height="70" alt="pov_silver_bolts_quiver" src="https://github.com/user-attachments/assets/32724430-7c13-4a94-8f48-33179dba013b" />
+
+* **Description:** A quiver of bolts whose tips are coated with silver, especially effective against beasts, mutants, and the supernatural, but weak against armor. Is automatically refilled after each battle if you have enough ammunition.
+* **Value:** 2000
+* **Ammo:** 10
+* **Effect:** 
+   * +30% Damage vs Beasts and Undead. Gain half of that bonus vs Mutants
+   * Against these enemies, attacks can injure them 15 - 20% more easily
+   * Does -10% Damage vs other enemies
+   * -20% Damage vs Armor
+* **How to Obtain:** Found in Fletchers
+
 ### Handgonne
+
+#### Silver Bullets
+<img width="70" height="70" alt="pov_silver_bullets_bag" src="https://github.com/user-attachments/assets/8713ad0a-a99e-429f-bc00-f411c1981d34" />
+
+* **Description:** A bag of round bullets, coated with silver, especially effective against beasts, mutants, and the supernatural, but weak against armor. Is automatically refilled after each battle if you have enough ammunition.
+* **Value:** 2250
+* **Ammo:** 5
+* **Effect:** 
+   * +20% Damage vs Beasts and Undead. Gain half of that bonus vs Mutants
+   * Against these enemies, attacks can injure them 15 - 20% more easily
+   * Does -8% Damage vs other enemies
+   * -20% Damage vs Armor
+* **How to Obtain:** Found in Fletchers and Alchemists
+
+#### Rot Bullets
+<img width="70" height="70" alt="pov_flesh_powder_bag" src="https://github.com/user-attachments/assets/ffcc0a2d-ef5a-44e8-ba41-b86199b5ae09" />
+
+* **Description:** A bag of black powder, grotesquely infused with grafted flesh and the essence of rot. Used for arming exotic firearms, to rain death and rot to any enemy, at the cost of damage. Is automatically refilled after each battle if you have enough ammunition, and the stomach for it.
+* **Value:** 750
+* **Ammo:** 5
+* **Effect:** 
+   * Inflicts the "Foul Stench" Effect on enemies hit
+   * Deals -12% Damage, with -25% Damage vs Armor
+   * Reduces resolve of wearer by -8
+* **How to Obtain:** Craftable from flesh golem drops
+
+### Sling
 
 ## Accessory
 
