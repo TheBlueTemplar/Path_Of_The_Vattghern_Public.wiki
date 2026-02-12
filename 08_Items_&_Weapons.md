@@ -358,7 +358,58 @@
 
 ### Tier V - Attachment
 
+#### Infused Plates Reinforcement
+<img width="70" height="70" alt="pov_icon_upgrade_ghost_plates" src="https://github.com/user-attachments/assets/2f46d437-5c09-4f61-a2b9-9aa04e1d8442" />
+
+* **Description:** Sturdy metal reinforcements, infused with the essense of a rustunggheist. On top of providing additional protection against physiucal attacks, it also helps repel the aetherium, weakening spirit\'s attacks against the wearer. Has a similar - but weaker - effect against other undead.
+* **Value:** `2400`
+* **Armor:** `75
+* **Weight:** `5`
+* **Effect:** 
+   * Reduces damage taken from ghost-type enemies by 30%. 
+   * For other undead, the damage reduction is 15%
+* **How to Get:** Craftable with parts taken from the Rustungheist
+
 ## Shields
+
+### Steel Buckler
+<img width="70" height="70" alt="pov_icon_steel_buckler_shield_02" src="https://github.com/user-attachments/assets/588e2e4b-97e4-4b7c-8894-c7a28746ab7b" />
+
+* **Description:** A small shield, made primarily of steel. Despire the material, it remains relatively light due to its small size, and can be very useful with parrying attacks while able to take a beating. Can also be used as a blunt instrument.
+* **Value:** `500`
+* **Melee Defense:** `10`
+* **Ranged Defense:** `10`
+* **Condition:** `50`
+* **Weight:** `7`
+* **Skills:**
+   * Knock Back
+   * Buckler Bash
+* **Additional Effect:**
+   * When engaged with 1, 2 or 3 enemies get a defensive bonus:
+     * 1 Enemy: 15 Mdef, 7Rdef
+     * 2 Enemies: 8 Mdef, 4Rdef
+     * 3 Enemies: 5 Mdef, 2Rdef
+* **How to Get:** Bought at armorsmiths
+
+### Steel Buckler (Named)
+<img width="70" height="70" alt="pov_icon_named_steel_buckler_shield_01" src="https://github.com/user-attachments/assets/ef22cbf2-123a-48c0-a960-369a2a9cdb36" />
+
+* **Description:** A steel buckler of superior quality, obviously the result of an excellent craftsman. Decorated with ornate details. Despire its looks, its central metal tip is further reinforced, allowing for more powerful bashes.
+* **Value:** `1250`
+* **Melee Defense:** `10`
+* **Ranged Defense:** `10`
+* **Condition:** `50`
+* **Weight:** `7`
+* **Skills:**
+   * Knock Back
+   * Buckler Bash
+* **Additional Effect:**
+   * Buckler Bash does +30% Damage
+   * When engaged with 1, 2 or 3 enemies get a defensive bonus:
+     * 1 Enemy: 15 Mdef, 7Rdef
+     * 2 Enemies: 8 Mdef, 4Rdef
+     * 3 Enemies: 5 Mdef, 2Rdef
+* **How to Get:** Bought at armorsmiths, or looted from some champions
 
 ## Tools
 
