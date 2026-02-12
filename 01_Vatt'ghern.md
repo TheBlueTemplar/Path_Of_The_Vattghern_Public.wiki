@@ -1,4 +1,6 @@
 ## Vatt'ghern - What is it
+<img width="56" height="56" alt="pov_vattghern" src="https://github.com/user-attachments/assets/3a28b1fa-ec53-4e52-9e59-b2212ba8cb9b" />
+
 *"Vatt'ghern" means "Witcher" in elder speech, so vatt'ghern are essentially witchers. Of course, the mod uses the witcher universe as an inspiration, and builds its own vision around the vatt'ghern and how they would fit in the universe of battle brothers. In game, they are represented as powerful, mutated warriors, with capabilities and potential far greater than most other mercenaries. They get access to unique skills, items, accessories and magic - all of them aiding them in and out of battle. Some origins aside, the legendary Vatt'ghern are supposed to require quite the effort to acquire, making getting one sort of a mid-late game overarching goal.*
 
 ## Vatt'ghern - How to get
@@ -20,6 +22,8 @@
 * After obtaining a mutagen, the player will get PoV's second "story" event, which explains that the next step is to craft the `Trial of the Grasses` and Use it
 
 ### Getting a Vatt'ghern - Trial of the Grasses
+<img width="70" height="70" alt="pov_potion_vattghern" src="https://github.com/user-attachments/assets/8384906d-3bb7-4a78-bfd4-3ce1f829f21e" />
+
 * The Trial of the Grasses (ToG) is a volatile, powerful mutagenic concoction that is meant to turn one into a vattghern, unlocking their potential and priming them for further mutagen use
 * Crafting it requires a range of different items, these are:
   * 1x Distilled Alcohol
@@ -65,6 +69,8 @@
     * If the brother belongs to neither of the above cases, then they lose -1.0 mood instead
   * Needless to say, that an unprepared company can easily crumble even with a successful use of the ToG. It is recommended to have your company in high spirits before you proceed. That could be done by winning battles and ambitions, resting, or drinking in the tavern for example.
 #### Mutation Aftermath Injury
+<img width="65" height="65" alt="pov_injury_mutation_aftermath" src="https://github.com/user-attachments/assets/7a293184-27d6-4308-b423-1197c1b89317" />
+
 * Upon successful use of the ToG, surviving its lethality and horror, then the user of the Mutation - Now a Vatt'ghern - has to deal with one more thing before they are ready to roll, and that is the "Mutation Aftermath"
   * This injury heavily reduces all the combat stats of the Vatt'ghern, and for a long time. Here are the stats reduced and by how much:
     * Hitpoints: - 50%
@@ -86,6 +92,8 @@
 * If you manage to deal with all these, Congrats! You got a Vatt'ghern!
 
 ## Vatt'ghern - Trait and Mechanics
+<img width="56" height="56" alt="pov_vattghern" src="https://github.com/user-attachments/assets/8b0f76cd-5d29-4020-ba87-59ac7fb0dd6f" />
+
 *As stated earlier, a vatt'ghern is a powerful mutant, with access to many new skills, passives, perks, and overall is tied to many of PoV's mechanics*
 ### Vatt'ghern Trait
 * The vatt'ghern trait is automatically added to anyone who successfully uses the ToG (or to Vatt'ghern backgrounds, that start with it)
