@@ -120,6 +120,96 @@
 
 ### Ranged Weapons
 
+#### Feuerbusche
+<img width="128" height="42" alt="pov_icon_feuerbuchse_01_loaded" src="https://github.com/user-attachments/assets/c2417f24-9470-4411-80a7-a49e76b2be91" />
+
+* **Description:** A rough weapon, capable of raining fiery sharpnel upon the enemy. Heavier than its southern counterpart, its design is meant to maximise overall disruption rather than direct lethality. Can not be used while engaged in melee.
+* **Type:** `Firearm, Two Handed`
+* **Value:** `2250`
+* **Condition:** `45`
+* **Damage Type:** `Fire & Piercing`
+* **Damage Min.:** `30`
+* **Damage Max.:** `65`
+* **Armor Ignore%:** `20%`
+* **Dmg vs Armor:** `140%`
+* **Headshot Mod:** `---`
+* **Range:** `2 - 2`
+* **Weight:** `-17`
+* **Skills**:
+   * Fire / Reload Handgonne
+   * Improvised Strike
+* **Extra Effects:**
+* **How To Obtain:** Can be looted from Brigand or Mercenary Gunner Enemies.
+
+#### Feuerbusche (Named)
+<img width="128" height="42" alt="pov_icon_named_feuerbuchse_01_loaded" src="https://github.com/user-attachments/assets/6783c172-8c60-41a4-ab34-c83bd740fc11" />
+
+* **Description:** A usually rough weapon, refined and decorated, built to perfection by a very capable craftsman. It can rain fiery sharpnel upon the enemy, and while heavier than its southern counterpart, its design is meant to maximise overall disruption rather than direct lethality. Can not be used while engaged in melee.
+* **Type:** `Firearm, Two Handed`
+* **Value:** `4000`
+* **Condition:** `45`
+* **Damage Type:** `Fire & Piercing`
+* **Damage Min.:** `30`
+* **Damage Max.:** `65`
+* **Armor Ignore%:** `20%`
+* **Dmg vs Armor:** `140%`
+* **Headshot Mod:** `---`
+* **Range:** `2 - 2`
+* **Weight:** `-17`
+* **Skills**:
+   * Fire / Reload Handgonne
+   * Improvised Strike
+* **Extra Effects:** Improvised Strike deals +20% Damage
+* **How To Obtain:** Can be looted from Brigand or Mercenary Gunner Enemies.
+
+#### Feuerspeier
+<img width="138" height="51" alt="pov_icon_feuerspeier_loaded" src="https://github.com/user-attachments/assets/dc399436-7970-4499-8dcf-8980c76baf87" />
+
+* **Description:** A very heavy and expensive weapon, meant for knights. Capable of spewing fire on the enemy and inflicting terrifying wounds, despite its low penetrative power. Due to its very limited range, its built in a way where its weight can be utilised for defence, allowing for striking attacks, and thrusting ones, with its embedded spear point.
+* **Type:** `Firearm, Two Handed`
+* **Value:** `4500`
+* **Condition:** `75`
+* **Damage Type:** `Fire`
+* **Damage Min.:** `40`
+* **Damage Max.:** `85`
+* **Armor Ignore%:** `15%`
+* **Dmg vs Armor:** `160%`
+* **Headshot Mod:** `+10%`
+* **Bonus Hit Chance:** `-5%`
+* **Range:** `1 - 2`
+* **Weight:** `-18`
+* **Skills**:
+   * Fire / Reload Handgonne
+   * Improvised Strike
+   * Heavy Thrust
+* **Extra Effects:** Can shoot in melee range too
+* **How To Obtain:** Can be looted from Flammenritter enemies. Also expensively sold at weaponsmiths.
+
+#### Feuerspeier (Named)
+<img width="138" height="51" alt="pov_icon_named_feuerspeier_loaded" src="https://github.com/user-attachments/assets/1a3bbd1d-42ae-4936-a3c9-0e7d9de941ec" />
+
+* **Description:** A very heavy and expensive weapon. Built on high quality cherry wood, and decorated with intricate ornaments, it could decorate a lord\'s hall just as well as it dominates the battlefield. Its golden mouth spews fire on its enemies, whereas its tip point can inflict terrible wounds from up close. A very rare and expensive piece indeed...
+* **Type:** `Firearm, Two Handed`
+* **Value:** `7000`
+* **Condition:** `75`
+* **Damage Type:** `Fire`
+* **Damage Min.:** `40`
+* **Damage Max.:** `85`
+* **Armor Ignore%:** `15%`
+* **Dmg vs Armor:** `160%`
+* **Headshot Mod:** `+10%`
+* **Bonus Hit Chance:** `-5%`
+* **Range:** `1 - 2`
+* **Weight:** `-18`
+* **Skills**:
+   * Fire / Reload Handgonne
+   * Improvised Strike
+   * Heavy Thrust
+* **Extra Effects:** 
+   * Can shoot in melee range too
+   * Melee skills of this weapon do +10% Damage
+* **How To Obtain:** Can be looted from champion Flammenritter enemies. Also rarely and expensively sold at weaponsmiths.
+
 ## Ammo
 
 ### Bow
