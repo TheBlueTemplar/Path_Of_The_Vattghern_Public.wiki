@@ -61,7 +61,7 @@
      * Vatt'ghern
 * **Talents:**
    * Minimum 1 on M.Skill, M.Defm and Initiative
-* **Base Stats:**
+* **Base Stats: (not accounting for traits, talents, and other factors)**
 
 | Icon | Stat | Min | Max | Average |
 | :--- | :--- | :---: | :---: | :---: |
