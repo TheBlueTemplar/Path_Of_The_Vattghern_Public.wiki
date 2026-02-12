@@ -328,11 +328,39 @@
 
 ## Accessory
 
+### Vatt'ghern Medallion
+<img width="70" height="70" alt="pov_vattghern_medallion" src="https://github.com/user-attachments/assets/c16adba4-993b-47e5-8035-c7af965f1203" />
+
+* **Description:** A Vatt'ghern medallion, forged from silver and iron and darkened with age, bears the symbol of a fierce wolf, its eyes glinting with a crimson hue. Worn by the few who have faced the Trial of the Grasses, it serves as both a mark of honor and a reminder of the bloodshed endured to become something more than human. Only effective when worn by a vattghern.
+* **Value:** `1000`
+* **Weight:** `0`
+* **Effect:** 
+   * Only benefits a Vatt'ghern Wearer
+   * +10 Resolve
+   * +10 Threat
+   * +5% Damage vs Mutants, Spirits, Undead and Beasts
+* **How to Obtain:** Reward from the "Get a Vattghern" ambition. Can be crafted after that
+
+### Silver Gauntlets
+<img width="70" height="70" alt="pov_silver_gauntlets" src="https://github.com/user-attachments/assets/48cffd74-36ea-45bf-b4a6-0ffc50d66b29" />
+
+* **Description:** A pair of armored gauntlets with silver plated spikes on the knuckles that can certainly pack a punch, especially when these are directed to beasts and mutants.
+* **Value:** `3250`
+* **Weight:** `3`
+* **Effect:** 
+   * Increases Unarmed Damage vs beasts, mutants, undead and spirits by 35%
+   * + 8 - 14 Unarmed Damage
+   * + 3 - 6 Choke Damage
+   * Unarmed attacks are 70% Effective vs Armor, and ignore 25% of enemy armor
+* **How to Obtain:** Reward from the "Get a Vattghern" ambition. Can be crafted after that
+
 ## Armor
 
 ### Tier V - Attachment
 
 ## Shields
+
+## Tools
 
 ## Loot
 
