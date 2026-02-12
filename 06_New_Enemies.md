@@ -421,8 +421,30 @@
   * Scaled: ---
   * Legendary: Overwhelm, Dodge
 * Active Abilities:
-  * **Ghost Slash**
-    
+<img width="56" height="56" alt="pov_active_ghost_slash" src="https://github.com/user-attachments/assets/05c43fd9-9b65-4ff4-9753-a09911062b03" />
+
+* **Ghost Slash**
+  * **Ap Cost:** `4`
+  * **Fatigue Cost:** `10` 
+  * **Damage:** 47 - 67, 55% Armor Ignore, 55% Armor Effectiveness.
+  * **Target:** Single Targer. 1 Range.
+
+<img width="56" height="56" alt="pov_active_ghost_split" src="https://github.com/user-attachments/assets/290acc1a-3d3c-42d8-90fc-9b64479ef488" />
+
+* **Ghost Split**
+  * **Ap Cost:** `6`
+  * **Fatigue Cost:** `30` 
+  * **Damage:** 42 - 62, 55% Armor Ignore, 50% Armor Effectiveness, -4% Hit Chance.
+  * **Target:** AOE Targeted. 1 Range. "Split" type attack (target + one behind it)
+
+<img width="56" height="56" alt="pov_active_ghost_swing" src="https://github.com/user-attachments/assets/033b099e-1b33-45c4-a289-a046d385b0e2" />
+
+* **Ghost Swing**
+  * **Ap Cost:** `6`
+  * **Fatigue Cost:** `30` 
+  * **Damage:** 42 - 62, 55% Armor Ignore, 50% Armor Effectiveness, -4% Hit Chance.
+  * **Target:** AOE Targeted. 1 Range. "Swing" type attack (3 Target Arc)
+
 * Equipment
   * None
 * Additional Loot
