@@ -76,6 +76,47 @@
    * Also, Consecrates any undead hit (damaging and debuffing them)
 * **How To Obtain:** Can be found in weaponsmiths
 
+#### Rough Staff
+<img width="56" height="114" alt="pov_icon_rough_staff" src="https://github.com/user-attachments/assets/d85038dd-5109-4f6c-97ac-ab018c99f21b" />
+
+* **Description:** A roughly made staff, from a person far detached from civilized life. A powerful green orb is embedded at its tip. A required instrument for spellcasting.
+* **Type:** `Polearm, Staff, Magic Staff, Two Handed, Ranged`
+* **Value:** `750`
+* **Condition:** `85`
+* **Damage Min.:** `30`
+* **Damage Max.:** `40`
+* **Armor Ignore%:** `25%`
+* **Dmg vs Armor:** `80%`
+* **Headshot Mod:** `---`
+* **Range:** `2`
+* **Weight:** `-4`
+* **Skills**:
+   * Staff Bash
+   * Staff Knock Out
+* **Extra Effects:** Allows the use of magic
+* **How To Obtain:** Can be looted from Rogue Seer Enemies.
+
+#### Rough Staff (Named)
+<img width="56" height="114" alt="pov_icon_named_rough_staff" src="https://github.com/user-attachments/assets/631203a1-ea59-4309-a74c-6b5018eb62cf" />
+
+* **Description:** An excellently made seer staff. Filled with power, its orb has almost burst, overloaded with energy .It provides a great catalyst for spellcasting.
+* **Type:** `Polearm, Staff, Magic Staff, Two Handed, Ranged`
+* **Value:** `3750`
+* **Condition:** `85`
+* **Damage Min.:** `30`
+* **Damage Max.:** `40`
+* **Armor Ignore%:** `25%`
+* **Dmg vs Armor:** `80%`
+* **Headshot Mod:** `---`
+* **Range:** `2`
+* **Weight:** `-4`
+* **Skills**:
+   * Staff Bash
+   * Staff Knock Out
+* **Extra Effects:** 
+   * Allows the use of magic
+   * Skills used with this staff do 15% more damage and cost 10% less fatigue
+* **How To Obtain:** Can be looted from Champion Seer Enemies.
 
 ### Ranged Weapons
 
