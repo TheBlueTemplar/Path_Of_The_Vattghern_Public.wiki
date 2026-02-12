@@ -7,21 +7,75 @@
 
 #### Vatt'ghern Sword
 <img width="76" height="88" alt="pov_icon_witchersword" src="https://github.com/user-attachments/assets/57fc116e-67b4-48cc-8851-afe8da5a263a" />
-<img width="70" height="70" alt="pov_witchersword_70x70" src="https://github.com/user-attachments/assets/4362fd37-5c47-4e6d-807c-c630e7dd7d06" />
 
 * **Description:** A long silver sword. Much lighter than its counterparts, carefully crafted and perfectly balanced, ideal for slaying monsters.Its reinforced silver structure and coating perfect for fighting anything beastly and supernatural.
-* **Type:**
-* **Value:**
-* **Condition:**
-* **Damage Min.:**
-* **Damage Max.:**
-* **Armor Ignore%:**
-* **Dmg vs Armor:**
-* **Headshot Mod:**
-* **Weight:**
+* **Type:** `Sword, Two Handed, Legendary Weapon`
+* **Value:** `10.000`
+* **Condition:** `160`
+* **Damage Min.:** `82`
+* **Damage Max.:** `92`
+* **Armor Ignore%:** `30%`
+* **Dmg vs Armor:** `110%`
+* **Headshot Mod:** `+12%`
+* **Range:** `1`
+* **Weight:** `-9`
+* **Skills**:
+   * Slash
+   * Overhead Strike
+   * Split
+   * Swing
+   * Riposte
 * **Extra Effects:**
+   * +5% Sign Intensity
+   * Less effective if wielded by non-Vatt'ghern
+   * Deals +20% Damage vs monsters and spirits.
+   * Deals +10% Damage vs mutants and undead
+* **How To Obtain:** Available either as a starting weapon for Vatt'ghern origins. Otherwise, it is obtainable via a specific ambition to craft it. (Must have a Vatt'ghern with level 10+)
 
 ### Melee Weapons
+
+#### Whip - Mace
+<img width="114" height="114" alt="pov_icon_mace_whip" src="https://github.com/user-attachments/assets/fca890d4-58da-4bb2-a954-747acac36a01" />
+
+* **Description:** An eccentric weapon combining the qualities of the flail and the whip. It is in many ways impractical and hard to handle, only a skilled individual could use this properly
+* **Type:** `Flail, Two Handed, Cultist`
+* **Value:** `3.000`
+* **Condition:** `70`
+* **Damage Min.:** `30`
+* **Damage Max.:** `60`
+* **Armor Ignore%:** `30%`
+* **Dmg vs Armor:** `90%`
+* **Headshot Mod:** `+10%`
+* **Range:** `1 - 3`
+* **Weight:** `-14`
+* **Skills**:
+   * Flail Whip (3 - Range attack, weaker on range 1)
+   * Pound
+* **Extra Effects:** None
+* **How To Obtain:** Can be found in weaponsmiths
+
+#### Whip - Mace (Named)
+<img width="114" height="114" alt="pov_icon_mace_whip_named" src="https://github.com/user-attachments/assets/37c06f8c-a46c-48bf-83de-1e65f974ab09" />
+
+* **Description:** An ancient relic. No one knows about its origin, or why it retaining a pristine condition despite its obvious centuries of use. It is like a morning star, tied at the end of a metal whip. While elaborate in it's design, it is in many ways impractical and hard to handle, only a skilled individual could use this properly. It appears to bear traces of an old blessing or enchantment against undead.
+* **Type:** `Flail, Two Handed, Cultist, Named`
+* **Value:** `4.000`
+* **Condition:** `80`
+* **Damage Min.:** `30`
+* **Damage Max.:** `60`
+* **Armor Ignore%:** `30%`
+* **Dmg vs Armor:** `100%`
+* **Headshot Mod:** `+10%`
+* **Range:** `1 - 3`
+* **Weight:** `-14`
+* **Skills**:
+   * Flail Whip (3 - Range attack, weaker on range 1)
+   * Pound
+* **Extra Effects:** 
+   * +12% Damage vs Undead
+   * Also, Consecrates any undead hit (damaging and debuffing them)
+* **How To Obtain:** Can be found in weaponsmiths
+
 
 ### Ranged Weapons
 
