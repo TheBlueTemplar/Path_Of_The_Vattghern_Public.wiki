@@ -23,7 +23,8 @@ The Autopsy system allows players to dissect the corpses of monsters to extract 
 
 ## Mechanics
 
-* Dissecting a corpse requires a brother with specific skills, typically **Field Triage** for biological creatures or **Potion Brewer** for magical or ethereal ones. 
+* Dissecting a corpse requires a brother with specific skills, typically **Field Triage** <img width="30" height="30" alt="MaxMedsT1" src="https://github.com/user-attachments/assets/85114a47-20cc-4aff-94cd-8d6f5d96e160" />
+ for biological creatures or **Potion Brewer** <img width="30" height="30" alt="potion_circle" src="https://github.com/user-attachments/assets/b8f8cc2e-1de6-4635-843f-b78dd65ff2a5" /> for magical or ethereal ones. 
 * Each autopsy has a base chance to yield a **Mutagen** and several other monster-specific parts or loot. 
 * Higher-tier enemies (tier 2+ corpses, like from white direwolves as example) generally offer higher drop rates
 * High-tier corpses also offer the chance for mutation upgrades
