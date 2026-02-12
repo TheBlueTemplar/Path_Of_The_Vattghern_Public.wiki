@@ -21,7 +21,7 @@
 * Base Stats
 
 | Icon | Stat | Value | Scale Bonus (Day 200) | Legendary Bonus (Day 200) |
-| :--- | :--- | :--- | :--- | :--- |
+| :--- | :--- | :---: | :---: | :---: |
 | <img width="30" height="30" alt="xp_received" src="https://github.com/user-attachments/assets/97b036f3-0904-422d-893a-751180f6352f" /> | `XP` | 275 | --- | --- |
 | <img width="30" height="30" alt="action_points" src="https://github.com/user-attachments/assets/2c2eb6e9-5da2-4d85-a8d1-34088cde4d38" /> | `Action Points` | 9 | --- | --- |
 | <img width="30" height="30" alt="health" src="https://github.com/user-attachments/assets/9fe7c716-adac-48d0-9454-18dfba62c371" /> | `Hitpoints` | 72 | +20 | +10 |
@@ -68,7 +68,7 @@
 * Base Stats
 
 | Icon | Stat | Value | Scale Bonus (Day 200) | Legendary Bonus (Day 200) |
-| :--- | :--- | :--- | :--- | :--- |
+| :--- | :--- | :---: | :---: | :---: |
 | <img width="30" height="30" alt="xp_received" src="https://github.com/user-attachments/assets/97b036f3-0904-422d-893a-751180f6352f" /> | `XP` | 600 | --- | --- |
 | <img width="30" height="30" alt="action_points" src="https://github.com/user-attachments/assets/2c2eb6e9-5da2-4d85-a8d1-34088cde4d38" /> | `Action Points` | 10 | --- | --- |
 | <img width="30" height="30" alt="health" src="https://github.com/user-attachments/assets/9fe7c716-adac-48d0-9454-18dfba62c371" /> | `Hitpoints` | 60 | +20 | +10 |
@@ -118,7 +118,7 @@
 * Base Stats
 
 | Icon | Stat | Value | Scale Bonus (Day 200) | Legendary Bonus (Day 200) |
-| :--- | :--- | :--- | :--- | :--- |
+| :--- | :--- | :---: | :---: | :---: |
 | <img width="30" height="30" alt="xp_received" src="https://github.com/user-attachments/assets/97b036f3-0904-422d-893a-751180f6352f" /> | `XP` | 325 | --- | --- |
 | <img width="30" height="30" alt="action_points" src="https://github.com/user-attachments/assets/2c2eb6e9-5da2-4d85-a8d1-34088cde4d38" /> | `Action Points` | 9 | --- | --- |
 | <img width="30" height="30" alt="health" src="https://github.com/user-attachments/assets/9fe7c716-adac-48d0-9454-18dfba62c371" /> | `Hitpoints` | 80 | +20 | +10 |
@@ -167,7 +167,7 @@
 * Base Stats
 
 | Icon | Stat | Value | Scale Bonus (Day 200) | Legendary Bonus (Day 200) |
-| :--- | :--- | :--- | :--- | :--- |
+| :--- | :--- | :---: | :---: | :---: |
 | <img width="30" height="30" alt="xp_received" src="https://github.com/user-attachments/assets/97b036f3-0904-422d-893a-751180f6352f" /> | `XP` | 700 | --- | --- |
 | <img width="30" height="30" alt="action_points" src="https://github.com/user-attachments/assets/2c2eb6e9-5da2-4d85-a8d1-34088cde4d38" /> | `Action Points` | 10 | --- | --- |
 | <img width="30" height="30" alt="health" src="https://github.com/user-attachments/assets/9fe7c716-adac-48d0-9454-18dfba62c371" /> | `Hitpoints` | 55 | +15 | +7 |
@@ -213,7 +213,7 @@
 * Base Stats
 
 | Icon | Stat | Value | Scale Bonus (Day 200) | Legendary Bonus (Day 200) |
-| :--- | :--- | :--- | :--- | :--- |
+| :--- | :--- | :---: | :---: | :---: |
 | <img width="30" height="30" alt="xp_received" src="https://github.com/user-attachments/assets/97b036f3-0904-422d-893a-751180f6352f" /> | `XP` | 525 | --- | --- |
 | <img width="30" height="30" alt="action_points" src="https://github.com/user-attachments/assets/2c2eb6e9-5da2-4d85-a8d1-34088cde4d38" /> | `Action Points` | 9 | --- | --- |
 | <img width="30" height="30" alt="health" src="https://github.com/user-attachments/assets/9fe7c716-adac-48d0-9454-18dfba62c371" /> | `Hitpoints` | 175 | +29| +25 |
@@ -266,7 +266,7 @@
 * Base Stats
 
 | Icon | Stat | Value | Scale Bonus (Day 200) | Legendary Bonus (Day 200) |
-| :--- | :--- | :--- | :--- | :--- |
+| :--- | :--- | :---: | :---: | :---: |
 | <img width="30" height="30" alt="xp_received" src="https://github.com/user-attachments/assets/97b036f3-0904-422d-893a-751180f6352f" /> | `XP` | 300 | --- | --- |
 | <img width="30" height="30" alt="action_points" src="https://github.com/user-attachments/assets/2c2eb6e9-5da2-4d85-a8d1-34088cde4d38" /> | `Action Points` | 9 | --- | --- |
 | <img width="30" height="30" alt="health" src="https://github.com/user-attachments/assets/9fe7c716-adac-48d0-9454-18dfba62c371" /> | `Hitpoints` | 100 | +25| +20 |
@@ -312,7 +312,7 @@
 * Base Stats
 
 | Icon | Stat | Value | Scale Bonus (Day 200) | Legendary Bonus (Day 200) |
-| :--- | :--- | :--- | :--- | :--- |
+| :--- | :--- | :---: | :---: | :---: |
 | <img width="30" height="30" alt="xp_received" src="https://github.com/user-attachments/assets/97b036f3-0904-422d-893a-751180f6352f" /> | `XP` | 900 | --- | --- |
 | <img width="30" height="30" alt="action_points" src="https://github.com/user-attachments/assets/2c2eb6e9-5da2-4d85-a8d1-34088cde4d38" /> | `Action Points` | 9 | --- | --- |
 | <img width="30" height="30" alt="health" src="https://github.com/user-attachments/assets/9fe7c716-adac-48d0-9454-18dfba62c371" /> | `Hitpoints` | 180 | +25| +25 |
@@ -343,7 +343,7 @@
 * Base Stats
 
 | Icon | Stat | Value | Scale Bonus (Day 200) | Legendary Bonus (Day 200) |
-| :--- | :--- | :--- | :--- | :--- |
+| :--- | :--- | :---: | :---: | :---: |
 | <img width="30" height="30" alt="xp_received" src="https://github.com/user-attachments/assets/97b036f3-0904-422d-893a-751180f6352f" /> | `XP` | 1600 | --- | --- |
 | <img width="30" height="30" alt="action_points" src="https://github.com/user-attachments/assets/2c2eb6e9-5da2-4d85-a8d1-34088cde4d38" /> | `Action Points` | 10 | --- | --- |
 | <img width="30" height="30" alt="health" src="https://github.com/user-attachments/assets/9fe7c716-adac-48d0-9454-18dfba62c371" /> | `Hitpoints` | 250 | +33 | +25 |
@@ -393,7 +393,7 @@
 * Base Stats
 
 | Icon | Stat | Value | Scale Bonus (Day 200) | Legendary Bonus (Day 200) |
-| :--- | :--- | :--- | :--- | :--- |
+| :--- | :--- | :---: | :---: | :---: |
 | <img width="30" height="30" alt="xp_received" src="https://github.com/user-attachments/assets/97b036f3-0904-422d-893a-751180f6352f" /> | `XP` | 425 | --- | --- |
 | <img width="30" height="30" alt="action_points" src="https://github.com/user-attachments/assets/2c2eb6e9-5da2-4d85-a8d1-34088cde4d38" /> | `Action Points` | 9 | --- | --- |
 | <img width="30" height="30" alt="health" src="https://github.com/user-attachments/assets/9fe7c716-adac-48d0-9454-18dfba62c371" /> | `Hitpoints` | 125 | +100 | +50 |
@@ -468,7 +468,7 @@
 * Base Stats
 
 | Icon | Stat | Value | Scale Bonus (Day 200) | Legendary Bonus (Day 200) |
-| :--- | :--- | :--- | :--- | :--- |
+| :--- | :--- | :---: | :---: | :---: |
 | <img width="30" height="30" alt="xp_received" src="https://github.com/user-attachments/assets/97b036f3-0904-422d-893a-751180f6352f" /> | `XP` | 750 | --- | --- |
 | <img width="30" height="30" alt="action_points" src="https://github.com/user-attachments/assets/2c2eb6e9-5da2-4d85-a8d1-34088cde4d38" /> | `Action Points` | 9 | --- | --- |
 | <img width="30" height="30" alt="health" src="https://github.com/user-attachments/assets/9fe7c716-adac-48d0-9454-18dfba62c371" /> | `Hitpoints` | 1 | ---- | --- |
