@@ -413,8 +413,79 @@
 
 ## Tools
 
-## Loot
+### Vatt'ghern Poison Flask
+<img width="70" height="70" alt="pov_vattghern_poison_flask" src="https://github.com/user-attachments/assets/d93b7b1f-a760-4d4a-89fa-61aeecb03e9a" />
 
-## Special
+* **Description:** A flask of oil laced with concentrated vattghern poison. Can be used to coat your weapons and arrowtips.
+* **Value:** `600`
+* **Weight:** `2`
+* **Effect:** Allows the user to coat their weapon with Vatt'ghern poison, which damages and debuffs the enemy hit.
+* **How to Get:** Craftable, if you have a Vatt'ghern with the spider mutation
+
+### Silvering Kit
+<img width="70" height="70" alt="pov_silvering_kit" src="https://github.com/user-attachments/assets/10276546-4d03-43d2-8283-c7ea85f80a64" />
+
+* **Description:** A special kit, frequently sought after by professional monster hunters. It contains special oils and alloys for coating a weapon with silver. The special mixture digs into the metals of the weapon itself, giving it potent properties against monstrous and supernatural enemies, though it overall weakens the weapon's durability, and efficiency against humans.
+* **Value:** `2000`
+* **Effect:** Coats the user's weapon in silver, granting it +15% damage vs enemy beasts (half of that bonus vs undead or mutants), increases the weapon's value by 20%, but also reduces its damage vs other enemies by 5%, and reduces the weapon's max durability by 15%
+* **How to Get:** You can buy that in armor or weapon smiths.
+
+### Reading Notes
+<img width="70" height="70" alt="pov_reading_notes" src="https://github.com/user-attachments/assets/a6d6cba4-f100-403d-9088-be1bcff26b4f" />
+
+* **Description:** Notes on spare paper. Contain simple letters, tied to sketches of objects, some simple words, simple grammar rules and even some exercises. With the help of an educated fellow, and some spare time, one could learn to read using this, though the process wouldnt necessarily be pleasant.
+* **Value:** `750`
+* **Effect:** Use on a capable brother so they can learn to read. Requires having an educated fellow in the company, for this item to work. Learning to read takes a few days, and debuffs the brother who is learning for that time.
+* **How to Get:** Obtainable only after a specific encounter to help educate on of your bros
+
+## Loot
+*Regarding PoV, the items classified as "loot" are the ones that you can find from enemies, and their only purpose is to sell them somewhere to make some money.*
+
+### Ivory Spine Shard
+<img width="70" height="70" alt="pov_inventory_loot_ivory_spine_shard" src="https://github.com/user-attachments/assets/bba102a6-f597-4e00-bef5-633c8b1269c1" />
+
+* **Description:** A smooth, curved piece of bone, cold to the touch and bleached to a pale, unnatural white, harvested from the remains of the vile flesh golem. Though it resembles a fragment of spine, no known beast — or man — has vertebrae shaped quite like this. It shows no signs of decay, as if death itself refuses to claim it. Collectors would be looking for something like this.
+* **Value:** `425`
+* **How to Get:** Obtainable from dissecting a Flesh Golem Corpse
+
+### Old Heirloom Crest
+<img width="70" height="70" alt="pov_inventory_loot_old_crest" src="https://github.com/user-attachments/assets/4b249b3e-4845-496a-8f8a-7ba22efefee8" />
+
+* **Description:** You have no idea how this has survived prior combat, and maybe centuries of age, but it is a finely decorated heirloom, with the crest of a lineage you cannot even begin to understand and recognize. Even if worn out, this could be sold to collectors, and has some innate value if melted down.
+* **Value:** `575`
+* **How to Get:** Obtainable from dissecting a Rustungheist Corpse
+
+## Special Loot
+*In PoV, "Special" loot drops / items are a new item category, where these items can either sell for a lot of money like the loot ones, or they could also be used for crafting some rare things, like monster drops*
+
+### Ghost Plates
+<img width="70" height="70" alt="pov_inventory_special_ghost_plates" src="https://github.com/user-attachments/assets/7dfc9019-e319-4238-907a-5f9583bce526" />
+
+* **Description:** A few pieces from the armor of a banished rustungghest, each fragment still hrumming with faint traces from the unique essence of their former master. Though they might appear useless at a first glance, but they could be used to reinforce existing armor with their unique properties - or just polished and sold for a decent amount.
+* **Value:** `750`
+* **How to Get:** Obtainable from dissecting a Rustungheist Corpse
+
+### Infused Shards
+<img width="70" height="70" alt="pov_inventory_special_infused_shards" src="https://github.com/user-attachments/assets/a9b685f8-1568-47c2-92cf-9fdcc3b18750" />
+
+* **Description:** Shards splintered from the blade of a Swertgeist, each fragment still hrumming with the unique essence of its former master. They whisper faintly when held too long, as if longing to be made whole again. Though fragile in form, their cursed energy makes them a prized trophy for those daring enough to pry them from a wraith's fading weapon. Additionally, some creative individuals could find use for them... WIP ITEM, CANNOT CRAFT ANYTHING FROM IT NOW - SELL IT INSTEAD
+* **Value:** `800`
+* **How to Get:** Obtainable from dissecting a Swertgeist Corpse
+
+### Rot Essence
+<img width="70" height="70" alt="pov_inventory_special_rot_essence" src="https://github.com/user-attachments/assets/3ff4ae1a-32c7-464c-884b-e12279823f25" />
+
+* **Description:** A sealed glass vial containing an extremely rare sluggish, dark orange fluid that clings to the glass like tar, harvested from a dead flesh golem. It pulses faintly, as if something inside still breathes. The stench is foul even through the seal. Whatever this substance is, it seems to resist both time and flame. This could prove extremely useful in preparing some truly dreadful things. Alternatively, there are people out there who would pay a lot for this.
+* **Value:** `1245`
+* **How to Get:** Obtainable from dissecting a Flesh Golem Corpse
 
 ## Trade
+
+### Silver Ingots
+<img width="70" height="70" alt="pov_inventory_trade_silver_bars" src="https://github.com/user-attachments/assets/5c967898-b504-44a9-a76d-470b05e227cd" />
+
+* **Description:** Silver smolten and cast into ingots for easy transportation. Traders will pay good coin for this.
+* **Value:** `1600`
+* **How to Get:** 
+   * Can be found in settlements with: Gold Mines, Gem Mines, Blast Furnances
+   * Can also be crafted from melting silverware or silver bowls
