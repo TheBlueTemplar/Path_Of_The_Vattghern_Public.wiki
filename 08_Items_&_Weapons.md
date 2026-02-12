@@ -128,8 +128,8 @@
 <img width="70" height="70" alt="pov_silver_arrows_quiver" src="https://github.com/user-attachments/assets/57cb8aa1-50d7-4f61-b145-2f83d22d1582" />
 
 * **Description:** A quiver of arrows whose tips are coated with silver, especially effective against beasts, mutants, and the supernatural, but weak against armor. Is automatically refilled after each battle if you have enough ammunition.
-* **Value:** 1750
-* **Ammo:** 10
+* **Value:** `1750`
+* **Ammo:** `10`
 * **Effect:** 
    * +30% Damage vs Beasts and Undead. Gain half of that bonus vs Mutants
    * Against these enemies, attacks can injure them 15 - 20% more easily
@@ -143,8 +143,8 @@
 <img width="70" height="70" alt="pov_silver_bolts_quiver" src="https://github.com/user-attachments/assets/32724430-7c13-4a94-8f48-33179dba013b" />
 
 * **Description:** A quiver of bolts whose tips are coated with silver, especially effective against beasts, mutants, and the supernatural, but weak against armor. Is automatically refilled after each battle if you have enough ammunition.
-* **Value:** 2000
-* **Ammo:** 10
+* **Value:** `2000`
+* **Ammo:** `10`
 * **Effect:** 
    * +30% Damage vs Beasts and Undead. Gain half of that bonus vs Mutants
    * Against these enemies, attacks can injure them 15 - 20% more easily
@@ -158,8 +158,8 @@
 <img width="70" height="70" alt="pov_silver_bullets_bag" src="https://github.com/user-attachments/assets/8713ad0a-a99e-429f-bc00-f411c1981d34" />
 
 * **Description:** A bag of round bullets, coated with silver, especially effective against beasts, mutants, and the supernatural, but weak against armor. Is automatically refilled after each battle if you have enough ammunition.
-* **Value:** 2250
-* **Ammo:** 5
+* **Value:** `2250`
+* **Ammo:** `5`
 * **Effect:** 
    * +20% Damage vs Beasts and Undead. Gain half of that bonus vs Mutants
    * Against these enemies, attacks can injure them 15 - 20% more easily
@@ -171,8 +171,8 @@
 <img width="70" height="70" alt="pov_flesh_powder_bag" src="https://github.com/user-attachments/assets/ffcc0a2d-ef5a-44e8-ba41-b86199b5ae09" />
 
 * **Description:** A bag of black powder, grotesquely infused with grafted flesh and the essence of rot. Used for arming exotic firearms, to rain death and rot to any enemy, at the cost of damage. Is automatically refilled after each battle if you have enough ammunition, and the stomach for it.
-* **Value:** 750
-* **Ammo:** 5
+* **Value:** `750`
+* **Ammo:** `5`
 * **Effect:** 
    * Inflicts the "Foul Stench" Effect on enemies hit
    * Deals -12% Damage, with -25% Damage vs Armor
@@ -180,6 +180,61 @@
 * **How to Obtain:** Craftable from flesh golem drops
 
 ### Sling
+*Normally Slings do not have or use ammunition. PoV's added ammunition in this case function differently: if one has them equipped and using a sling, then ammo will be consumed normally and their effects will be granted. If that sling ammo runs out, the user can keep shooting using the default rocks ammo that all slings use*
+
+#### Limestone Pebbles
+<img width="70" height="70" alt="pov_pouch_limestone" src="https://github.com/user-attachments/assets/6b81a338-5c3a-45c6-84b8-e995619e91d1" />
+
+* **Description:** A pouch of carefully cut and shaped limestone pebbles, meant to be used as sling ammunition. Lighter than most of other slingstones, they offer increased effective range at the cost of raw power. They are also slightly less fatiguing to use.
+* **Value:** `1000`
+* **Ammo:** `15`
+* **Weight:** `1`
+* **Effect:** 
+   * +1 Attack Range
+   * +30% Armor Ignore
+   * Skills Require 20% less fatigue to use
+   * -15% Damage, and -15% Armor Damage
+* **How to Obtain:** Found in Fletchers
+
+#### Basalt Rocks
+<img width="70" height="70" alt="pov_pouch_basalt" src="https://github.com/user-attachments/assets/41581bdd-8493-4d7b-abca-7fae1a8c88f7" />
+
+* **Description:** A pouch of crude and heavy basalt rocks, meant to be used as sling ammunition. They can cause destructive damage due to their weight, but for the same reason the require much more effort and skill to effectively use, and reduce effective range.
+* **Value:** `1100`
+* **Ammo:** `10`
+* **Weight:** `4`
+* **Effect:** 
+   * -2 Attack Range
+   * Skills Require 50% more fatigue to use
+   * +20% Damage, and +20% Armor Damage
+* **How to Obtain:** Found in Fletchers
+
+#### Pumice Pebbles
+<img width="70" height="70" alt="pov_pouch_pumice" src="https://github.com/user-attachments/assets/be888dfd-d50d-43c8-9c8f-3020c9c1ef7b" />
+
+* **Description:** A pouch of pumice pebbles, meant to be used as sling ammunition. The lightest ammunition known for slings. It is not normally used to do extensive harm, being light and weak. Instead, it is meant to be shot in volume instead, easily so too, and the unique porous formation of this rock makes a powerful whistling sound, which can intimidate those weak of heart.
+* **Value:** `750`
+* **Ammo:** `20`
+* **Weight:** `0`
+* **Effect:** 
+   * +2 Attack Range
+   * Skills Require 35% less fatigue to use and -1 (or -3 for staves) AP
+   * -40% Damage, and -15% Armor Damage
+   * Does a weak morale check on enemies hit. (most effective vs low res. enemies)
+* **How to Obtain:** Found in Fletchers
+
+#### Shatterstones
+<img width="70" height="70" alt="pov_pouch_ifrit" src="https://github.com/user-attachments/assets/70cff7f6-cd66-4c72-9033-2de31ff034ae" />
+
+* **Description:** A pouch of specially crafted ifrit rocks called shatterstones. While they are harder than usual rocks, they have the ability of splitting apart on impact, dousing the enemy with sand, effectively distracting them. Their added weight does come with drawbacks, but they are not as bad as with other heavier rocks.
+* **Value:** `1500`
+* **Ammo:** `8`
+* **Weight:** `2`
+* **Effect:** 
+   * Skills Require 25% more fatigue to use
+   * +10% Damage, and +10% Armor Damage
+   * Enemies hit are Distracted
+* **How to Obtain:** Found in Fletchers
 
 ## Accessory
 
