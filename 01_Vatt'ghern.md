@@ -109,7 +109,7 @@
 #### Vatt'ghern Trait Stats Table
 
 | Icon | Stat | Start Value | Softcapped Value | Kills for Increase | Bonus per Mutation |
-| :--- | :--- | :--- | :--- | :--- | :--- |
+| :--- | :--- | :---: | :---: | :---: | :---: |
 | <img width="30" height="30" alt="action_points" src="https://github.com/user-attachments/assets/d279e9c2-7e8e-4e48-8868-d2559a587b3a" />| `Action Points` | +1 | +2 | 200 | 0.03 |
 | <img width="30" height="30" alt="damage_dealt" src="https://github.com/user-attachments/assets/69fc1107-3504-4152-af8d-4cf9a4a66df5" /> | `Damage` | +1% | +15% | 14 | 0.5 |
 | <img width="30" height="30" alt="health" src="https://github.com/user-attachments/assets/3d5ef010-06ed-46e8-97e7-3da025cd162a" /> | `Regeneration%` | +1% | +15% | 14 | ~1 |
@@ -126,7 +126,7 @@
 #### Vatt'ghern Perks Table
 
 | Icon | Name | Tier | Effect |
-| :--- | :--- | :--- | :--- |
+| :--- | :--- | :---: | :--- |
 |     <img width="56" height="56" alt="pov_sign_defense" src="https://github.com/user-attachments/assets/c17b6ba7-f489-4dd8-b180-65cfa09d81be" /> | `Vatt\'ghern Signs: Defense` | `I` | Grants Access to the `Quen` and `Yrden` Signs. Also gives `+2%` Sign Intensity |
 |     <img width="56" height="56" alt="pov_sign_control" src="https://github.com/user-attachments/assets/85baed57-0aec-49d2-9689-d76f31d6ed94" /> | `Vatt\'ghern Signs: Control` | `II` | Grants Access to the `Aard` and `Axii` Signs. Also gives `+2%` Sign Intensity |
 |     <img width="56" height="56" alt="pov_sign_offense" src="https://github.com/user-attachments/assets/dd3364bc-a32e-45b3-b514-724efa62dc7f" /> | `Vatt\'ghern Signs: Offense` | `III` | Grants Access to the `Igni` and `Bront` Signs. Also gives `+2%` Sign Intensity |
