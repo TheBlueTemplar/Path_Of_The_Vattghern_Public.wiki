@@ -248,3 +248,86 @@
   * Gets bonus Resolve and direct damage
 * Tips
   * These ones are a pain train. Recommended to use powerful anti-armor tools/attacks, debuffs, and kill them off quickly. Careful when approaching them in melee. They will do less ranged damage in rain.
+
+## Faction: Mutants
+*Technically a sub-faction of the bandits/brigands*
+
+### Forsaken
+<img width="153" height="154" alt="Screenshot_266" src="https://github.com/user-attachments/assets/996ad18e-8e2d-4018-b25d-ef25f591cc71" />
+
+* Description
+  * The forsaken are brigands who mutated to the point that they have lost all sanity and humanity. Heavy armor, heavy hitters. They always have at least 2 mutations! (meaning also an opportunity for getting mutagens...)
+  * They are part of the bandit faction, and as such, they will take over a few of the bandit locations
+* Appearance
+  * Their spawn rate (both location and roaming party - wise) is scaled over days passed, starting from 10% of all bandit locations and parties on day one, to 25% on day 200. (For a few first days, roaming parties wont spawn to give breathing room)
+  * The new location they spawn in has some custom and unique art, you will be able to tell it apart
+<img width="219" height="195" alt="Screenshot_267" src="https://github.com/user-attachments/assets/51d9af5b-c683-4f90-b002-f3e618167b01" />
+
+* Base Stats
+
+| Icon | Stat | Value | Scale Bonus (Day 200) | Legendary Bonus (Day 200) |
+| :--- | :--- | :--- | :--- | :--- |
+| <img width="30" height="30" alt="xp_received" src="https://github.com/user-attachments/assets/97b036f3-0904-422d-893a-751180f6352f" /> | `XP` | 300 | --- | --- |
+| <img width="30" height="30" alt="action_points" src="https://github.com/user-attachments/assets/2c2eb6e9-5da2-4d85-a8d1-34088cde4d38" /> | `Action Points` | 9 | --- | --- |
+| <img width="30" height="30" alt="health" src="https://github.com/user-attachments/assets/9fe7c716-adac-48d0-9454-18dfba62c371" /> | `Hitpoints` | 100 | +25| +20 |
+| <img width="30" height="30" alt="bravery" src="https://github.com/user-attachments/assets/002192e0-d251-4c60-843b-0d97970456e5" /> | `Resolve` | 75 | +28 | +10 |
+| <img width="30" height="30" alt="fatigue" src="https://github.com/user-attachments/assets/6d48a40d-f8e1-46db-94ea-1a4eafa0abfb" /> | `Fatigue` | 155 | --- | --- |
+| <img width="30" height="30" alt="melee_skill" src="https://github.com/user-attachments/assets/3dbdfa57-6739-4412-85b9-492f126e84d2" /> | `Melee Skill` | 68 | +9 | +10 |
+| <img width="30" height="30" alt="ranged_skill" src="https://github.com/user-attachments/assets/f9ace0ea-53e9-4912-8ef5-8e41eb1263f8" /> | `Ranged Skill` | 50 | --- | --- |
+| <img width="30" height="30" alt="melee_defense" src="https://github.com/user-attachments/assets/f8baa9b8-bda1-43b2-ba5d-75739674fcc1" /> | `Melee Defense` | 10 | +11 | +5 |
+| <img width="30" height="30" alt="ranged_defense" src="https://github.com/user-attachments/assets/a1da11ff-6619-47a9-a06b-dd0d87d3f237" /> | `Ranged Defense` | 12 | +8 | +5 |
+| <img width="30" height="30" alt="initiative" src="https://github.com/user-attachments/assets/d2a339b3-070f-4b9b-9764-fe11ed3e1526" /> | `Initiative` | 90 | +9 | --- |
+| <img width="30" height="30" alt="armor_body" src="https://github.com/user-attachments/assets/f176da59-9eb6-4cd0-81df-8d2dc61b1c81" /> | `Base Body Armor` | 20 | --- | --- |
+| <img width="30" height="30" alt="armor_head" src="https://github.com/user-attachments/assets/fa44aee5-7d8d-4074-b569-e11bf25ba88b" /> | `Base Head Armor` | 20 | --- | --- |
+| <img width="30" height="30" alt="fatigue" src="https://github.com/user-attachments/assets/25fd7b0e-cc12-44d0-a6d1-eb09c2921fa4" /> | `Fatigue Recovery` | 18 | --- | --- |
+
+* Bonus Stats
+  * Until 200 (Scaling): +10% Damage
+* Skills
+  * Base: Brawny, Battle Forged, Recover, Hold Out, Reach Advantage, Berserk
+  * Scaled: Underdog, True Believer, Smackdown, Muscularity, Second Wind, Assured Conquest, Perfect Fit, Lone Wolf
+  * Legendary: Colossus, Iron Jaw, Crippling Strikes
+* Equipment
+  * Weapon (Main): Greataxe / 2H Flail / Military Goedendag / Goedendag / 2H Flanged Mace / 2H Mace / 2H Club / Warbrand / Billhook / Longaxe
+  * Weapon (Secondaty): None
+  * Armor: `250 - 350`
+  * Helmet: `220 - 310`
+* Additional Loot
+  * (25%) Forsaken Corpse
+* Champion Variant
+  * Gets named versions of the aforementioned weapons
+  * Gets Fearsome Perk
+  * Gets bonus direct damage
+* Tips
+  * This enemy is pretty much a dps check, and early game filter - avoid them during that time -. As the game progresses, the player will have more tools at their disposal to deal with them. Make use of their mutations weaknesses, and also make use of anything effective vs mutants. They can prove excellent for farming mutagens
+
+### Forsaken (High)
+<img width="135" height="146" alt="Screenshot_268" src="https://github.com/user-attachments/assets/ede92c86-1a61-4129-bb12-c0bb36a2b60a" />
+
+* Description
+  * This is a late game, scaled up version of the original forsaken. Difference is that they are always champions, and they have increased base stats. The other details wont be repeated, as they are the same
+* Appearance
+  * They make a small part of late-game forsaken parties.
+
+* Base Stats
+
+| Icon | Stat | Value | Scale Bonus (Day 200) | Legendary Bonus (Day 200) |
+| :--- | :--- | :--- | :--- | :--- |
+| <img width="30" height="30" alt="xp_received" src="https://github.com/user-attachments/assets/97b036f3-0904-422d-893a-751180f6352f" /> | `XP` | 900 | --- | --- |
+| <img width="30" height="30" alt="action_points" src="https://github.com/user-attachments/assets/2c2eb6e9-5da2-4d85-a8d1-34088cde4d38" /> | `Action Points` | 9 | --- | --- |
+| <img width="30" height="30" alt="health" src="https://github.com/user-attachments/assets/9fe7c716-adac-48d0-9454-18dfba62c371" /> | `Hitpoints` | 180 | +25| +25 |
+| <img width="30" height="30" alt="bravery" src="https://github.com/user-attachments/assets/002192e0-d251-4c60-843b-0d97970456e5" /> | `Resolve` | 120 | +28 | +12 |
+| <img width="30" height="30" alt="fatigue" src="https://github.com/user-attachments/assets/6d48a40d-f8e1-46db-94ea-1a4eafa0abfb" /> | `Fatigue` | 170 | --- | --- |
+| <img width="30" height="30" alt="melee_skill" src="https://github.com/user-attachments/assets/3dbdfa57-6739-4412-85b9-492f126e84d2" /> | `Melee Skill` | 75 | +9 | +12 |
+| <img width="30" height="30" alt="ranged_skill" src="https://github.com/user-attachments/assets/f9ace0ea-53e9-4912-8ef5-8e41eb1263f8" /> | `Ranged Skill` | 65 | --- | --- |
+| <img width="30" height="30" alt="melee_defense" src="https://github.com/user-attachments/assets/f8baa9b8-bda1-43b2-ba5d-75739674fcc1" /> | `Melee Defense` | 20 | +11 | +7 |
+| <img width="30" height="30" alt="ranged_defense" src="https://github.com/user-attachments/assets/a1da11ff-6619-47a9-a06b-dd0d87d3f237" /> | `Ranged Defense` | 18 | +8 | +7 |
+| <img width="30" height="30" alt="initiative" src="https://github.com/user-attachments/assets/d2a339b3-070f-4b9b-9764-fe11ed3e1526" /> | `Initiative` | 90 | +9 | --- |
+| <img width="30" height="30" alt="armor_body" src="https://github.com/user-attachments/assets/f176da59-9eb6-4cd0-81df-8d2dc61b1c81" /> | `Base Body Armor` | 50 | --- | --- |
+| <img width="30" height="30" alt="armor_head" src="https://github.com/user-attachments/assets/fa44aee5-7d8d-4074-b569-e11bf25ba88b" /> | `Base Head Armor` | 50 | --- | --- |
+| <img width="30" height="30" alt="fatigue" src="https://github.com/user-attachments/assets/25fd7b0e-cc12-44d0-a6d1-eb09c2921fa4" /> | `Fatigue Recovery` | 25 | --- | --- |
+
+* Bonus Stats
+  * Until 200 (Scaling): +20% Damage
+* Skills
+  * Just like normal forsaken, with the addition of Battleheart (instead of Underdog)
