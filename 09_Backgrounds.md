@@ -29,6 +29,36 @@
    * Highlands: `+1.5%`
    * Steppes: `+1%`
    * Deserts: `+1%`
+* **Perk Groups:**
+   * Weapon
+     * Two Handed
+     * Sword
+     * Polearm
+     * Axe
+     * Mace
+     * Flail
+     * Hammer
+   * Defense
+     * Light Armor
+     * Medium Armor
+     * Heavy Armor
+   * Traits
+     * Trained
+     * Vicious
+     * Large
+     * Indestructible
+     * Martyr
+     * Fit
+     * Sturdy
+     * Intelligent
+   * Enemy
+     * Schrat, Lindwurm, Alp, Hexen, Direwolf, Spider, Ghoul, Unhold
+   * Class
+     * Longsword
+     * Healing
+     * Herbalist
+   * Magic
+     * Vatt'ghern
 * Base Stats
 
 | Icon | Stat | Min | Max | Average |
