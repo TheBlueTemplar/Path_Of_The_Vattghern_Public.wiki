@@ -374,3 +374,55 @@
   * Increased chance (+1%) to drop Masterwork crafting items
 * Tips
   * This enemy is pretty much a dps check, and early game filter - avoid them during that time -. As the game progresses, the player will have more tools at their disposal to deal with them. Make use of their mutations weaknesses, and also make use of anything effective vs mutants. They can prove excellent for farming mutagens
+
+## Faction: Spirits
+*Technically a sub-faction of the Zombies and Undead*
+
+### Swertgeist
+<img width="129" height="130" alt="Screenshot_270" src="https://github.com/user-attachments/assets/3d294640-b091-462e-9002-64d059099672" />
+
+* Description
+  * The swertgeist (Sword Ghost) is an entity that can shift between the corporeal world and the aetherial one at will, so It can deliver strikes quickly and then again protect itself. Being a spirit, its attacks are very effective at ignoring armor.
+  * It starts combat at the aetherial state, getting big damage reduction, and increased defenses
+  * When it attacks, it switches to corporeal form, where it loses these bonuses.
+  * If it is hit when in the Corporeal form, it becomes aetherial again
+* Appearance
+  * Can appear as part of zombie/necromancer parties and camps, and can also appear in undead armies during the undead crisis
+  * Also appears in a special Vatt'ghern Contract
+
+* Base Stats
+
+| Icon | Stat | Value | Scale Bonus (Day 200) | Legendary Bonus (Day 200) |
+| :--- | :--- | :--- | :--- | :--- |
+| <img width="30" height="30" alt="xp_received" src="https://github.com/user-attachments/assets/97b036f3-0904-422d-893a-751180f6352f" /> | `XP` | 425 | --- | --- |
+| <img width="30" height="30" alt="action_points" src="https://github.com/user-attachments/assets/2c2eb6e9-5da2-4d85-a8d1-34088cde4d38" /> | `Action Points` | 9 | --- | --- |
+| <img width="30" height="30" alt="health" src="https://github.com/user-attachments/assets/9fe7c716-adac-48d0-9454-18dfba62c371" /> | `Hitpoints` | 125 | +100 | +50 |
+| <img width="30" height="30" alt="bravery" src="https://github.com/user-attachments/assets/002192e0-d251-4c60-843b-0d97970456e5" /> | `Resolve` | 125 | --- | +25 |
+| <img width="30" height="30" alt="fatigue" src="https://github.com/user-attachments/assets/6d48a40d-f8e1-46db-94ea-1a4eafa0abfb" /> | `Fatigue` | 100 | --- | --- |
+| <img width="30" height="30" alt="melee_skill" src="https://github.com/user-attachments/assets/3dbdfa57-6739-4412-85b9-492f126e84d2" /> | `Melee Skill` | 80 | +23 | +10 |
+| <img width="30" height="30" alt="ranged_skill" src="https://github.com/user-attachments/assets/f9ace0ea-53e9-4912-8ef5-8e41eb1263f8" /> | `Ranged Skill` | 0 | --- | --- |
+| <img width="30" height="30" alt="melee_defense" src="https://github.com/user-attachments/assets/f8baa9b8-bda1-43b2-ba5d-75739674fcc1" /> | `Melee Defense` | 18 | +14 | +5 |
+| <img width="30" height="30" alt="ranged_defense" src="https://github.com/user-attachments/assets/a1da11ff-6619-47a9-a06b-dd0d87d3f237" /> | `Ranged Defense` | 30 | +14 | +7 |
+| <img width="30" height="30" alt="initiative" src="https://github.com/user-attachments/assets/d2a339b3-070f-4b9b-9764-fe11ed3e1526" /> | `Initiative` | 100 | +11 | --- |
+| <img width="30" height="30" alt="armor_body" src="https://github.com/user-attachments/assets/f176da59-9eb6-4cd0-81df-8d2dc61b1c81" /> | `Base Body Armor` | 0 | --- | --- |
+| <img width="30" height="30" alt="armor_head" src="https://github.com/user-attachments/assets/fa44aee5-7d8d-4074-b569-e11bf25ba88b" /> | `Base Head Armor` | 0 | --- | --- |
+| <img width="30" height="30" alt="fatigue" src="https://github.com/user-attachments/assets/25fd7b0e-cc12-44d0-a6d1-eb09c2921fa4" /> | `Fatigue Recovery` | --- | --- | --- |
+
+* Bonus Stats
+  * Immune to Morale
+  * Immune to Fatigue
+  * Immune to Night
+  * Immune to Injuries
+  * Immune to CC
+  * Immune to Poison and Bleed
+  * Until 200 (Scaling): +20% Damage
+* Skills
+  * Base: Fearsome, Crippling Strikes, Pathfinder, Feint, Steel Brow
+  * Scaled: ---
+  * Legendary: Overwhelm, Dodge
+* Equipment
+  * None
+* Additional Loot
+  * (30%) Swertgeist Corpse
+* Tips
+  * This enemy is pretty much a dps check, and early game filter - avoid them during that time -. As the game progresses, the player will have more tools at their disposal to deal with them. Make use of their mutations weaknesses, and also make use of anything effective vs mutants. They can prove excellent for farming mutagens
