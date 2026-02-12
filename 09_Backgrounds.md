@@ -1,6 +1,9 @@
 # PoV Backgrounds 
 
 ## Vatt'ghern
+<img width="137" height="129" alt="Screenshot_272" src="https://github.com/user-attachments/assets/90ff03cf-0a64-4b47-9c4d-24a0b1fd727d" />
+
+* **Description:** A vatt'ghern is an experienced warrior who successfully tamed the Trial of the Grasses in the past. With seemingly endless experience, and offering great combat and campaign utility, its very hard for one not to be a crucial part of a mercenary company.
 
 * Base Stats
 
