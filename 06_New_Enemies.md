@@ -379,7 +379,7 @@
 *Technically a sub-faction of the Zombies and Undead*
 
 ### Swertgeist
-<img width="129" height="130" alt="Screenshot_270" src="https://github.com/user-attachments/assets/3d294640-b091-462e-9002-64d059099672" />
+<img width="154" height="154" alt="pov_bust_sword_ghost_02" src="https://github.com/user-attachments/assets/c978081e-b9f1-430d-af0b-c6194737014c" />
 
 * Description
   * The swertgeist (Sword Ghost) is an entity that can shift between the corporeal world and the aetherial one at will, so It can deliver strikes quickly and then again protect itself. Being a spirit, its attacks are very effective at ignoring armor.
@@ -427,7 +427,7 @@
   * **Ap Cost:** `4`
   * **Fatigue Cost:** `10` 
   * **Damage:** 47 - 67, 55% Armor Ignore, 55% Armor Effectiveness.
-  * **Target:** Single Targer. 1 Range.
+  * **Target:** Single Target. 1 Range.
 
 <img width="56" height="56" alt="pov_active_ghost_split" src="https://github.com/user-attachments/assets/290acc1a-3d3c-42d8-90fc-9b64479ef488" />
 
@@ -449,5 +449,93 @@
   * None
 * Additional Loot
   * (30%) Swertgeist Corpse
+* Tips
+  * Try to burst when it is in the Corporeal State. Holy Water or Holy Flame prevent it from going aetherial.
+
+### Rustunggheist
+<img width="175" height="175" alt="pov_bust_armor_ghost_00" src="https://github.com/user-attachments/assets/b22476db-a680-4aa1-9031-c772aee66fa3" />
+
+* Description
+  * The rustunggheist (Armor Ghost) very powerful spirit, possessing a hulking suit of old armor. Making use of the armor mass, and without any of the risk involved, it charges in the frontline and in a way not usual for spirits, it uses the armor itself as a weapon, beating its enemies into a pulp, while also heavily debuffing them.
+  * All its abilities damage scale with its current armot
+  * To die, it must be attacked in a body part with little to no armor remaining (<20)
+  * Direct damage of any kind, including holy water, will not kill it
+    * But, holy water or holy flame will weaken it, increasing the damage its armor takes, and reducing the damage it can do in retaliation.
+* Appearance
+  * Can appear as part of zombie/necromancer parties and camps, and can also appear in undead armies during the undead crisis. Considered a late-game enemy
+  * Also appears in a special Vatt'ghern Contract
+
+* Base Stats
+
+| Icon | Stat | Value | Scale Bonus (Day 200) | Legendary Bonus (Day 200) |
+| :--- | :--- | :--- | :--- | :--- |
+| <img width="30" height="30" alt="xp_received" src="https://github.com/user-attachments/assets/97b036f3-0904-422d-893a-751180f6352f" /> | `XP` | 750 | --- | --- |
+| <img width="30" height="30" alt="action_points" src="https://github.com/user-attachments/assets/2c2eb6e9-5da2-4d85-a8d1-34088cde4d38" /> | `Action Points` | 9 | --- | --- |
+| <img width="30" height="30" alt="health" src="https://github.com/user-attachments/assets/9fe7c716-adac-48d0-9454-18dfba62c371" /> | `Hitpoints` | 1 | ---- | --- |
+| <img width="30" height="30" alt="bravery" src="https://github.com/user-attachments/assets/002192e0-d251-4c60-843b-0d97970456e5" /> | `Resolve` | 125 | --- | +30 |
+| <img width="30" height="30" alt="fatigue" src="https://github.com/user-attachments/assets/6d48a40d-f8e1-46db-94ea-1a4eafa0abfb" /> | `Fatigue` | 100 | --- | --- |
+| <img width="30" height="30" alt="melee_skill" src="https://github.com/user-attachments/assets/3dbdfa57-6739-4412-85b9-492f126e84d2" /> | `Melee Skill` | 80 | +17 | +8 |
+| <img width="30" height="30" alt="ranged_skill" src="https://github.com/user-attachments/assets/f9ace0ea-53e9-4912-8ef5-8e41eb1263f8" /> | `Ranged Skill` | 25 | --- | --- |
+| <img width="30" height="30" alt="melee_defense" src="https://github.com/user-attachments/assets/f8baa9b8-bda1-43b2-ba5d-75739674fcc1" /> | `Melee Defense` | 12 | +12 | +4 |
+| <img width="30" height="30" alt="ranged_defense" src="https://github.com/user-attachments/assets/a1da11ff-6619-47a9-a06b-dd0d87d3f237" /> | `Ranged Defense` | 5 | +12 | +4 |
+| <img width="30" height="30" alt="initiative" src="https://github.com/user-attachments/assets/d2a339b3-070f-4b9b-9764-fe11ed3e1526" /> | `Initiative` | 60 | +11 | --- |
+| <img width="30" height="30" alt="armor_body" src="https://github.com/user-attachments/assets/f176da59-9eb6-4cd0-81df-8d2dc61b1c81" /> | `Base Body Armor` | 480 | +225 | +75 |
+| <img width="30" height="30" alt="armor_head" src="https://github.com/user-attachments/assets/fa44aee5-7d8d-4074-b569-e11bf25ba88b" /> | `Base Head Armor` | 430 | +225 | +75 |
+| <img width="30" height="30" alt="fatigue" src="https://github.com/user-attachments/assets/25fd7b0e-cc12-44d0-a6d1-eb09c2921fa4" /> | `Fatigue Recovery` | --- | --- | --- |
+
+* Bonus Stats
+  * Immune to Morale
+  * Immune to Fatigue
+  * Immune to Night
+  * Immune to Injuries
+  * Immune to CC
+  * Immune to Poison and Bleed
+  * Until 200 (Scaling): +15% Damage (+10% on Legendary)
+* Skills
+  * Base: Fearsome, Crippling Strikes, Pathfinder, Battle Forged, Steel Brow
+  * Scaled: ---
+  * Legendary: Feint, Nine Lives
+* Active Abilities:
+<img width="56" height="56" alt="pov_active_ghost_punch" src="https://github.com/user-attachments/assets/b6add01d-5683-452b-86ef-4a98d849e74b" />
+
+* **Ghost Punch**
+  * **Ap Cost:** `4`
+  * **Fatigue Cost:** `5` 
+  * **Damage:** 15 - 30 (+12.5% of Current Body Armor), 12.5% Armor Ignore, 120% Armor Effectiveness.
+  * **Target:** Single Target. 1 Range.
+  * **Effect:** 50% To stagger on a body hit, 30% to baffle on a head hit
+
+<img width="56" height="56" alt="pov_active_ghost_swing_punch" src="https://github.com/user-attachments/assets/f1710059-0100-4b8f-9cc5-cabc08a9cadd" />
+
+* **Ghost Punch (Swing)**
+  * **Ap Cost:** `6`
+  * **Fatigue Cost:** `5` 
+  * **Damage:** 10 - 25 (+12.5% of Current Body Armor), 25% Armor Ignore, 110% Armor Effectiveness. -5% Hit Chance
+  * **Target:** AOE Target. 1 Range. "Arc" Attack, max 3 Enemies.
+  * **Effect:** 50% To stagger on a body hit, 30% to baffle on a head hit
+
+<img width="56" height="56" alt="pov_active_ghost_kick" src="https://github.com/user-attachments/assets/dab92a57-3d54-408e-86d5-6f5cc8630d99" />
+
+* **Ghost Kick**
+  * **Ap Cost:** `4`
+  * **Fatigue Cost:** `15` 
+  * **Damage:** 10 - 20 (+12.5% of Current Body Armor), 15% Armor Ignore, 140% Armor Effectiveness.
+  * **Target:** Single Target. 1 Range.
+  * **Effect:** Knocks back Target, also 50% chance to Daze it
+
+<img width="56" height="56" alt="pov_active_ghost_headbutt" src="https://github.com/user-attachments/assets/5d456825-f86c-43bf-99bb-cda3a861e46f" />
+
+* **Ghost Headbutt**
+  * **Ap Cost:** `5`
+  * **Fatigue Cost:** `15` 
+  * **Damage:** 5 - 20 (+12.5% of Current Body Armor), 40% Armor Ignore, 130% Armor Effectiveness. -5% Hit Chance, +5% Chance to Hit Head
+  * **Target:** Single Target. 1 Range.
+  * **Effect:** 60% to daze target on a body hit, 75% to stun it on head hit
+
+
+* Equipment
+  * None
+* Additional Loot
+  * (45%) Rustungheist Corpse
 * Tips
   * Try to burst when it is in the Corporeal State. Holy Water or Holy Flame prevent it from going aetherial.
