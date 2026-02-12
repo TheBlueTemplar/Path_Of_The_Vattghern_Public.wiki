@@ -4,7 +4,31 @@
 <img width="137" height="129" alt="Screenshot_272" src="https://github.com/user-attachments/assets/90ff03cf-0a64-4b47-9c4d-24a0b1fd727d" />
 
 * **Description:** A vatt'ghern is an experienced warrior who successfully tamed the Trial of the Grasses in the past. With seemingly endless experience, and offering great combat and campaign utility, its very hard for one not to be a crucial part of a mercenary company.
-
+* **Hiring Cost (Base):** `700` 
+* **Daily Cost:** `50`
+* **Excluded Traits:** Weasel, Fear Undead, Fear Beasts, Fear Greenskins, Fear Nobles, Fear Mutants, Fear Night, Ailing, Swift, Clubfooted, Hesitant, Tiny, Fragile, Clumsy, Fainthearted, Craven, Bleeder, Dastard, Insecure, Asthmatic, Light, Frail, Dumb, Superstitious
+* **Starting Level:** `3 - 5`
+* **Camp Modifiers:**
+   * Healing: `+30%`
+   * Injuries: `+3%`
+   * Repairing: `+10%`
+   * Crafting: `+50%`
+   * Scouting: `+20%`
+   * Training: `+20%`
+   * Fletching: `+10%`
+   * Gathering: `+30%`
+   * Hunting: `+30%`
+* **World Speed Modifiers:**
+   * Plains: `+0.5%`
+   * Swamps: `+2.5%`
+   * Hills: `+0.5%`
+   * Forests: `+2%`
+   * Mountains: `+1%`
+   * Snow: `+1%`
+   * Badlands: `+1.5%`
+   * Highlands: `+1.5%`
+   * Steppes: `+1%`
+   * Deserts: `+1%`
 * Base Stats
 
 | Icon | Stat | Min | Max | Average |
