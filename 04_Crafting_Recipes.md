@@ -31,7 +31,7 @@ A comprehensive guide to the specialized alchemical and forging recipes availabl
 
 <img width="70" height="70" alt="pov_potion_necromancy" src="https://raw.githubusercontent.com/TheBlueTemplar/Path_Of_The_Vattghern_Public/refs/heads/main/gfx/ui/items/consumables/pov_potion_necromancy.png" />
 
-- **Ingredients:** 3x Large Red Worm
+- **Ingredients:** 3x Large Red Worm <img width="30" height="30" alt="pov_undead_alpha" src="https://github.com/user-attachments/assets/90153b1b-bdf6-4c18-8342-ff439b7dec99" />
 - **Additional Requirements:** Someone with the "Potion Brewer" perk
 - **Cost:** 100 Crowns
 - **Outcome:** **Necromancy Mutagen**: A vile mutagen extracted from undead essence. It grants the consumer the dark ability to resurrect corpses and increases physical resilience, at the cost of resolve and fire vulnerability. 
@@ -40,7 +40,7 @@ A comprehensive guide to the specialized alchemical and forging recipes availabl
 
 <img width="70" height="70" alt="pov_vattghern_medallion" src="https://raw.githubusercontent.com/TheBlueTemplar/Path_Of_The_Vattghern_Public/refs/heads/main/gfx/ui/items/accessory/pov_vattghern_medallion.png" />
 
-- **Ingredients:** 1x Silver Ingot, 1x Iron Ingot
+- **Ingredients:** 1x Silver Ingot <img width="30" height="30" alt="pov_inventory_trade_silver_bars" src="https://github.com/user-attachments/assets/f1496654-8bed-4560-919b-b0dfc36182c4" /> , 1x Iron Ingot <img width="30" height="30" alt="inventory_trade_iron_bars" src="https://github.com/user-attachments/assets/58312a1f-1885-4546-a466-a232ad2d7c0b" /> 
 - **Additional Requirements:** Complete the ambition to get a Vatt'ghern
 - **Cost:** 240 Crowns
 - **Outcome:** **Vatt'ghern Medallion**: A mark of the Vatt'ghern that hums in the presence of monsters. When worn by a vattghern, it bolsters resolve and increases damage dealt to mutants, beasts, and the undead, while unnerving nearby foes.
@@ -57,7 +57,7 @@ A comprehensive guide to the specialized alchemical and forging recipes availabl
 
 <img width="70" height="70" alt="pov_flesh_powder_bag" src="https://raw.githubusercontent.com/TheBlueTemplar/Path_Of_The_Vattghern_Public/refs/heads/main/gfx/ui/items/ammo/pov_flesh_powder_bag.png" />
 
-- **Ingredients:** 1x Powder Bag, 3x Grafted Flesh, 1x Rot Essence
+- **Ingredients:** 1x Powder Bag <img width="30" height="30" alt="powder_bag" src="https://github.com/user-attachments/assets/1c59b73c-330c-4ed1-8b60-4e5e7218bcb2" /> , 3x Grafted Flesh <img width="30" height="30" alt="pov_inventory_grafted_flesh" src="https://github.com/user-attachments/assets/28c01d3d-d180-42cd-8191-d60b2012b282" />, 1x Rot Essence <img width="30" height="30" alt="pov_inventory_special_rot_essence" src="https://github.com/user-attachments/assets/23c1da10-d7e4-4c3c-899a-dfaf002437a9" />
 - **Additional Requirements:** Someone with the "Potion Brewer" perk
 - **Cost:** 200 Crowns
 - **Outcome:** **Rotten Flesh Powder Bag**: Grotesque handgonne ammunition that rains death upon enemies, sickening them with a foul stench and breaking their morale. 
@@ -66,7 +66,7 @@ A comprehensive guide to the specialized alchemical and forging recipes availabl
 
 <img width="70" height="70" alt="pov_icon_upgrade_ghost_plates" src="https://github.com/user-attachments/assets/5a949fa9-6eb5-4d03-b11f-0018012f7bee" />
 
-- **Ingredients:** 1x Iron Ingots, 1x Ghost Plates
+- **Ingredients:** 1x Iron Ingots <img width="30" height="30" alt="inventory_trade_iron_bars" src="https://github.com/user-attachments/assets/574f24d8-939d-4f5e-b72d-4ef3a1c5a7bf" /> , 1x Ghost Plates <img width="30" height="30" alt="pov_inventory_special_ghost_plates" src="https://github.com/user-attachments/assets/949f747c-1efd-4b31-a4db-73bcfef185a6" />
 - **Additional Requirements:** Someone with the "Potion Brewer" perk
 - **Cost:** 300 Crowns
 - **Outcome:** **Infused Plates Upgrade**: Armor reinforcements infused with rustunggheist essence. They provide exceptional protection against ghosts and are effective at repelling other undead.
@@ -76,7 +76,7 @@ A comprehensive guide to the specialized alchemical and forging recipes availabl
 
 <img width="70" height="70" alt="pov_silver_ingots" src="https://raw.githubusercontent.com/TheBlueTemplar/Path_Of_The_Vattghern_Public/refs/heads/main/gfx/ui/items/trade/pov_inventory_trade_silver_bars.png" />
 
-- **Ingredients:** 2x Silverware or 2x Silver Bowls
+- **Ingredients:** 2x Silverware <img width="30" height="30" alt="inventory_loot_06" src="https://github.com/user-attachments/assets/5ae1eb2e-3f87-42d2-a6a6-abc8d6ddb69b" /> or 2x Silver Bowls <img width="30" height="30" alt="inventory_loot_01" src="https://github.com/user-attachments/assets/5ecf5af0-5f58-43ed-9f05-99257011458d" />
 - **Additional Requirements:** Someone with the "Spare Parts" perk
 - **Cost:** 180 Crowns
 - **Outcome:** **Silver Ingots**: Pure silver cast into ingots for trade or crafting. Highly sought after by traders. 
@@ -96,10 +96,10 @@ A comprehensive guide to the specialized alchemical and forging recipes availabl
 | **Trial Of The Grasses** | 1x Distilled Alcohol<br>1x Alp Third Eye<br>1x Sulfurous Rocks<br>1x Poison Gland<br>1x Unhold Heart<br>1x Adrenaline Gland<br>1x Ghoul Brain | 450 Crowns | **Witcher Potion**: The pinnacle of mutation research. Consuming this potion attempts to turn a battle-hardened brother into a legendary **Vatt'ghern**. It is an extremely dangerous process with a high risk of death, but survivors gain unique traits and access to specialized skills. | <img width="70" height="70" alt="pov_potion_vattghern" src="https://raw.githubusercontent.com/TheBlueTemplar/Path_Of_The_Vattghern_Public/refs/heads/main/gfx/ui/items/consumables/pov_potion_vattghern.png" /> |
 | **Vatt'ghern Poison Flask** | 3x Poison Gland | 100 Crowns | **Vatt'ghern Poison Flask**: A concentrated toxin harvested from monsters, used to coat weapons and ammunition. It allows the user to apply debilitating poison to enemies on hit. **Requires a brother with the Spider Mutagen mutation to craft.** | <img width="70" height="70" alt="pov_vattghern_poison_flask" src="https://raw.githubusercontent.com/TheBlueTemplar/Path_Of_The_Vattghern_Public/refs/heads/main/gfx/ui/items/consumables/pov_vattghern_poison_flask.png" /> |
 | **Necromancy Mutagen** | 3x Large Red Worm | 100 Crowns | **Necromancy Mutagen**: A vile mutagen extracted from undead essence. It grants the consumer the dark ability to resurrect corpses and increases physical resilience, at the cost of resolve and fire vulnerability. **Requires the Potion Brewer perk.** | <img width="70" height="70" alt="pov_potion_necromancy" src="https://raw.githubusercontent.com/TheBlueTemplar/Path_Of_The_Vattghern_Public/refs/heads/main/gfx/ui/items/consumables/pov_potion_necromancy.png" /> |
-| **Vatt'ghern Medallion** | 1x Silver Ingot<br>1x Iron Ingot | 240 Crowns | **Vatt'ghern Medallion**: A mark of the Vatt'ghern that hums in the presence of monsters. When worn by a mutant, it bolsters resolve and increases damage dealt to mutants, beasts, and the undead, while unnerving nearby foes. | <img width="70" height="70" alt="pov_vattghern_medallion" src="https://raw.githubusercontent.com/TheBlueTemplar/Path_Of_The_Vattghern_Public/refs/heads/main/gfx/ui/items/accessory/pov_vattghern_medallion.png" /> |
+| **Vatt'ghern Medallion** | 1x Silver Ingot, >1x Iron Ingot | 240 Crowns | **Vatt'ghern Medallion**: A mark of the Vatt'ghern that hums in the presence of monsters. When worn by a mutant, it bolsters resolve and increases damage dealt to mutants, beasts, and the undead, while unnerving nearby foes. | <img width="70" height="70" alt="pov_vattghern_medallion" src="https://raw.githubusercontent.com/TheBlueTemplar/Path_Of_The_Vattghern_Public/refs/heads/main/gfx/ui/items/accessory/pov_vattghern_medallion.png" /> |
 | **Shatterstones** | 5x Sulfurous Rocks | 200 Crowns | **Shatterstones (8x)**: Heavy sling ammunition crafted from ifrit remains that shatters upon impact. These stones are highly effective against armor and leave enemies distracted and vulnerable. | <img width="70" height="70" alt="pov_sling_ifrit_rocks" src="https://raw.githubusercontent.com/TheBlueTemplar/Path_Of_The_Vattghern_Public/refs/heads/main/gfx/ui/items/ammo/pov_pouch_ifrit.png" /> |
-| **Flesh Powder Bag** | 1x Powder Bag<br>3x Grafted Flesh<br>1x Rot Essence | 200 Crowns | **Rotten Flesh Powder Bag**: Grotesque handgonne ammunition that rains death upon enemies, sickening them with a foul stench and breaking their morale. **Requires the Potion Brewer perk.** | <img width="70" height="70" alt="pov_flesh_powder_bag" src="https://raw.githubusercontent.com/TheBlueTemplar/Path_Of_The_Vattghern_Public/refs/heads/main/gfx/ui/items/ammo/pov_flesh_powder_bag.png" /> |
-| **Infused Plates** | 1x Iron Ingots<br>1x Ghost Plates | 300 Crowns | **Infused Plates Upgrade**: Armor reinforcements infused with rustunggheist essence. They provide exceptional protection against ghosts and are effective at repelling other undead. **Requires the Potion Brewer perk.** | <img width="70" height="70" alt="pov_upgrade_ghost_plates" src="https://raw.githubusercontent.com/TheBlueTemplar/Path_Of_The_Vattghern_Public/refs/heads/main/gfx/ui/items/armor_upgrades/pov_inventory_upgrade_ghost_plates.png" /> |
+| **Flesh Powder Bag** | 1x Powder Bag, 3x Grafted Flesh, 1x Rot Essence | 200 Crowns | **Rotten Flesh Powder Bag**: Grotesque handgonne ammunition that rains death upon enemies, sickening them with a foul stench and breaking their morale. **Requires the Potion Brewer perk.** | <img width="70" height="70" alt="pov_flesh_powder_bag" src="https://raw.githubusercontent.com/TheBlueTemplar/Path_Of_The_Vattghern_Public/refs/heads/main/gfx/ui/items/ammo/pov_flesh_powder_bag.png" /> |
+| **Infused Plates** | 1x Iron Ingots, 1x Ghost Plates | 300 Crowns | **Infused Plates Upgrade**: Armor reinforcements infused with rustunggheist essence. They provide exceptional protection against ghosts and are effective at repelling other undead. **Requires the Potion Brewer perk.** | <img width="70" height="70" alt="pov_upgrade_ghost_plates" src="https://raw.githubusercontent.com/TheBlueTemplar/Path_Of_The_Vattghern_Public/refs/heads/main/gfx/ui/items/armor_upgrades/pov_inventory_upgrade_ghost_plates.png" /> |
 | **Silver Ingots** | 2x Silverware <img width="30" height="30" alt="inventory_loot_06" src="https://github.com/user-attachments/assets/3fedc964-f4f1-4c0f-9c71-a901e769e41e" /> or 2x Silver Bowls <img width="30" height="30" alt="inventory_loot_01" src="https://github.com/user-attachments/assets/a866883b-e897-4ec5-aca5-83e1b32e8ad4" /> | 180 Crowns | **Silver Ingots**: Pure silver cast into ingots for trade or crafting. Highly sought after by traders. **Requires the Tools and Spares perk.** | <img width="70" height="70" alt="pov_silver_ingots" src="https://raw.githubusercontent.com/TheBlueTemplar/Path_Of_The_Vattghern_Public/refs/heads/main/gfx/ui/items/trade/pov_inventory_trade_silver_bars.png" /> |
 | **Distilled Alcohol** | 2x Same/Similar Alcohols | 75-175 Crowns | **Distilled Alcohol**: Highly purified alcohol used as an essential base for advanced alchemical trials. Can be distilled from combinations of Mead, Beer, Wine, Spirits, or Liquor. Cost varies based on the quality of ingredients used. | <img width="70" height="70" alt="pov_distilled_alcohol" src="https://raw.githubusercontent.com/TheBlueTemplar/Path_Of_The_Vattghern_Public/refs/heads/main/gfx/ui/items/misc/pov_inventory_distilled_alcohol.png" /> |
 -->
