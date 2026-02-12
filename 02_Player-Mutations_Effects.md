@@ -1,7 +1,7 @@
 # Player Mutations
 *Players can use mutations in one of the two ways: On a vattghern, or on a mutant. Vattghern can be made, as described in previous articles, and mutants are a background the player can hire. This part will focus on the Vatt'ghern, but also refer to the Mutants where needed*
 
-### Mutation Limit
+### Mutation Limit <img width="20" height="20" alt="pov_mutagen_shard_icon" src="https://github.com/user-attachments/assets/95a784aa-237b-4cb5-b456-b5fa39cef282" />
 * Only a specific amount of mutations can be applied on each background
   * Vattghern can have 1 Mutation + 1 for every 7 levels
     * They can raise that limit by 1, with the "Stabilised Mutations" Perk
