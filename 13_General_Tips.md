@@ -1,0 +1,55 @@
+# PoV Tips
+*These are the useful bunch of the loading screen tips that will appear when playing with PoV*
+
+## General Advice
+* "(PoV) Want some spice in your life? Try Chaos Mode..."
+* "(PoV) Legendary Difficulty is supposed to be hard, so only complain if it isn\'t."
+* "(PoV) PoV has its own wiki! A condensed version with important details is in PoV\'s mod settings, and a detailed one in the github page (wip)."
+* "(PoV) Most enemy factions have received some sort of buff, usually in the form of new effects, and enemies."
+* "(PoV) There are certain actions (like getting a vattghern) that you can do to trigger special events, that in turn unlock more PoV mechanics, and provide guidance."
+* "(PoV) Don\'t want to grind for a vatt\'ghern? Check out PoV\'s starting scenarios!"
+* "(PoV) The enemy mutation effects are similar to the vattghern ones, there is designed counterplay for each of them."
+* "(PoV) The wrong mutations, on the wrong enemy, can easily cause you trouble, maybe even end your run."
+* "(PoV) Combat Difficulty affects many aspects of pov, including power of enemies, mutation rates, drop rates etc."
+* "(PoV) The main way to get crafting materials and mutagens is by killing shit...and dissecting their corpses."
+* "(PoV) If you do not have a Vatt\'ghern, an alternative way to making use of mutagens is to hire mutants..."
+* "(PoV) Check tavern rumors if you are looking for specific settlement situations."
+* "(PoV) Enemy Champions are more likely to have multiple mutations."
+* "(PoV) Getting a Vatt\'ghern should be your priority, as many of PoV\'s mechanics are centered around this."
+* "(PoV) Do not rush to discard support backgrounds, they are more important in this mod."
+* "(PoV) Make sure to check PoV\'s settings, as there are some options for customisation, and toggleable balance patches for other mods!"
+* "(PoV) PoV generally makes the game harder, but also gives you more than enough tools to deal with new and improved threats, make use of them!"
+* "(PoV) There are more than 40 events added in the mod, and I like doing them. Feel free to suggest, or even help with making more!"
+* "(PoV) Beware when travelling...Powerful new enemies roam the lands"
+* "(PoV) Rumors say that the fire spewing weapons of the east have also found a home north. With some adaptations..."
+* "(PoV) Flesh golems and their creators now roam the land, looking for more victims..."
+* "(PoV) The armor system is now reworked, increasing the protection of high armor, but with a cost..."
+## Specific Mechanics Advice
+* "(PoV) Looking for specific crafting materials or mutations? Make sure to check out Alchemists, and Black Markets!",
+* "(PoV) Your crafting options are greatly expanded with PoV, check them out!",
+* "(PoV) Vatt\'ghern contracts are generally very difficult, meant for the late game. They are available if you have at least one vatt\'ghern on your group.",
+* "(PoV) Vatt\'ghern contracts are are a great opportunity for rare/unique loot and rewards.",
+* "(PoV) Be careful when using the trial of the grasses - especially many at once -, as it can horrify your company.",
+* "(PoV) Enemy mutations inherit properties from the monsters they are inspired from. Undead mutants are weak to holy water for example!",
+* "(PoV) Beware of the Enemy Hexe Mutation! A way to deal with thit is to just wait the hex off!",
+* "(PoV) There are more than enough tools to help you deal with those pesky mutants...and any other oddity.",
+* "(PoV) Check PoV\'s item/skill descriptions they often include tips/info on their usefulness...",
+* "(PoV) Vatt\'gherns get their own new Perks! Be sure to check them out.",
+* "(PoV) Many enemies are now resistant or vulnerable to fire damage. Experiment!",
+* "(PoV) Many options to deal fire damage were added, which might prove very useful against mutants, undead, beasts and more!",
+* "(PoV) Vatt\'ghers may not be wizards, but they can still use *some* magic in the form of \"signs\"...",
+* "(PoV) \"Sign Intensity\" increase the overall power of signs. Both their damage, and their chance to inflict ailments.",
+* "(PoV) Enemy Seer\'s damage scales with their initiative, so reducing that is their counter.",
+* "(PoV) Enemy forsaken are always mutated, which could be used against them...",
+* "(PoV) Holy water can disrupt enemy geist unique skills, and it severely weakens all undead.",
+* "(PoV) The Yrden Sign can disrupt the unique abilities and buffs of most enemy mutants",
+* "(PoV) Increasing your armor over a certain threshold will yield diminishing defensive returns...",
+* "(PoV) When having high armor, it being damaged lowers its defensive capabilities less than it would light armors.",
+* "(PoV) Heavy armors apply a scaling penalty to the wearer when heavily damaged. Light armors apply none!",
+* "(PoV) The armor mechanics rework affects player and enemy *almost* equally...",
+* "(PoV) Rain can be quite hindering to those who are unprepared...",
+* "(PoV) During rainfall, guns, flame magic and any sort of fire attack are weaker.",
+## Misc
+* "(PoV) I am eager to see your feedback on the mod!"
+* "(PoV) Did you know that the PoV mod adds 2 new company banners?"
+* "(PoV) Have a cool looking Vatt\'ghern? Come show off your fashion in our discord server!"
