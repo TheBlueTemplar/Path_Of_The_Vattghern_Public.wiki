@@ -420,9 +420,12 @@
   * Base: Fearsome, Crippling Strikes, Pathfinder, Feint, Steel Brow
   * Scaled: ---
   * Legendary: Overwhelm, Dodge
+* Active Abilities:
+  * **Ghost Slash**
+    
 * Equipment
   * None
 * Additional Loot
   * (30%) Swertgeist Corpse
 * Tips
-  * This enemy is pretty much a dps check, and early game filter - avoid them during that time -. As the game progresses, the player will have more tools at their disposal to deal with them. Make use of their mutations weaknesses, and also make use of anything effective vs mutants. They can prove excellent for farming mutagens
+  * Try to burst when it is in the Corporeal State. Holy Water or Holy Flame prevent it from going aetherial.
