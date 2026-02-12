@@ -59,7 +59,9 @@
      * Herbalist
    * Magic
      * Vatt'ghern
-* Base Stats
+* **Talents:**
+   * Minimum 1 on M.Skill, M.Defm and Initiative
+* **Base Stats:**
 
 | Icon | Stat | Min | Max | Average |
 | :--- | :--- | :---: | :---: | :---: |
@@ -71,3 +73,14 @@
 | <img width="30" height="30" alt="melee_defense" src="https://github.com/user-attachments/assets/f8baa9b8-bda1-43b2-ba5d-75739674fcc1" /> | `Melee Defense` | 10 | 18 | 14 |
 | <img width="30" height="30" alt="ranged_defense" src="https://github.com/user-attachments/assets/a1da11ff-6619-47a9-a06b-dd0d87d3f237" /> | `Ranged Defense` | 6 | 15 | 10 |
 | <img width="30" height="30" alt="initiative" src="https://github.com/user-attachments/assets/d2a339b3-070f-4b9b-9764-fe11ed3e1526" /> | `Initiative` | 107 | 122 | 114 |
+
+* **Equipment**
+   * In PoV scenarios, starting weapon is the vattghern sword
+     * If not in a pov scenario, start with a greatsword/polemace/bardiche
+* **Armor**
+   * Starts with 180 - 270 Body Armor, and 125 - 150 Head Armor
+   * Notably, comes equipped with either a direwolf or a hyena pelt
+* **Additional Effects:**
+   * Start with the Vattghern Trait
+   * Also, start with the Field Triage and Potion Brewer perks
+   * Finally, gain +5 Threat
