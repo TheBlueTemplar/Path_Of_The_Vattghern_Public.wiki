@@ -532,10 +532,36 @@
   * **Target:** Single Target. 1 Range.
   * **Effect:** 60% to daze target on a body hit, 75% to stun it on head hit
 
-
 * Equipment
   * None
 * Additional Loot
   * (45%) Rustungheist Corpse
 * Tips
-  * Try to burst when it is in the Corporeal State. Holy Water or Holy Flame prevent it from going aetherial.
+  * This enemy is a big ArmorDPS check. Having effective anti armor tools will make fighting it almost a breeze. Careful as its attacks can easily overwhelm and disorient your front line.
+
+### The Possessed
+<img width="287" height="228" alt="Screenshot_271" src="https://github.com/user-attachments/assets/12e2475b-cbb5-4e7e-8dae-40a09fd9df3c" />
+
+* Description
+  * The possessed are humans that have almost lost all their sanity and their body to wicked spirits, that now possess them. Most of the possessed the players encounter are warriors, a great possession target, as its familiar with fighting and can serve its new masters well, especially when they are forcefully pushed way beyond their natural limits.
+* Appearance
+  * Mainly appear in a special Vatt'ghern Contract
+  * During Undead Crisis, small amounts of them can appear in Undead Armies
+* Skills
+  * The Possessed have a special effect: "Possessed", which grants:
+    * +15% (flat) armor penetration
+    * +5 Threat
+    * +20 Resolve, and 90% Morale Resistance
+    * +10% Max Fatigue and -60% Fatigue Costs
+    * -25% Damage Taken
+  * The Possessed are considered "Spirits" and "Undead", so relevant tools/skills work against them
+* Enemy Types
+  * There are 7 Different kinds of possessed that can appear, all inheriting the properties of their "original" entity. These are (in ascending difficulty order):
+    * Possessed Witch hunter
+    * Possessed Brigand Raider
+    * Possessed Footman
+    * Possessed Billman
+    * Possessed Arbalester
+    * Possessed Mercenary
+    * Possessed Greatsword
+  * You can see some of these variants in the photo above
