@@ -88,7 +88,7 @@
 # Lone Vatt\'ghern
 <img width="384" height="256" alt="pov_solo_vattghern_origin" src="https://github.com/user-attachments/assets/a41063ef-64dc-478c-b09d-6b65d1ddef77" />
 
-* **Description:** You are an experienced Vatt\'ghern, a professional beastslayer who has come to these lands to further your craft! The challenges are many, as most view you and you as a vile mutant, thus it will be hard to earn the people\'s trust and favor, except for those who also fight against vicious beasts... **A combination of the main PoV Origin, with the vanilla lone wolf. Meant to be a \"PoV Flavored\" lone wolf scenario. More features planned about this for the future. **
+* **Description:** You are an experienced Vatt\'ghern, a professional beastslayer who has come to these lands to further your craft! The challenges are many, as most view you and you as a vile mutant, thus it will be hard to earn the people\'s trust and favor, except for those who also fight against vicious beasts... **A combination of the main PoV Origin, with the vanilla lone wolf. Meant to be a \"PoV Flavored\" lone wolf scenario. More features planned about this for the future.**
 * **Effects:**
    * Start with an experienced and skilled Vatt\'ghern, who has all the knowledge of mutagen creation and corpse dissection and also some strong gear. He is also well supplied with some decent starting gold and medicine.
    * Due to your expertise, you can move much faster on the map, and you can spot enemy tracks from much further away. Additionally, beasthunting origins, including some rare ones, will appear more frequently and their skillset will be improved.
