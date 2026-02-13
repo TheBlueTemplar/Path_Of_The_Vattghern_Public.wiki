@@ -1,0 +1,5 @@
+# PoV Overhauled Aspects
+*Ok, this is going to be a super long and extensive list, and I will likely not be able to include every single detail here. My focus will be the most important changes, and the overall mindset around them. So when ill be talking about the ranged weapons rework for example, do not expect me to just list the changes on every single ranged weapon. - They will be grouped instead. Some additional details:*
+
+* PoV overhauls many different vanilla and legends mechanics. Including: Ranged weapons, Injury system, Fire damage and resistance, Skill Books, Monster Craftables, Armor Attachments, Enemy Party composition, Beasts and their effects, Skills, Perks, Traits, Armor System, Rain, Player Backgrounds, Settlement Situation Tooltips, Tweaks for other mods, like SSU, Fotn, Rotu, and MC.
+* To maintain the best compatibility possible, many of the "Overhaul" parts of PoV will not apply when playing with some other specific mods. Currently, these mods are: Fotn (Fury of the Northmen)
