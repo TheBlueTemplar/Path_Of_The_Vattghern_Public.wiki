@@ -133,6 +133,7 @@
    * +8% Damage vs Mutants
 
 ### Fear Mutants
+<img width="56" height="56" alt="pov_fear_mutants" src="https://github.com/user-attachments/assets/38e56b66-4ef2-4894-b9bc-6309378ac51a" />
 
 * **Description:** Some past event or particularly convincing story in this character\'s life has left them scared of what mutants are capable of, making this character less reliable when facing them on the battlefield.
 * **Excluded Traits:** Fearless, Brave, Determined, Cocky, Bloodthirsty, Agressive, Ambitious, Natural, Pragmatic, Hates Mutants
@@ -140,3 +141,22 @@
    * -10 Resolve when in battle vs Mutants
    * -4 Melee and Ranged Skill when in battle vs Mutants
    * -8% Damage vs Mutants
+
+### Hates Ghosts
+<img width="56" height="56" alt="pov_hate_ghosts" src="https://github.com/user-attachments/assets/8e3e08d1-8d97-48af-b339-991b6f393288" />
+
+* **Description:** \"Nothing to be afraid of when facing these screaming, evasive shits. Wish they could scream for mercy too, hah!\"
+* **Excluded Traits:** Weasel, Craven, Dastard, Peaceful, Fainthearted
+* **Effects:**
+   * +20 Resolve when in battle vs Spirits
+   * +5 Melee Skill when in battle vs Spirits
+   * Also grants +5 Resolve to allies in a 2 Cell Radius, when in a battle against spirits"
+
+### Hates Everything
+<img width="56" height="56" alt="pov_hate_everything" src="https://github.com/user-attachments/assets/023900de-2a40-4b03-a8e0-948e52724912" />
+
+* **Description:** It is a curious question, whether there is something that [character name] likes.
+* **Excluded Traits:** Weasel, Craven, Dastard, Peaceful, Fainthearted, All other "fear" or "hate" Traits
+* **Effects:**
+   * +1% damage vs anything and everything
+   * Every week, gets 2 Random "Hate" traits, from a pool containing all the hate traits (like hates beasts, nobles etc.) with also some secret ones
