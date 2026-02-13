@@ -119,7 +119,7 @@
    * Must be Daytime
    * Have at least 1 mutagen in your inventory
 * **The Event:**
-*You visit an alchemist, and an alchemist has great interest in buying one of your mutagens. He will offer money that are around 8 times of the mutagens original value (4000 crowns for a direwolf mutagen for example) Options are:*
+*During a visit, an alchemist has great interest in buying one of your mutagens. He will offer money that are around 8 times of the mutagens original value (4000 crowns for a direwolf mutagen for example) Options are:*
   * Decline
     * (event ends)
   * Accept
