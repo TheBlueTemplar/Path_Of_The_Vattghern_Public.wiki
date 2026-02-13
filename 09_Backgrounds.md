@@ -150,3 +150,68 @@
       * Every new day, there is a 20% chance to experience slight mood loss thanks to the mutations
    * Also, start with a random mutant mutation, with the ability to get one more through a mutagen
    * Finally, gain +6 Threat
+
+## Seer (PoV Version)
+<img width="117" height="128" alt="Screenshot_285" src="https://github.com/user-attachments/assets/7f4f2610-80ae-41d9-b556-5f416931e1c6" />
+
+* **Description:** An old seer who decided to join you, in admiration of your accomplishments. Despite the age, he could be a very strong asset in battle
+* **Hiring Cost (Base):** `2250` (Super High - And Irrelevant, as this guy is only obtainable in events) 
+* **Daily Cost:** `35` (Intentionally Expensive)
+* **Excluded Traits:** Athletic, Bloodthirsty, Brute, Dexterous, Huge, Tough, Disloyal, Loyal, Dumb
+* **Starting Level:** `1 - 3`
+* **Camp Modifiers:**
+   * Healing: `+30%`
+   * Injuries: `+6%`
+   * Medicine Efficiency: `+10%`
+* **World Speed Modifiers:**
+   * None
+* **Perk Groups:**
+   * Weapon
+     * Polearm
+   * Defense
+     * Light Armor
+     * Cloth Armor
+   * Traits
+     * Sturdy
+     * Inspirational
+     * Intelligent
+     * Calm
+     * Indestructible
+   * Enemy (none)
+   * Class (none)
+   * Magic 
+     * Seer 
+     * Illusionist
+     * Staves
+* **Additional Perks:**
+   * Summon Cat
+   * Crippling Strikes
+   * Recover
+   * Bullseye
+   * Bags and Belts
+   * Quick Hands
+   * Battle Flow
+   * Ballistics
+* **Talents:**
+   * Cannot have Melee Skill, Melee Defense, Hp talents
+* **Base Stats: (not accounting for traits, talents, and other factors)**
+
+| Icon | Stat | Min | Max | Average |
+| :--- | :--- | :---: | :---: | :---: |
+| <img width="30" height="30" alt="health" src="https://github.com/user-attachments/assets/9fe7c716-adac-48d0-9454-18dfba62c371" /> | `Hitpoints` | 40 | 55 | 47 |
+| <img width="30" height="30" alt="bravery" src="https://github.com/user-attachments/assets/002192e0-d251-4c60-843b-0d97970456e5" /> | `Resolve` | 32 | 44 | 38 |
+| <img width="30" height="30" alt="fatigue" src="https://github.com/user-attachments/assets/6d48a40d-f8e1-46db-94ea-1a4eafa0abfb" /> | `Fatigue` | 101 | 115 | 108 |
+| <img width="30" height="30" alt="melee_skill" src="https://github.com/user-attachments/assets/3dbdfa57-6739-4412-85b9-492f126e84d2" /> | `Melee Skill` | 42 | 52 | 47 |
+| <img width="30" height="30" alt="ranged_skill" src="https://github.com/user-attachments/assets/f9ace0ea-53e9-4912-8ef5-8e41eb1263f8" /> | `Ranged Skill` | 39 | 73 | 56 |
+| <img width="30" height="30" alt="melee_defense" src="https://github.com/user-attachments/assets/f8baa9b8-bda1-43b2-ba5d-75739674fcc1" /> | `Melee Defense` | -6 | 2 | -2 |
+| <img width="30" height="30" alt="ranged_defense" src="https://github.com/user-attachments/assets/a1da11ff-6619-47a9-a06b-dd0d87d3f237" /> | `Ranged Defense` | -2 | 3 | 1 |
+| <img width="30" height="30" alt="initiative" src="https://github.com/user-attachments/assets/d2a339b3-070f-4b9b-9764-fe11ed3e1526" /> | `Initiative` | 110 | 125 | 118 |
+
+* **Equipment**
+   * Starts with a Mystic Staff
+* **Armor**
+   * Starts with simple seer robes and hat (~ 25/25 Armor)
+* **Additional Effects:**
+   * Starts with the Old and Bright Traits
+   * Starts with the Student and Magic Missile Perks enabled
+   * Gets +8% XP Gain
