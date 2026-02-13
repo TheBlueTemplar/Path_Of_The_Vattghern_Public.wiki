@@ -51,3 +51,92 @@
 * **Conditions:**
    * Low chance to appear on any northern settlement
    * Increased chance to appear in settlements with a Taxidermist building
+
+## Traits
+*This section will focus on the traits that starting brothers and available recruits can randomly get*
+
+### Extremophile
+<img width="56" height="56" alt="pov_extremophile" src="https://github.com/user-attachments/assets/2d83fcf1-5f7e-473a-8baf-47c3647021d9" />
+
+* **Description:** This character thrives at extreme climates, be it bitter cold or searing heat.
+* **Excluded Traits:** Weasel, Gluttonous, Fragile, Fainthearted, Fat, Ailing, Asthmatic, Clubfooted, Hesitant
+* **Effects:**
+   * Gain +8% on all combat stats when fighting in Snow or Deserts
+   * Also gain +1.5% Party movement speed on these same terrains
+
+### Trailblazer
+<img width="56" height="56" alt="pov_trailblazer" src="https://github.com/user-attachments/assets/1d03f360-a74f-4225-bc5a-92f5f6bbd532" />
+
+* **Description:** This one is always up for a difficult hike. Their skills shining in terrains where others would rather not cross.
+* **Excluded Traits:** Weasel, Gluttonous, Fragile, Fainthearted, Fat, Ailing, Asthmatic, Clubfooted, Hesitant
+* **Effects:**
+   * Gain +8% on all combat stats when fighting in Forests or Mountains
+   * Also gain +2% Party movement speed on these same terrains
+
+### Pluviophile
+<img width="56" height="56" alt="pov_pluviophile" src="https://github.com/user-attachments/assets/eba00c02-5410-45ef-8415-98285bf3047e" />
+
+* **Description:** Where others see gloom, this character finds renewal. The rain sharpens their senses and steadies their heart.
+* **Excluded Traits:** Irrational, Paranoid, Pessimist
+* **Effects:**
+   * Immunity to Rainfall debuffs
+   * +10% Initiative when fighting in rain
+   * +10 Resolve when fighting in rain
+
+### Nyctophobia
+<img width="56" height="56" alt="pov_nyctophobia" src="https://github.com/user-attachments/assets/1b712ac0-bd2f-48a3-ad18-80b99e2df147" />
+
+* **Description:** There\'s a reason he won\'t stand the nightwatch. Says the dark remembers him… and one night, it\'ll come collect. (This trait may be removed by acquiring specific perks, traits or effects.
+* **Excluded Traits:** Fearless, Brave, Determined, Cocky, Bloodthirsty, Night Owl, Agressive, Ambitious, Natural, Pragmatic
+* **Effects:**
+   * -10% Resolve, with an additional -5, when fighting at night
+   * -10% Initiative when fighting at night
+   * +10% Resolve when fighting at daytime
+* **Additional Info:**
+   * Can be removed when getting the Night Raider perk, or the Beast, or Alp mutations.
+
+### Monster Hunter
+<img width="56" height="56" alt="pov_monster_hunter" src="https://github.com/user-attachments/assets/bb11fcdc-6e61-462c-aab5-4994ea1452f7" />
+
+* **Description:** This character has all the right skills and passion to fight against all kinds of monsters, yet they do not show the same effectiveness against humans...
+* **Excluded Traits:** Fear Beasts, Fear Mutants, Fear Undead, Fear Night
+* **Effects:**
+   * +10% Damage to enemy beasts and Spirits. Get half of that bonus vs Mutants and Undead
+   * -5% Damage to enemy humans and other humanoids
+
+### Misanthropist
+<img width="56" height="56" alt="pov_misanthropist" src="https://github.com/user-attachments/assets/36851f91-7cc5-460d-9466-281a2cae9b3c" />
+
+* **Description:** %name% seems like your average mercenary. But this one does not kill only for coin, but also for blood. No one knows how this came to be, but an eerie grin appears whenever he slays a human enemy, his smile widening ever so slightly, his eyes glinting at the sight of a life being taken. \n\n Sometimes at night, this individual can be heard mumbling the number of enemies killed, with increasing satisfaction...
+* **Excluded Traits:** None
+* **Effects:**
+   * +5 Resolve when fighting vs humans
+   * +4 Melee and Ranged skill when fighting vs humans
+* **Additional Info:**
+   * at 77 kills, this trait upgrades through an event, granting instead:
+     * +15 Resolve when fighting vs humans
+     * +8 Melee and Ranged skill when fighting vs humans
+     * +8% Damage when fighting vs humans
+     * +6 Threat
+     * -8 Resolve when NOT fighting vs humans
+     * -4 Melee and Ranged skill when NOT fighting vs humans
+     * -5% Damage when NOT fighting vs humans
+
+### Hates Mutants
+<img width="56" height="56" alt="pov_hate_mutants" src="https://github.com/user-attachments/assets/20e59f4a-b867-4c69-aff9-93324b9b5fe6" />
+
+* **Description:** \"They\'re completely unnatural… Just a mistake that should never have existed.\"
+* **Excluded Traits:** Weasel, Craven, Dastard, Peaceful, Fainthearted, Fear Mutants
+* **Effects:**
+   * +8 Resolve when in battle vs Mutants
+   * +5 Melee and Ranged Skill when in battle vs Mutants
+   * +8% Damage vs Mutants
+
+### Fear Mutants
+
+* **Description:** Some past event or particularly convincing story in this character\'s life has left them scared of what mutants are capable of, making this character less reliable when facing them on the battlefield.
+* **Excluded Traits:** Fearless, Brave, Determined, Cocky, Bloodthirsty, Agressive, Ambitious, Natural, Pragmatic, Hates Mutants
+* **Effects:**
+   * -10 Resolve when in battle vs Mutants
+   * -4 Melee and Ranged Skill when in battle vs Mutants
+   * -8% Damage vs Mutants
