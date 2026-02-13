@@ -52,7 +52,7 @@
    * Vatt'ghern
      * Level 5
      * Gets the `Potion Brewer` and `Field Triage` Perks
-     * Gets Player Character` and `Old Vattghern Traits
+     * Gets `Player Character` and `Old Vattghern` Traits
      * Starts with a `Vatt'ghern Sword` and `Medallion`
    * Beast Hunter (with some tweaks)
      * Level 3
@@ -82,3 +82,35 @@
    * 1 x Silverware
    * 1 x Distilled Alcohol
    * 2 x Trial of the Grasses
+* **Additional Notes:**
+   * Skips the first PoV Story Events (you already got a vattghern)
+
+# Lone Vatt\'ghern
+<img width="384" height="256" alt="pov_solo_vattghern_origin" src="https://github.com/user-attachments/assets/a41063ef-64dc-478c-b09d-6b65d1ddef77" />
+
+* **Description:** You are an experienced Vatt\'ghern, a professional beastslayer who has come to these lands to further your craft! The challenges are many, as most view you and you as a vile mutant, thus it will be hard to earn the people\'s trust and favor, except for those who also fight against vicious beasts... **A combination of the main PoV Origin, with the vanilla lone wolf. Meant to be a \"PoV Flavored\" lone wolf scenario. More features planned about this for the future. **
+* **Effects:**
+   * Start with an experienced and skilled Vatt\'ghern, who has all the knowledge of mutagen creation and corpse dissection and also some strong gear. He is also well supplied with some decent starting gold and medicine.
+   * Due to your expertise, you can move much faster on the map, and you can spot enemy tracks from much further away. Additionally, beasthunting origins, including some rare ones, will appear more frequently and their skillset will be improved.
+   * Few people will trust you, and even fewer will want to deal with you. You start with significantly low reputation. Most people will either avoid joining you, or demand exceptionally high wages, save for the few who share your beastslaying interest. Also, you will get 15% worse prices overall.
+   * 30% Chance for extra drops from monsters, due to your knowledge and techniques. Corpse and enemy mutagen drop rates are also increased by 15%.
+   * Cannot have more than 12 brothers in the company. If the player character dies, campagin ends.
+* **Difficulty:** `3`
+* **Start Renown:** `0`
+* **Starting Brothers:**
+   * Vatt'ghern
+     * Level 5
+     * Gets +4 Attack Skills, +5 Hp, +2 Melee Defense, +5 Ranged Defense
+     * Gets the `Potion Brewer` and `Field Triage` Perks
+     * Gets `Player Character` and `Beast Slayer` Traits
+     * Starts with a `Vatt'ghern Sword` and `Medallion`
+     * Gets a perk every 2 Veteran Levels
+* **Starting Items & Supplies:**
+   * Large Starting Money and Medicine
+   * 1 x Dried Fish
+   * 1 x Bread
+   * 1 x Holy Water
+   * 1 x Throwing Net
+   * 1 x Silvering Kit
+* **Additional Notes:**
+   * Skips the first PoV Story Events (you already got a vattghern)
