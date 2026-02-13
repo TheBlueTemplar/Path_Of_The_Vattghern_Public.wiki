@@ -109,3 +109,23 @@
       * -2.0 Mood (was experimented on)
       * Severe HP Damage
       * Gets a random piercing type Injury
+
+### Alchemist Wants Mutagen
+<img width="210" height="210" alt="event_184" src="https://github.com/user-attachments/assets/6b1484be-1884-4b0c-abd8-d809727e3520" />
+
+* **Location:** `Town`
+* **Cooldown:** `40`
+* **Conditions:**
+   * Must be Daytime
+   * Have at least 1 mutagen in your inventory
+* **The Event:**
+*You visit an alchemist, and an alchemist has great interest in buying one of your mutagens. He will offer money that are around 8 times of the mutagens original value (4000 crowns for a direwolf mutagen for example) Options are:*
+  * Decline
+    * (event ends)
+  * Accept
+    * Get the money, lose the mutagen
+  * (If you have a: Peddler, Merchant Commander, or Vatt'ghern with Hexe mutation)
+    * Regardless of what you chose above, a character with one of the above properties will barge in and try to haggle for you
+      * If the character is a Peddler, or one with the Hexe mutation: The alchemist will offer to buy the item with a 33% Better price (so it would be 5200 for the example above)
+      * If the character is a merchant commander: The alchemist will offer to buy the item with a 66% Better price (so it would be 6400 for the example above)
+     * You can now decline for a second time, in which case the event will end.
