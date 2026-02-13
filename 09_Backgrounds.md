@@ -84,3 +84,66 @@
    * Start with the Vattghern Trait
    * Also, start with the Field Triage and Potion Brewer perks
    * Finally, gain +5 Threat
+
+## Mutant
+<img width="137" height="129" alt="Screenshot_272" src="https://github.com/user-attachments/assets/90ff03cf-0a64-4b47-9c4d-24a0b1fd727d" />
+
+* **Description:** Having the curse and blessing of unnatural abilities and forced away from home, this one could prove a formidable warrior.
+* **Hiring Cost (Base):** `200` 
+* **Daily Cost:** `23`
+* **Excluded Traits:** Weasel, Fear Undead, Fear Beasts, Fear Greenskins, Fear Mutants, Hate Mutants, Fear Night, Ailing, Nightblind, Fragile, Clumsy, Dastard, Asthmatic, Light, Frail, Seductive, Hesitant
+* **Starting Level:** `1 - 3`
+* **Camp Modifiers:**
+   * Healing: `+10%`
+   * Scouting: `+10%`
+   * Training: `+20%`
+   * Gathering: `+30%`
+* **World Speed Modifiers:**
+   * Plains: `+0.5%`
+   * Swamps: `+3%`
+   * Forests: `+1%`
+   * Deserts: `+0.5%`
+* **Perk Groups:**
+   * Weapon
+     * Fists
+     * Sword
+     * Shield
+     * Axe
+     * Crossbow
+   * Defense
+     * Light Armor
+     * Medium Armor
+   * Traits
+     * Large
+     * Indestructible
+     * Martyr
+     * Fit
+     * Sturdy
+   * Enemy (none)
+   * Class (none)
+   * Magic (none)
+* **Talents:**
+   * Cannot have resolve talents
+* **Base Stats: (not accounting for traits, talents, and other factors)**
+
+| Icon | Stat | Min | Max | Average |
+| :--- | :--- | :---: | :---: | :---: |
+| <img width="30" height="30" alt="health" src="https://github.com/user-attachments/assets/9fe7c716-adac-48d0-9454-18dfba62c371" /> | `Hitpoints` | 60 | 75 | 68 |
+| <img width="30" height="30" alt="bravery" src="https://github.com/user-attachments/assets/002192e0-d251-4c60-843b-0d97970456e5" /> | `Resolve` | 23 | 35 | 29 |
+| <img width="30" height="30" alt="fatigue" src="https://github.com/user-attachments/assets/6d48a40d-f8e1-46db-94ea-1a4eafa0abfb" /> | `Fatigue` | 94 | 107 | 100 |
+| <img width="30" height="30" alt="melee_skill" src="https://github.com/user-attachments/assets/3dbdfa57-6739-4412-85b9-492f126e84d2" /> | `Melee Skill` | 52 | 65 | 58 |
+| <img width="30" height="30" alt="ranged_skill" src="https://github.com/user-attachments/assets/f9ace0ea-53e9-4912-8ef5-8e41eb1263f8" /> | `Ranged Skill` | 38 | 51 | 44 |
+| <img width="30" height="30" alt="melee_defense" src="https://github.com/user-attachments/assets/f8baa9b8-bda1-43b2-ba5d-75739674fcc1" /> | `Melee Defense` | 3 | 9 | 6 |
+| <img width="30" height="30" alt="ranged_defense" src="https://github.com/user-attachments/assets/a1da11ff-6619-47a9-a06b-dd0d87d3f237" /> | `Ranged Defense` | -1 | 7 | 3 |
+| <img width="30" height="30" alt="initiative" src="https://github.com/user-attachments/assets/d2a339b3-070f-4b9b-9764-fe11ed3e1526" /> | `Initiative` | 104 | 118 | 111 |
+
+* **Equipment**
+   * In PoV scenarios, starting weapon is the vattghern sword
+     * If not in a pov scenario, start with a greatsword/polemace/bardiche
+* **Armor**
+   * Starts with 180 - 270 Body Armor, and 125 - 150 Head Armor
+   * Notably, comes equipped with either a direwolf or a hyena pelt
+* **Additional Effects:**
+   * Start with the Vattghern Trait
+   * Also, start with the Field Triage and Potion Brewer perks
+   * Finally, gain +5 Threat
