@@ -86,7 +86,7 @@
    * Finally, gain +5 Threat
 
 ## Mutant
-<img width="137" height="129" alt="Screenshot_272" src="https://github.com/user-attachments/assets/90ff03cf-0a64-4b47-9c4d-24a0b1fd727d" />
+<img width="114" height="118" alt="Screenshot_286" src="https://github.com/user-attachments/assets/25f32d1c-d0d2-435e-9960-559c996ac990" />
 
 * **Description:** Having the curse and blessing of unnatural abilities and forced away from home, this one could prove a formidable warrior.
 * **Hiring Cost (Base):** `200` 
@@ -138,12 +138,15 @@
 | <img width="30" height="30" alt="initiative" src="https://github.com/user-attachments/assets/d2a339b3-070f-4b9b-9764-fe11ed3e1526" /> | `Initiative` | 104 | 118 | 111 |
 
 * **Equipment**
-   * In PoV scenarios, starting weapon is the vattghern sword
-     * If not in a pov scenario, start with a greatsword/polemace/bardiche
+   * 60% Chance for a Melee Weapon: Falchion, Shortsword or Hand Axe
+   * 20% Chance for a Throwing Weapon: Throwing Axes
+      * If either of the two happens. Also get 50% chance for a Heater Shield
+   * 20% Chance for a Ranged Weapon: Crossbow + bolts
+   * Always has a knife in bag
 * **Armor**
-   * Starts with 180 - 270 Body Armor, and 125 - 150 Head Armor
-   * Notably, comes equipped with either a direwolf or a hyena pelt
+   * Starts with 100 - 175 Body Armor, and 105 - 125 Head Armor
 * **Additional Effects:**
-   * Start with the Vattghern Trait
-   * Also, start with the Field Triage and Potion Brewer perks
-   * Finally, gain +5 Threat
+   * Start with the "Unstable Mutant" effect, which increases the logistical strain of this character (+30% Food Consumed, -30% HP Recovery, -10% Injury Resistance)
+      * Every new day, there is a 20% chance to experience slight mood loss thanks to the mutations
+   * Also, start with a random mutant mutation, with the ability to get one more through a mutagen
+   * Finally, gain +6 Threat
