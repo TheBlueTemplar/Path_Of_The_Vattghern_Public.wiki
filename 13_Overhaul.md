@@ -9,7 +9,8 @@
 <img width="56" height="56" alt="pov_orcber" src="https://github.com/user-attachments/assets/ad030582-ae36-4eca-ac14-34b347746522" />
 <img width="56" height="56" alt="pov_skeleton" src="https://github.com/user-attachments/assets/18d0e99a-8624-466e-9ac7-de681ef7a520" />
 
-* When any entity is injured in battle, it will also get a set effect on top of its injury*
+* When any entity is injured in battle, it will also get a set effect on top of its injury
+* Purpose of this system is to add some predictability and tactical depth to dealing injuries, but also makes taking them a more severe situation!
 * This effect is the same for most entities, with some exceptions.
 * All the following effects are stackable, and last for 2 turns
    * Most Entities will gain the **Severe Pain** effect, which does the following:
