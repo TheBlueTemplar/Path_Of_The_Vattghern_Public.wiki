@@ -129,3 +129,38 @@
       * If the character is a Peddler, or one with the Hexe mutation: The alchemist will offer to buy the item with a 33% Better price (so it would be 5200 for the example above)
       * If the character is a merchant commander: The alchemist will offer to buy the item with a 66% Better price (so it would be 6400 for the example above)
      * You can now decline for a second time, in which case the event will end.
+
+### Old Seer Wants to Join
+<img width="210" height="210" alt="pov_seer" src="https://github.com/user-attachments/assets/82425d62-bb4f-44ce-a299-75629b2f4228" />
+
+* **Location:** `Camp`
+* **Cooldown:** `50`
+* **Conditions:**
+   * Must have a Vatt'ghern
+   * Must have space in your company for a new recruit
+   * Current day must be >= 30
+   * Must NOT be at the south or north ends on the map (top or bottom 20%)
+   * Must NOT have a seer already
+* **The Event:**
+*While camping, a seer visits and requests to join your company. Options are:*
+  * Decline
+    * (event ends)
+  * Accept
+    * Congrats! You get a seer! (Its a PoV-adapted version, check Backgrounds article)
+
+### Teach Someone to Read
+<img width="210" height="210" alt="pov_reader" src="https://github.com/user-attachments/assets/bf23032e-f139-46d0-a4d3-95d0c509fbb3" />
+
+* **Location:** `Camp`
+* **Cooldown:** `12`
+* **Conditions:**
+   * Must someone who can Read in your company
+   * Must also have someone who cannot read, but can learn to do so
+   * Have available stash space
+* **The Event:**
+*While camping, an educated brother asks you to help teach someone how to read, they could benefit from it. Options are:*
+  * Decline
+    * (event ends)
+  * Accept
+    * You get a "Reading Notes" item, which can be used at a brother to make them study (so they can learn to read)
+    * "Teacher" gets +0.5 Mood, for getting to educate someone a bit
