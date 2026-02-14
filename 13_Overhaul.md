@@ -27,3 +27,55 @@
      * +8% Melee Skill
      * +15% Resolve
      * -20% Initiative
+
+## Fire Damage System
+<img width="56" height="56" alt="pov_burning_effect" src="https://github.com/user-attachments/assets/ffc6fa76-cbb7-49aa-b653-e7341a67b5a2" />
+
+* Not precisely a rework, but more of an expansion to this system, PoV adds many new ways to deal and take fire damage
+   * New ways to deal/take fire damage include: New weapons, new skills
+* Considering this, many enemies are made to be stronger or weaker vs fire damage
+* Enemies resistant to fire:
+   * Ancient Dead (70%)
+   * Basilisks (35%)
+   * Lindwurms (40%)
+   * Ifrits (85%)
+   * Serpents (50%)
+   * Bog Unholds (20%)
+* Enemies weak to fire:
+   * Direwolves (25%)
+   * Hyenas (20%)
+   * All undead, barring ancient dead (Around 30%)
+   * Unholds (40%)
+   * Schrats (200%)
+   * Spiders (30%)
+   * Flesh Golems (30%)
+   * Undead Mutants (20%)
+   * Rot Mutants (30%)
+   * Schrat Mutants (300%)
+
+## Skill Books Rework
+<img width="56" height="56" alt="pov_reader" src="https://github.com/user-attachments/assets/16525856-9f8d-454f-b572-a428b535efb9" />
+
+* In general, I liked the new skill books addition, but it did feel "shallow" to use. So I did add some depth to the book reading mechanics!
+   * People will now need to "know how to read", to benefit from skillbooks
+   * Depending on different backgrounds, perks and traits, the readable books limit can be either 1,2,3 or infinite!
+   * Limit of books that one can read is now 1, which can be increased by some backgrounds, traits and effects
+      * Most are listed below. But notably, the Scholar perk allows infinite reading
+      * Otherwise, Highest limit one can reach is 3 (1 default, +1 Educated background, +1 Bright trait)
+   * Specifically, the following backgrounds can read, and have +1 to their read limit:
+      * Noble, Anatomist, Historian, Alchemist, Healer, Inventor, Noble Commander, Merchant Commander, Philosopher, Surgeon, Trader, Mason, Monk, Oathtaker.
+      * Having the Bright trait, also grants access to reading, with +1 to the reading limit
+   * There are also some backgrounds and traits that prevent someone from reading, or even learning to read. These are:
+      * Wildman, Dumb Trait, Brain Damage injury
+   * In all other cases, people can **learn to read**. For this to happen, they need to either have and select the "Student" Perk, or use the "reading notes" item, obtainable from a specific encounter, where an educated fellow wants to teach someone to read
+     * When a bro starts "learning to read" they get a special effect, that lasts for 5 days. That effect:
+       * Reduces xp gain by 20%
+       * Reduces max fatigue by 10%
+       * Lasts for 5 Days
+     * After this effect is gone, the brother gets the "Knows to read" trait, which allows them to read a book (duh), and grants a bonus +3% xp gain.
+     * Some backgrounds and traits make the "learning to read" effect much easier and faster process, by negating all the debuffs, and reducing its duration to just 2 days. These are:
+       * Apprentince, Peddler, Squire, Talented Trait
+   * Finally, all books have new art, and their colors differ depending on book type to tell them apart
+   * Their cost was also increased
+
+## Beasts Rework
