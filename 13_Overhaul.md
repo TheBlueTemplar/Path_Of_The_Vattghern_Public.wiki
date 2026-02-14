@@ -185,7 +185,7 @@
 * Stat changes (Greater Flesh Golems):
    * +10% Hp
    * +4 Melee Skill
-   * +3 Threat
+   * +6 Threat
    * -10% Damage Received
    * -6 Melee Defense
    * -12 Ranged Defense
@@ -202,3 +202,42 @@
      * -2 Vision
    * It is constantly applied on enemies, as long as they are in 1 tile range from the one who has the unbearable stench. This effect does not stack.
    * Its counted as poison, regarding skills that interact with poisons
+
+### Unholds
+<img width="56" height="56" alt="pov_troll" src="https://github.com/user-attachments/assets/a2bb3bb8-aff1-43ef-88d5-5b50abca69e5" />
+
+* New Effect: **Waning Fury**
+   * An effect that primarily increases max HP, and damage done when at high HP, but as HP gets lower, it reduces damage done
+   * It is meant to punish focusing down one unhold at a time, and instead reward spreading damage, to reduce their own damage potential
+   * Its effects are:
+     * +10% Max Hp
+     * +12% Damage Done
+     * For every 2% Hp lost, lose 1% Damage (-25% Damage on 50% Hp, -50% on 1%)
+       * This means, that unholds deal their normal (unbuffed) damage, at 75% Hp
+       * Over 75% Hp they deal more damage, and below that they deal less
+* New Effect (For bog/swamp Unholds only: **Unbearable Stench**)
+    * To differentiate bog unholds more from the other kinds, they are given 2 key differences:
+      * They have fire resistance instead of weakness
+      * They gain the unbearable stench aoe effect. See the flesh golems above to learn what this does
+
+### Undead, Zombies, Mummies
+<img width="56" height="56" alt="pov_skeleton" src="https://github.com/user-attachments/assets/65ea51ef-493e-4c06-a330-11660f931e4c" />
+<img width="56" height="56" alt="pov_zombie" src="https://github.com/user-attachments/assets/2eaca234-ebe9-40a2-89c4-ce7d0283f522" />
+
+* New Effect: **Potent Reanimation**
+   * This effect is different than the others, in the sense that its not always applied, but it has a chance to apply instead.
+   * That chance is difficulty-based:
+     * Beginner: 0%
+     * Veteran: 7%
+     * Expert: 10%
+     * Legendary: 15%
+      (for skeletons and mummies, all chances other than beginner get +3%)
+   * The effect itself does the following:
+     * +18% Hp
+     * -12% Damage Taken
+     * -30% Fire Resistance
+   * There is a chance for the application of this effect to backfire, causing a debuff instead, called "Calcium Deficiency"
+     * Chance is 2 - 3%
+     * The effect does the following:
+       * -30% Hp
+       * +10% Damage Taken
