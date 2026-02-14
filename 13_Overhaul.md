@@ -538,3 +538,24 @@ Here are some example screenshots below:
 
 ## Weapons
 
+### Misc
+
+* **Goedendags**
+   * Gain the Cudgel skill, with +5 to its fatigue cost
+   * The military goedendag loses 5% damage vs armor (to differentiate from 2h flanged mace)
+
+* **Two handed Flanged Mace**
+   * Gain +5% damage vs armor (to differentiate from military goedendag)
+
+* **Swordstaff** 
+   * Gain the "Heartseeker" skill
+   * Gain the "Great Lunge" skill
+
+### Knives Rework
+* A slight retouch was done to the dagger weapons, mainly to make higher tier daggers a more valid choice, between them and the qatal
+   * All knives (excluding qatal) saw an increase to damage (~+5), and value
+   * They also saw much increased armor penetration (up to 45%)
+   * The qatal is still the stronger version dps wise, but now the rondel dagger is much more of a competition
+   * The shiv was left untouched
+   * The legendary obsidian dagger was similarly buffed.
+   * The redback dagger was also substantially buffed, and is by far the best performing dagger, even amongst most named ones
