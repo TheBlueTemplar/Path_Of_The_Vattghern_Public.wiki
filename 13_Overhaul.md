@@ -79,3 +79,47 @@
    * Their cost was also increased
 
 ## Beasts Rework
+* Most beasts were tweaked to offer more of a challenge to the player. Special attention was given to the beasts that were considered "weaker" by the player base. Some other entries (not beasts) will also be included here. Some important notes: 
+   * Some of these changes are simple stat tweaks. Some others (most) include new passive effects
+   * These changes are on top of everything else that pov does, like the enemy mutation system
+   * Most of these changes do not take place when playing on Beginner combat difficulty
+   * Not all tweaks are equal: some are much stronger buffs than others, depending on enemy type
+
+### Ghouls (Nachos)
+<img width="56" height="56" alt="pov_ghoul" src="https://github.com/user-attachments/assets/d12b221b-1b65-4aa5-8d18-2cf523860800" />
+
+* Stat changes:
+   * +12.5% Hp
+   * +12.5% Melee Skill
+   * +5% Damage
+   * +7.5% Initiative
+   * These bonuses are Doubled after day 75
+* New Effect: **Corpse Rush**
+   * Entity gets stronger, as more allies or enemies die in the field (as more corpses are present)
+   * Calculates the % of dead entities in battle (eg: 10% Dead) and then adds this as a bonus:
+      * + dead% Melee Skill (would be +10% here)
+      * + dead% *2 Melee Defense (would be +20% here)
+      * + dead% *1.25 Initiative (would be +12.5% here)
+   * On top of that, if more than 50% of entities are dead:
+      * Gain +5 flat Melee Skill, Defense and Initiative
+   * This effect strengthens an entity as a battle drags on. It is recommend it to slay them early, make them rout, and generally use AOE.
+   * Beware especially of the increased initiative and defense, as it can make them act faster and get to a corpse to eat
+
+### Alps
+<img width="56" height="56" alt="pov_alp" src="https://github.com/user-attachments/assets/200991a2-748d-4229-a317-c09a062dfab5" />
+
+* Stat changes:
+   * +10% Hp
+   * +5% Melee Defense
+   * These bonuses are Doubled after day 75
+
+### Direwolves
+<img width="56" height="56" alt="pov_direwolf" src="https://github.com/user-attachments/assets/c61643bb-c30d-4cd1-b931-57628f6f3d9a" />
+
+* Stat changes:
+   * +10% Hp
+   * +10% Melee Skill
+   * +5% Damage
+   * +7.5% Melee Defense
+   * +7.5% Initiative
+   * These bonuses are Doubled after day 75
