@@ -338,3 +338,17 @@
 | `250` | 20% | 16% |
 | `375` | 25% | 20% |
 | `500` | 30% | 24% |
+
+## Rain System Overhaul
+<img width="56" height="56" alt="pov_rain_effect" src="https://github.com/user-attachments/assets/529744ed-9d3e-41d7-81d8-b5ed0fd77456" />
+
+* The idea here was to make raining more than an aesthetic thing, opening up some tactical opportunities, and also limiting some others. Considering that pov adds many ways to do fire damage, rain hinders them, punishing over-reliance on these damage sources.
+* On the other hand, the limiting of fire damage and ranged combat can also be used in the player's favor...
+   * Whenever you start a battle and its raining, most entities will get the rainfall effect
+     * This effects reduces vision (-1), ranged skill (-15%), and increases fatigue costs (+15%)
+     * Some entities (beasts, some undead, and some mutants) are resistant to this effect, and will not get it
+   * When its raining, ALL entities get 30% flame resistance (regardless of their resistance to rain. This part always applies)
+   * Some player and enemy Mutations (alp, direwolf) grant resistance to rain
+   * Wildmen are also immune to rain
+   * Also, heavy cloaks and the crusader cload grant resistance to rain
+   * Finally, the pluviophile trait not only grants resistance to rain, but also bonuses when fighting in it
