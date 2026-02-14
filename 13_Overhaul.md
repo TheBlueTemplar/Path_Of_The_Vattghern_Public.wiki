@@ -43,6 +43,7 @@
    * Bog Unholds (20%)
 * Enemies weak to fire:
    * Direwolves (25%)
+   * Wardogs, Warhounds, Warwolves (25%)
    * Hyenas (20%)
    * All undead, barring ancient dead (Around 30%)
    * Unholds (40%)
@@ -241,3 +242,42 @@
      * The effect does the following:
        * -30% Hp
        * +10% Damage Taken
+
+### Donkeys
+<img width="56" height="56" alt="pov_donkey" src="https://github.com/user-attachments/assets/8bdf3d29-6f4c-42e9-aa4c-f763fd978d0d" />
+
+* Donkeys were reworked to have more of a presence in combat
+* Now they themselves will fight too in caravan fights, though they will do so mostly defensively, if cornered
+* That said, their kick can be quite strong, and catch one off guard
+* Note that stats below are additions, some might seem high, but keep in mind that many donkey stats were very low/in the negative
+* General Changes:
+  * Can be: Stunned, Rooted, poisoned, bleed
+  * Affected by night penalties
+  * +20% Damage vs armor
+  * High movement cost (they are tied to carts, so they can only move 1 tile/turn)
+  * (On legendary difficulty:)
+    * Gain the Muscularity and Steadfast perks
+* Stat changes (before day 75):
+  * +40 Hp
+  * +50 Melee Skill
+  * +5% Damage
+  * +20 Melee Defense
+  * +20 Initiative
+  * +7 Ap
+* Stat changes (after day 75):
+  * +80 Hp
+  * +75 Melee Skill
+  * +10% Damage
+  * +30 Melee Defense
+  * +40 Initiative
+  * +9 Ap
+* Stat bonus (Legendary Difficulty):
+  * +20 Hp
+  * +10 Melee Skill
+  * +5% Damage
+  * +10 Melee Defense
+  * +10 Initiative
+  * +1 Ap
+* New Skill: **Donkey Kick**
+   * Does damage based on current Hp and Initiative
+   * Effective vs Armor
