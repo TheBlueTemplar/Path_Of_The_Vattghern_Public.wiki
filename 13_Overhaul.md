@@ -366,3 +366,78 @@ Here are some example screenshots below:
 
 <img width="313" height="331" alt="Screenshot_172220" src="https://github.com/user-attachments/assets/77ee0033-f1d7-4efb-b282-7aab01088339" />
 <img width="313" height="387" alt="Screenshot_17111" src="https://github.com/user-attachments/assets/58992c27-bde7-41be-8c2b-43966c34d1b4" />
+
+## Backgrounds Rework
+
+* I wanted to give some love to all backgrounds in PoV, so now, all backgrounds will get some sort of a passive effect, visible in their tooltip after you hire them. 
+* There are 87 backgrounds edited in total. Keep in mind that many of them have changes that are related to reading. These ones are listed further up in the files, so they wont be repeated here
+* The changes:
+   -   **Swordmaster:** +5 min/max sword damage
+   -   **Thief:** -15% target attraction, +10 Melee Defense, +10 RangedDefense (while hidden)
+   -   **Vagabond:** -5% fatigue effect
+   -   **Wildman:** +10% damage (unarmed), +5% all skills/defenses/initiative/bravery/stamina when fighting in forests
+   -   **Anatomist:** +5% total damage vs mutants
+   -   **Barbarian:** +7% Melee/Ranged Skill, -5% Melee/Ranged Defense
+   -   **Bastard:** +8% damage vs nobles
+   -   **Beast Hunter:** +6% damage vs beasts
+   -   **Bowyer:** +3 min/max bow damage
+   -   **Brawler:** +15% total damage (unarmed), +5% total damage
+   -   **Butcher:** -30% daily food consumption
+   -   **Caravan Hand:** Reduces armor penalties by 10%
+   -   **Cripple:** -30% target attraction
+   -   **Crucified:** +8% damage vs Gilder's forces
+   -   **Crusader:** +10% damage vs undead
+   -   **Cultist:** +5% Melee/Ranged Skill, -20% morale effect
+   -   **Daytaler:** +5% Stamina
+   -   **Eunuch:** +10% injury threshold
+   -   **Farmhand:** +6% damage with polearms
+   -   **Fisherman:** -10% fatigue cost (throwing skills)
+   -   **Flagellant:** -7% total damage taken
+   -   **Gambler:** +2% head hit chance, +4% luck, +1 chance to hit
+   -   **Gladiator:** -5% total damage taken
+   -   **Gravedigger:** +3 Threat 
+   -   **Graverobber:** +3 Threat 
+   -   **Hedge Knight:** +5 Threat, special 25% damage modifier block
+   -   **Hunter:** +6% ranged damage vs beasts
+   -   **King's Guard:** +7% total damage
+   -   **Legend Blacksmith:** +4 min/max hammer damage
+   -   **Legend Bladedancer:** +4 min/max sword damage, -12% fatigue cost
+   -   **Legend Conscript:** +8% damage vs nomads
+   -   **Legend Dervish:** -4% damage taken, +3% Resolve
+   -   **Legend Druid:** +10% to all skills, defenses, initiative, bravery, stamina
+   -   **Legend Herbalist:** +10 min/max sickle damage
+   -   **Legend Husk:** +7% Melee/Ranged Skill, -25% morale effect
+   -   **Legend Ironmonger:** -10% fatigue cost
+   -   **Legend Magister:** +10% Resolve, -25% morale effect
+   -   **Legend Master Archer:** +6% ranged damage, -10% fatigue cost
+   -   **Legend Muladi:** +8% ranged skill vs beasts
+   -   **Legend Noble 2H:** +5% 2H weapon damage
+   -   **Legend Noble Commander:** Damage bonus scaling with Resolve
+   -   **Legend Noble Ranged:** -10% fatigue cost
+   -   **Legend Noble Shield:** +4 Melee Defense, +4 Ranged Defense (with shield)
+   -   **Legend Ranger:** +5% armor-ignoring ranged damage
+   -   **Legend Shieldmaiden:** +4 Melee Defense, +4 Ranged Defense (with shield)
+   -   **Legend Witch (Seer):** +10% XP gain
+   -   **Legend Witch Commander (Seer) :** +10% XP gain
+   -   **Lindwurm Slayer:** +25% total damage vs beasts
+   -   **Lumberjack:** +6% axe damage
+   -   **Manhunter:** +4 Threat
+   -   **Messenger:** -20% movement fatigue cost
+   -   **Militia:** +6% spear damage
+   -   **Miller:** +6% Hitpoints
+   -   **Miner:** +15% damage vs ifrits & rock unholds
+   -   **Minstrel:** +20% target attraction, +4% luck
+   -   **Monk Turned Flagellant:** -5% total damage taken
+   -   **Nomad:** +6% all skills, defenses, initiative, bravery, stamina
+   -   **Orc Slayer:** +14% damage vs greenskins
+   -   **Pacified Flagellant:** -2% total damage taken
+   -   **Pimp:** +10% damage vs women
+   -   **Poacher:** -10% fatigue cost
+   -   **Raider:** +8% damage vs nobles
+   -   **Ratcatcher:** +3 min/max thrown weapon damage
+   -   **Refugee:** -30% target attraction
+   -   **Retired Soldier:** -8% armor damage taken
+   -   **Sellsword:** Resolve bonus based on paid wage
+   -   **Servant:** +4% Resolve, +5% damage taken
+   -   **Shepherd:** +3% head hit chance
+   -   **Oathtaker:** Each 5 days, get a random minor oath (similar to normal oath effects, but weaker, and mostly without penalties)
