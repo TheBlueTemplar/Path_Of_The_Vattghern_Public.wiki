@@ -451,3 +451,11 @@ Here are some example screenshots below:
      * Added a few melee and ranged Mercenaries
    * Trading Caravans
      * Added a few mercenaries, at mid-late game
+
+## Skills, Perks, Traits
+
+### Skills
+
+### Perks
+
+### Traits
