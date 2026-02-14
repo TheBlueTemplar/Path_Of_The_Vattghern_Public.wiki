@@ -356,7 +356,7 @@
 ## Settlement Situation Tooltips
 
 Pov now has its own version, which is optional and toggleable in pov mod settings. Here are the reasons for that:
-* One of the two settlement situations tooltips mods (the updated one) is incompatible with PoV and some of its recent changes
+* One of the two settlement situations tooltips mods (the updated one) is incompatible with PoV and some of its recent changes (new PoV settlement situations)
 * The other (to my understanding) is outdated
 * I wanted to do my own version, where I also include some more details, like how they affect settlement economy and the like
 
