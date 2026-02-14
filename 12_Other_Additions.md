@@ -1,6 +1,25 @@
 # Other Additions
 *Here, I will be listing all the other additions that I'm doing for pov, that do not really warrant their own separate page/category*
 
+## Banner Rework
+<img width="70" height="70" alt="pov_active_raise_banner" src="https://github.com/user-attachments/assets/0ff38668-b2c6-4832-b587-06438bbfa1a0" />
+
+* Banners gain the "Heartseeker" Skill
+* Banners get a new skill, **Raise The Banner!!**
+   * Functions similarly to the rally skill, but a much stronger, yet taxing, effect.
+   * The design of the skill is to have a powerful ability you can use if things get dire, but it comes with a cost. The skill's effects are:
+     * Attempt to rally, cure charm or sleep, and raise morale of allies in 8 tile radius
+     * Also attempt to reduce the morale of enemies in the same radius
+     * All chances depend on user's resolve, plus a penalty of 5 for each tile of distance
+   * Using the skill has a 3 **day** cooldown, and during that time, the user's resolve is also reduced by 20%
+   * Cooldown is 2 days, if the user has the Inspiring Presence Perk
+   * Of course, this skill comes with its own art, effects, and sound
+* Also, 2 New Banners were added to PoV (see them below)
+
+<img width="90" height="145" alt="banner_1822s" src="https://github.com/user-attachments/assets/7cb21316-b0e2-4c12-b103-3f1c74555d11" />
+<img width="100" height="134" alt="banner_1823s" src="https://github.com/user-attachments/assets/859617d1-0f35-45a1-8dfc-6ec048918c96" />
+
+
 ## Retinue
 
 ### Mutagen Research Tools
