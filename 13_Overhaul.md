@@ -443,3 +443,9 @@ Here are some example screenshots below:
    -   **Oathtaker:** Each 5 days, get a random minor oath (similar to normal oath effects, but weaker, and mostly without penalties)
 
 ## Enemy Parties
+* Aside from the New PoV enemies, some other entities were added around in some of the parties you will find on the map, to offer additional variety and challenge.
+* Only such additions will be listed here, not the new PoV enemies. These listings can be found in the New Enemies page.
+   * Southern Necromancers:
+     * Added a few Lost Treasure Hunters
+   * Noble Parties and Noble Caravans:
+     * Added a few melee and ranged Mercenaries
