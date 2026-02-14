@@ -559,3 +559,6 @@ Here are some example screenshots below:
    * The shiv was left untouched
    * The legendary obsidian dagger was similarly buffed.
    * The redback dagger was also substantially buffed, and is by far the best performing dagger, even amongst most named ones
+
+### Ranged Weapons
+* There was a full ranged weapons rework, and as such, it has its own category/entry further down below
