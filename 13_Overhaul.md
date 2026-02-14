@@ -462,6 +462,79 @@ Here are some example screenshots below:
 
 ### Skills
 
+* **Throw Balls** (Goblin Bolas)
+   * + Ignores shield bonus
+
+* **Prayer of Life**
+   * AP cost reduced to 5
+   * Heal = 20% of user's resolve
+   * Undead damage = 15% of user's resolve
+
+* **Prayer of Faith**
+   * AP cost reduced to 5
+   * Fatigue cost reduced to 25
+
+* **Heartseeker**
+   * +5% Damage
+   * +10% Armor Penetration
+   * Slightly larger fatigue cost for polearms
+
+* **Field Triage**
+   * Heal a unit for 2Hp + 1% of their Max Hp, for every 1 Medicine Used. Heals up to 20 Hp + 10% MaxHp per use.
+
+* **Donkey Kick**
+   * Damage vs Armor -> 125%
+
+* **Fire Mortar**
+   * +15 - 30 Damage (35-70 Total)
+   * Armor damage = 140% (50 - 100)
+   * Armor ignore +5% (for 25% total) (0 - 17)
+
+* **Hand to Hand**
+   * Renamed to "Punch!"
+
+* **Improvised Strike**
+   * Increased Damage
+   * Highly increased damage vs armor
+
+* **Throw Holy Water** (Holy water item rework)
+   * Inflicts 10 - 20 + 10% of Max Hp Damage
+   * Target also loses 15% of its combat stats for the duration
+   * (Item also does not need alchemist retinue to refill anymore)
+
 ### Perks
+* Many perks now offer more camp and world interactivity, by increasing various camp skills like gathering or hunting, world move speed, or barter. These perks modified, namely, are:
+   * Bags and belts, Alcohol Brewing, Camp Cook, Herbcraft, Bandage Mastery, Meal Preparation, Medical Ingredients, Medical Packages, Minnesanger, Ore Hunter, Musician, Poacher, Summon Falcon, Woodworking, Pathfinder
+
+* **Born with a Shield**
+   * Grants 10% Damage Resistance when equipped with a shield
+   * Increased to 20% if in shieldwall, or 25% if fortified
+
+* **Thrust Master**
+   * +5 Minimum damage with javelins or thrown spears
+
+* **Pugilist**
+   * Kick skill has 5 - 10 Base Damage, with 80% Effectiveness vs armor
+   * Its damage increases by 10% of the wearer's body armor, up to a total of 65 - 70 Damage, on 600 Armor (cap)
+
+* **Shield Bash**
+   * Knock Back skill:
+     * Damage increased to 10 - 25 + 20% of the shield's condition
+     * Effectiveness vs armor raised to 90%
+   * Buckler Bash skill:
+     * Damage increased to 10 - 15 + 20% of the shield's condition
+     * Effectiveness vs armor raised to 115%
+
+* **Shield Expert**
+   * Attacking shield skills gain +20% Damage
 
 ### Traits
+
+* **Lucky**
+   * +2% Chance to hit head
+
+* **Sureshot** 
+   * Halved ranged defense penalty (from -10 to -5)
+
+## Weapons
+
