@@ -142,6 +142,12 @@
    * On the other hand, if there are less than 5 allies alive, entity loses 5 Melee skill and 10 Bravery and Initiative instead
    * Mindset here is to thin out the pack quickly, to reduce the bonuses. Functions in the opposite way to corpse rush, where battles with hyenas start out more dangerous, but get better over time
 
+### Ifrits
+<img width="56" height="56" alt="pov_ifrit" src="https://github.com/user-attachments/assets/e1b5d466-1cb4-4e78-84f7-502951cfb882" />
+
+* Changes:
+   * Their ranged attack causes "Shellshocked" on hit
+
 ### Hollenhund
 <img width="63" height="46" alt="bust_demon_hound_head_dead" src="https://github.com/user-attachments/assets/c12a119b-63d3-468e-ac88-018d9d7bf2e1" />
 
