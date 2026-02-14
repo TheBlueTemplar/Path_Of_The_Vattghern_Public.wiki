@@ -352,3 +352,16 @@
    * Wildmen are also immune to rain
    * Also, heavy cloaks and the crusader cloak grant resistance to rain
    * Finally, the pluviophile trait not only grants resistance to rain, but also bonuses when fighting in it
+
+## Settlement Situation Tooltips
+
+Pov now has its own version, which is optional and toggleable in pov mod settings. Here are the reasons for that:
+* One of the two settlement situations tooltips mods (the updated one) is incompatible with PoV and some of its recent changes
+* The other (to my understanding) is outdated
+* I wanted to do my own version, where I also include some more details, like how they affect settlement economy and the like
+
+If one still wants to use the other mods, or just doesn't want this at all, they can disable it in PoV options - no restart required. These tooltips were done for Vanilla, Legends and PoV settlement situations. I will keep an eye out for interaction with other mods, and I will include hooks for them if needed (currently checked SSU, Fotn, Rotu, all clear on that front)
+
+Here are some example screenshots below:
+<img width="313" height="331" alt="Screenshot_172220" src="https://github.com/user-attachments/assets/77ee0033-f1d7-4efb-b282-7aab01088339" />
+<img width="313" height="387" alt="Screenshot_17111" src="https://github.com/user-attachments/assets/58992c27-bde7-41be-8c2b-43966c34d1b4" />
