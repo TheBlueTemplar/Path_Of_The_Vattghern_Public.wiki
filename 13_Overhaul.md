@@ -301,8 +301,9 @@
      * After that, penalty starts from a minimum of 5% and can grow up to the following:
      * Max penalty varies between 15% and 35%.
      * These numbers depend on maximum combined armor, with the minimim penalty on 250 armor, and the maximum one at 1000.
-     * Keep in mind, that its rare to get so low armor that you will actually reach these numbers. But it still is a substantial penalty!
+     * Keep in mind, that its rare to get so low armor (and still be alive) that you will actually reach these numbers. But it still is a substantial penalty!
      * Anyone with less than 250 armor will not be affected by that penalty at all (helping lightly armored bros - and to make up for the reduced resistance)
+       * This penalty system is more of a heavy armor enemy nerf, rather than nerfing the player, in the sense that it allows more interactivity and tactical options. Now targeting enemy armor will have immediate effects on their stats, which opens up these enemies more for a powerful finishing attack.
    * These changes are explained on the campaign and in battle by a new effect that will appear on any bro that does not have 0 armor
    * A few important things to note:
      * These effects apply to BOTH the player AND the enemies.
