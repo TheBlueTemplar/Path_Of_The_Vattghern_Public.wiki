@@ -84,6 +84,7 @@
    * These changes are on top of everything else that pov does, like the enemy mutation system
    * Most of these changes do not take place when playing on Beginner combat difficulty
    * Not all tweaks are equal: some are much stronger buffs than others, depending on enemy type
+   * In battle, the color of these effects in the tooltip is dark orange/brown, so you can tell them apart
 
 ### Ghouls (Nachos)
 <img width="56" height="56" alt="pov_ghoul" src="https://github.com/user-attachments/assets/d12b221b-1b65-4aa5-8d18-2cf523860800" />
@@ -123,3 +124,44 @@
    * +7.5% Melee Defense
    * +7.5% Initiative
    * These bonuses are Doubled after day 75
+
+### Hyenas
+<img width="56" height="56" alt="pov_hyena" src="https://github.com/user-attachments/assets/c784e223-e66a-4391-81a0-d94cb5099778" />
+
+* Stat changes:
+   * +1 AP
+* New Effect: **Pack Mentality**
+   * Entity gets stronger, as more of their allies are present in the field
+   * When they are left with a few allies though, they lose these bonuses
+     * Get +1 Melee skill and Initiative, for every ally that is alive
+     * Also gain +1.5 Resolve, for every ally that is alive
+     * Bonus caps to +25 Melee Skill and Initiative, and +37 to Resolve
+   * Entity also gains +2 to surrounding bonus, increased to +4 when the effect caps to 25
+   * On the other hand, if there are less than 5 allies alive, entity loses 5 Melee skill and 10 Bravery and Initiative instead
+   * Mindset here is to thin out the pack quickly, to reduce the bonuses. Functions in the opposite way to corpse rush, where battles with hyenas start out more dangerous, but get better over time
+
+### Hollenhund
+<img width="63" height="46" alt="bust_demon_hound_head_dead" src="https://github.com/user-attachments/assets/c12a119b-63d3-468e-ac88-018d9d7bf2e1" />
+
+* Stat changes:
+   * +35% Hp
+   * +25% Melee Skill
+   * +5% Damage
+   * +20% Melee Defense
+   * +7.5% Initiative
+   * After day 75:
+     * +50% Hp
+     * +40% Melee Skill
+     * +10% Damage
+     * +35% Melee Defense
+     * +15% Initiative
+
+### Serpents
+<img width="56" height="56" alt="pov_serpent" src="https://github.com/user-attachments/assets/f3d9a187-acd7-4d22-90cb-7b0801f7550a" />
+
+* New Effect: **Serpentine Agility**
+   * Gain bonuses based on initiative, and when duelling
+   * Gain melee and ranged defense equal to 10% of current initiative (like a mini-dodge)
+   * Also, gain +14 Flat Melee Defense and +7 Ranged Defense when engaged with only one enemy
+     * On the other hand, lose 4 defense for every enemy surrounding the entity (2+ enemies)
+   * All in all, the idea here is to make serpents very defensive, especially when they surround a single opponent (which can happen if they pull someone in), but make them weak to surrounding themselves
