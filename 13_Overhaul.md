@@ -441,3 +441,5 @@ Here are some example screenshots below:
    -   **Servant:** +4% Resolve, +5% damage taken
    -   **Shepherd:** +3% head hit chance
    -   **Oathtaker:** Each 5 days, get a random minor oath (similar to normal oath effects, but weaker, and mostly without penalties)
+
+## Enemy Parties
