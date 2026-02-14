@@ -52,6 +52,7 @@
    * Undead Mutants (20%)
    * Rot Mutants (30%)
    * Schrat Mutants (300%)
+* Also, if it is raining, all entities get 30% Fire Resistance
 
 ## Skill Books Rework
 <img width="56" height="56" alt="pov_reader" src="https://github.com/user-attachments/assets/16525856-9f8d-454f-b572-a428b535efb9" />
