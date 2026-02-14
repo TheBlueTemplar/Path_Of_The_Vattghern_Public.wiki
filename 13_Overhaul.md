@@ -449,3 +449,5 @@ Here are some example screenshots below:
      * Added a few Lost Treasure Hunters
    * Noble Parties and Noble Caravans:
      * Added a few melee and ranged Mercenaries
+   * Trading Caravans
+     * Added a few mercenaries, at mid-late game
