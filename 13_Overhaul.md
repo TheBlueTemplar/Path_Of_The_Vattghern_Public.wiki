@@ -166,3 +166,39 @@
    * Also, gain +14 Flat Melee Defense and +7 Ranged Defense when engaged with only one enemy
      * On the other hand, lose 4 defense for every enemy surrounding the entity (2+ enemies)
    * All in all, the idea here is to make serpents very defensive, especially when they surround a single opponent (which can happen if they pull someone in), but make them weak to surrounding themselves
+
+### Flesh Golems
+<img width="56" height="56" alt="pov_flesh_golem" src="https://github.com/user-attachments/assets/28149ee5-8d96-4832-a38d-faf0ad85eda5" />
+
+* In general the intention is to make them a tanky, hard hitting enemy, with the capability of causing an aoe debuff.
+* At the same time, they are also made slower, weaker on the defense, weak to fire, and in general clumsy
+* All in all, consider them reworked into a dps-check enemy
+* Finally, these enemies can also appear on roaming parties now, from day 15 onwards
+* Stat changes (Minor Flesh Golems):
+   * +35% Hp
+   * +8 Melee Skill
+   * +3 Threat
+   * -10% Damage Received
+   * -5 Melee Defense
+   * -8 Ranged Defense
+   * -10 Initiative
+* Stat changes (Greater Flesh Golems):
+   * +10% Hp
+   * +4 Melee Skill
+   * +3 Threat
+   * -10% Damage Received
+   * -6 Melee Defense
+   * -12 Ranged Defense
+   * -15 Initiative
+* New Effect: **Unbearable Stench**
+   * Emit an AOE debuff/poison aura, that automatically applies to most enemies
+     * Undead, and the following mutants: Alp, Undead, Necromancy, Ghoul are all resistant to this effect
+   * Effect lasts for 1 turn, with the following effects:
+     * Deals 5 Damage
+     * -15% Initiative
+     * -10% Damage
+     * -10% Melee Skill
+     * -20% Resolve
+     * -2 Vision
+   * It is constantly applied on enemies, as long as they are in 1 tile range from the one who has the unbearable stench. This effect does not stack.
+   * Its counted as poison, regarding skills that interact with poisons
