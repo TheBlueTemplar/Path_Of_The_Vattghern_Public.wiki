@@ -350,5 +350,5 @@
    * When its raining, ALL entities get 30% flame resistance (regardless of their resistance to rain. This part always applies)
    * Some player and enemy Mutations (alp, direwolf) grant resistance to rain
    * Wildmen are also immune to rain
-   * Also, heavy cloaks and the crusader cload grant resistance to rain
+   * Also, heavy cloaks and the crusader cloak grant resistance to rain
    * Finally, the pluviophile trait not only grants resistance to rain, but also bonuses when fighting in it
