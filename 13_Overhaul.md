@@ -663,3 +663,5 @@ Here are some example screenshots below:
 
 * **Kraken Shield**
 <img width="312" height="178" alt="Screenshot_318" src="https://github.com/user-attachments/assets/8a5501bf-2028-4d64-9735-33539d9c65bf" />
+
+## Armor Attachments Rework
