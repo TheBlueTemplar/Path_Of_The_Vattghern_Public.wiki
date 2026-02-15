@@ -31,14 +31,25 @@
    * This setting toggles the appearance of the effect in battle explaining these changes. Disable the setting if you want to debloat. though  you are recommended NOT to do so 
 
 ### Other Mods Tweaks
+* In general, you are recommended to keep these on, for the smoothest experience (balance wise) between PoV and these mods
 
 * **MC Tweaks**
+   * Removes the possession ability of ghosts (I hated this one lol)
 
 * **FotN Tweaks**
+   * Mostly a placeholder for now, does nothing
+   * Compatibility between PoV and fotn is handled in a different, non optional way
 
 * **SSU Tweaks**
+   * Removes SSU's armor encumburance system (PoV has its own)
+   * Reduces enemy scaling when playing with SSU
+   * Sequences Removed (PoV has its own mutations and system)
+     * Removes Sequences from shops
+     * Prevents enemies from getting sequence effects
+     * Prevents sequence drops
 
 * **Rotu Tweaks**
+   * Rotu is a chaotic masterpiece, there is nothing to change!
 
 ## Misc
 
@@ -48,8 +59,9 @@
 
 ## Debug
 
-* blah blah
+* Here you mainly care about the Debug Logging setting, which is OFF by default
+* **Posting a crash log REALLY HELPS, especially if you turn this setting ON** (in some cases, you will be asked to turn this on and repost the log)
 
 ## Wiki
 
-* blah blah
+* A wiki integrated in-game, much less info than this one here, of course, but quite handy to look at some critical information there, so you dont need to visit github all the time
