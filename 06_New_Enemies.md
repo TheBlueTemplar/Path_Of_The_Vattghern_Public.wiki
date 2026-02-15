@@ -565,3 +565,5 @@
     * Possessed Mercenary
     * Possessed Greatsword
   * You can see some of these variants in the photo above
+* Tips
+  * They are weak to any weapon/tool/skill that is effective vs undead
