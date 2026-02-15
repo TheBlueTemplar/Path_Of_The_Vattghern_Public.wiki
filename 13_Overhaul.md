@@ -741,33 +741,57 @@ Here are some example screenshots below:
 <img width="314" height="135" alt="Screenshot_338" src="https://github.com/user-attachments/assets/379d63f4-3f70-48be-8528-4a5614832800" />
 
 ## Ranged Weapons Rework
-* Let me just say that this would be SUPER LONG if I wrote in detail, so ill try to keep this part compact. Look at PoV Server, at the progress_report channel for more details
+* Let me just say that this would be SUPER LONG if I wrote in detail, so ill try to keep this part compact. 
    * Here is my general design around it: Make some usually disregarded weapon choices more viable, town down the latest ranged weapon superiority with recent legends updates, and also provide some new spicy stuff. Here comes:
-   * **Throwing Weapons**
-     * Most thrown weapons allow for melee attacks, usually a weak variant of the weapon's type. So Throwing axes would get "Weak Chop". The damage of these skills can be improved with relevant perks
-     * Also reworked the goblin bolas, to make them an actually viable choice among the others, now they require less ap to use, and have slightly more ammunition. Also, there was a named version of them made
-     * Throwing axes get the "Ranged Split Shield" skill, if the user has the "Shield Breaker" perk. The skill functions like the throw spear skill, targeting enemy shields. 
-   * **Bows**
-     * Their damage, armor penetration and armor effectiveness was slightly lowered, with the higher tier weapons getting less nerfs (so now higher tier weapons are even more worth getting, and dangerous to fight against). Some bows were treated differently:
+
+### Throwing Weapons
+   * Especially viable for hybrid builds, and offer utility that other ranged options might not. *no noteworthy debuffs*
+      * Most thrown weapons allow for melee attacks, usually a weak variant of the weapon's type. So Throwing axes would get *"Weak Chop"*. The damage of these skills can be improved with the throwing mastery perks (+15%)
+      * Also reworked the goblin bolas, to make them an actually viable choice among the others, now they require less ap to use, and have slightly more ammunition. Also, there was a named version of them made
+      * Thrust master perk increases the base damage of javelins and throwing spears by +5
+      * Throwing axes get the "Ranged Split Shield" skill, if the user has the "Shield Breaker" perk. The skill functions like the throw spear skill, targeting enemy shields. Enemies also get this skill if they have the same perks
+
+### Bows
+* High volume of fire and good range, but medium damage and armor penetration, and low armor effectiveness. *Slight debuffs overall*
+     * Their damage, armor penetration and armor effectiveness was slightly lowered across the board, with the higher tier weapons getting slightly less nerfs (so now higher tier weapons are even more worth getting, and dangerous to fight against). Some bows were treated differently:
      * The wonky bow was nerfed a lot, its practically useless now
-     * The masterwork bow on the other hand, was buffed to the point that its now on par, or even better than named bows, getting increased damage, armor pen and range.
+     * The masterwork bow on the other hand, was buffed to the point that its now on par, or even better than named bows, getting increased damage, armor pen and range, instead of being debuffed like other bows 
      * The composite bow was also changed, it is now the most efficient option for damaging armor, and decently strong, resting between the hunting and war bow in strength
-   * **Handguns**
-     * Slightly increased damage against armor, but also slightly reduced the weapons durability
-     * 2 New handgonne weapons were also added to PoV, as part of new enemy additions. Details in New Features
-     * Also, handguns were made to be more weighty
-   * **Crossbows**
-     * Now all crossbows have 6 range (the weaker ones had 5 before)
-     * Their damage remains the same, but their damage vs armor was very slightly lowered.
-     * Instead of all crossbows having flat 50% armor penetration, now the weaker ones have 40, going up to 50 with the stronger ones
-     * The goblin crossbow specifically was changed differently to differentiate it more from the heavy crossbow, and is now weaker in armor penetration, but much stronger in armor effectiveness (95%)
-     * Named Crossbows will now do more damage with the "improvised strike" skill
-   * **Slings**
-     * Slings were essentially treated in 2 categories, the one handed and the staff sling variants
-     * Both see reduced damage, armor effectivness and especially armor ignore. The buffs are especially larger on the staff slings, as I think they were previously overtuned
-     * These changes might sound like "too much" but slings were pretty dominant lately, and I believe they overshadowed some other weapon choices (and enemies)
-     * On the other hand, I gave players a new toy for slings: **Sling Ammunition** (Described in New Features)
-   * **Special Ammunition Rework**
-     * In general, both the armor piercing and broadhead arrows and bolts were significantly altered, to make them more viable to use, increasing the power of both their strengths and their weaknesses
-     * Armor piercing ammo does less damage and is less effective against armor, but offers higher injury chance, and more armor penetration
-     * Broadhead ammo is meand for lightly armored opponents, so while easily stopped by armor, it does more damage overall
+     * The weak goblin bow has 1 less range now
+
+### Handguns
+* Big Aoe potential, good damage and armor effectiveness, poor armor penetration *Very slight adjustments*
+   * Slightly increased damage against armor, but also slightly reduced the weapons durability
+   * The *"improvised strike"* skill made more viable to use, and is improved with the crossbow/firearm mastery perk (+10 - 15 dmg)
+
+### Crossbows**
+* Primary armor penetration option. High accuracy. *Only slight nerfs*
+   * Now all crossbows have 6 range (the weaker ones had 5 before)
+   * Their damage remains the same, but their armor effectiveness was very slightly lowered. 
+   * Instead of all crossbows having flat 50% armor penetration, now the weaker ones have 40, going up to 50 with the stronger ones
+   * The goblin crossbow specifically was changed differently to differentiate it more from the heavy crossbow, and is now weaker in armor penetration, but much stronger in armor effectiveness (95%)
+   * Named Crossbows will now do more damage with the "improvised strike" skill
+
+### Slings
+* Hard and cumbersome to use, requiring great skill, but can be destructive *these were debuffed the most, but new goodies were added for them!*
+   * Slings were essentially treated in 2 categories, the one handed and the staff sling variants.
+   * One handed slings:
+     * -5% chance to hit, and -5 max damage
+     * Slight reduction in armor effectiveness and penetration (-5 to -10%)
+   * Staff slings:
+     * -10% chance to hit, and -5 min and max damage
+     * Greatly reduced armor penetration (-25%) and effectiveness (around -10%)
+     * -1 Range
+
+* These changes might sound like "too much" but slings were pretty dominant lately, and I believe they overshadowed some other weapon choices (and enemies) On the other hand, I gave players a new toy for slings: **Sling Ammunition** (description here, details on the items page above)
+
+* Sling ammunition can be used with slings, consuming ammo upon use. But, if this ammo runs out, people can still use slings with normal stones!
+* There are 4 new sling ammunition options, 3 can be found in fletchers, and 1 is craftable, here are their names and what they do:
+   * **Limestone Pebbles**
+     * Light and shaped rocks, they allow higher effective range, higher velocity (+ armor pen) and slightly less fatigue to use, but at the cost of damage and dmg vs armor
+   * **Basalt Stones**
+     * Heavy, hard rocks, meant to maximise damage but at a steep cost. They Increase damage and dmg vs armor, but at the cost of range, and fatigue required to use!
+   * **Pumice Stones**
+     * Super light and porous, they are not that damaging, but they are meant to be fired at a high volume. They provide increased range,less ap and less fatigue to use. They also make an intense sound while flying at high speed, offering the capability of scaring those of weak heart (weak morale check on hit). On the other hand, they have much less damage and dmg vs armor
+   * **Ifrit Rocks**
+     * Hard rocks, but not as heavy as basalt, capable of breaking into pieces upon contact, breaking down to sand that can distract enemies. They also offer additional damage, and effectiveness against armor. Their drawback is that they must be crafted by shimmering stones (from ifrits), and they are few in number (8). They also cost slightly more fatigue to use, but with no ranged penalty
