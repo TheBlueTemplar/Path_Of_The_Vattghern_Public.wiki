@@ -668,3 +668,75 @@ Here are some example screenshots below:
 <img width="312" height="178" alt="Screenshot_318" src="https://github.com/user-attachments/assets/8a5501bf-2028-4d64-9735-33539d9c65bf" />
 
 ## Armor Attachments Rework
+* As previously said, most tier V armor attachments were substantially reworked. On top of the aforementioned reasons (giving the highlight to the craftable stuff), there are also a few more reasons:
+   * Many armor attachments were simple too powerful, or too cheap. Builds oftentimes were pretty much shoehorned into picking specific attachments, like BF bros getting any pauldron for the 40% armor ignoring damage reducion
+   * Some others, like one granting 5% head hit chance, were simply far too cheap. Often times costing less than 200 gold, one could buy them right at the start of the game
+   * In some cases, attachments were buffed on the other hand, mainly to be better alternative choices
+
+### Pauldrons
+* My main issue with pauldrons is that there were essentially 6 different items, from which 5 items were doing practically the same thing, with the only difference being +- 5 armor, or 1 weight.
+   * Pauldrons were overall nerfed as a result, but they were also differentiated, serving slightly different roles depending on a brother's build.
+   * They were also slightly "tiered", in the sense that there are some inferior, but cheaper choices, and some superior but more expensive ones.
+
+* **Metal Pauldrons**
+<img width="310" height="129" alt="Screenshot_321" src="https://github.com/user-attachments/assets/3ad9cbd7-af89-4467-92da-fd2c0e4e4514" />
+
+* **Swan Pauldrons**
+<img width="310" height="181" alt="Screenshot_322" src="https://github.com/user-attachments/assets/91bafb9a-9c03-4437-9b9a-3f1a0ed9ed99" />
+
+* **Light Pauldrons**
+<img width="307" height="152" alt="Screenshot_323" src="https://github.com/user-attachments/assets/ec547062-8403-48a7-8e41-ffde37da05ae" />
+
+* **Stag Pauldrons**
+<img width="311" height="156" alt="Screenshot_324" src="https://github.com/user-attachments/assets/8368e372-267a-4e46-b95c-00786a6118de" />
+
+* **Heavy Pauldrons**
+<img width="310" height="155" alt="Screenshot_339" src="https://github.com/user-attachments/assets/a9203ed8-61b7-462c-9485-585be0177b55" />
+
+* **Iron Pauldrons**
+<img width="309" height="157" alt="Screenshot_325" src="https://github.com/user-attachments/assets/d31eb39a-ddea-4d78-99a1-aecacc7bc6c8" />
+
+### Gladiator Gear
+* In general, they were buffed, so they are more unique, and worth seeking out in the arenas of the south
+
+* **Padded Armor Pieces**
+<img width="310" height="173" alt="Screenshot_326" src="https://github.com/user-attachments/assets/4a9b8696-e96d-4d8d-912a-518b5c8e5119" />
+
+* **Metal Armor Pieces**
+<img width="315" height="179" alt="Screenshot_327" src="https://github.com/user-attachments/assets/237d0c17-8682-45c2-af0c-4e02f9d58f45" />
+
+### Other Attachments
+
+* **Metal Plates and Rivets**
+<img width="310" height="170" alt="Screenshot_328" src="https://github.com/user-attachments/assets/6418a917-bd5c-46e3-8192-2282f26e07ad" />
+
+* **Mail Patch**
+<img width="312" height="159" alt="Screenshot_329" src="https://github.com/user-attachments/assets/d9387ebd-ba39-415f-9a82-9250cfd6ff9f" />
+
+* **Leather Shoulderguards**
+<img width="311" height="133" alt="Screenshot_330" src="https://github.com/user-attachments/assets/e659681b-f681-47a0-b8dd-679a4baea63f" />
+
+* **Leather Neckguard**
+<img width="313" height="154" alt="Screenshot_331" src="https://github.com/user-attachments/assets/2f8cda5b-378d-4c53-93a1-59a79d5b0120" />
+
+* **Metal Joint Covers**
+<img width="309" height="197" alt="Screenshot_332" src="https://github.com/user-attachments/assets/88396420-d4c3-4a58-972f-4a0dff696047" />
+
+* **Heraldic Shoulderplates**
+<img width="309" height="137" alt="Screenshot_333" src="https://github.com/user-attachments/assets/ea008ad6-6e2c-4936-8616-de65f499c51c" />
+
+* **Double Mail**
+<img width="309" height="170" alt="Screenshot_334" src="https://github.com/user-attachments/assets/53b8df12-f6e7-44f8-abfd-7b10e24a9fa7" />
+
+* **Spiked Coif**
+<img width="312" height="221" alt="Screenshot_335" src="https://github.com/user-attachments/assets/0538d9eb-3a7d-46e7-9604-76a5f81f490b" />
+
+* **Amulet Coif**
+<img width="311" height="178" alt="Screenshot_336" src="https://github.com/user-attachments/assets/c0ebb039-76a9-4528-b0f9-23418674f670" />
+
+* **Skull Chain**
+<img width="308" height="217" alt="Screenshot_337" src="https://github.com/user-attachments/assets/5207312b-c1fe-443d-9b80-234b0c512994" />
+
+* **Sacred Shield**
+<img width="314" height="135" alt="Screenshot_338" src="https://github.com/user-attachments/assets/379d63f4-3f70-48be-8528-4a5614832800" />
+
