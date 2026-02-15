@@ -611,3 +611,54 @@ Here are some example screenshots below:
 * **Young Anslem's Skull and Jawbone**
 <img width="309" height="164" alt="Screenshot_291" src="https://github.com/user-attachments/assets/85d9f9c6-4a5c-41dc-b663-bae761fdfc8c" />
 
+### Armor Attachments (Tier VI, V)
+
+* **Lindwurm Scale Cloak**
+<img width="314" height="195" alt="Screenshot_303" src="https://github.com/user-attachments/assets/9f8d9638-2a17-43ec-bf37-2404f33f2149" />
+
+* **Stollwurm Scale Cloak**
+<img width="309" height="201" alt="Screenshot_312" src="https://github.com/user-attachments/assets/b88cdc69-070e-47fc-b8cf-027f1be589ef" />
+
+* **Light Padding Replacement**
+<img width="310" height="126" alt="Screenshot_304" src="https://github.com/user-attachments/assets/f31460ca-f7f9-4e95-89e6-a00fa3510fc0" />
+
+* **Hyena Fur Mantle**
+<img width="313" height="127" alt="Screenshot_305" src="https://github.com/user-attachments/assets/adbd2a8f-7e95-40ef-bf03-678a1525e2d1" />
+
+* **Direwolf Pelt Mantle**
+<img width="309" height="171" alt="Screenshot_307" src="https://github.com/user-attachments/assets/87b57049-42a3-4ab7-8a21-dc1e28c1cee6" />
+
+* **White Direwolf Pelt Mantle**
+<img width="304" height="170" alt="Screenshot_309" src="https://github.com/user-attachments/assets/ce0e5887-2b84-4fdd-bfae-19327f158c9a" />
+
+* **Bone Plating**
+<img width="310" height="176" alt="Screenshot_308" src="https://github.com/user-attachments/assets/1f3d23b5-3a9e-4bd0-b2c1-8eb3e738cae4" />
+
+* **Unhold Fur Cloak**
+
+* **Additional Fur Padding**
+<img width="311" height="198" alt="Screenshot_310" src="https://github.com/user-attachments/assets/7736a41b-e721-4141-8002-e42ed9de5215" />
+
+* **Horn Plate**
+<img width="311" height="261" alt="Screenshot_306" src="https://github.com/user-attachments/assets/1a1c56e5-5e50-4302-b586-103ef0bc7eec" />
+
+* **Serpent Skin Mantle**
+<img width="310" height="178" alt="Screenshot_311" src="https://github.com/user-attachments/assets/f0db1231-8969-494b-b878-81114f204e93" />
+
+* **Redback Silt Cloak**
+<img width="313" height="266" alt="Screenshot_313" src="https://github.com/user-attachments/assets/3524c5f0-f96f-40c9-a76f-ac4a66887925" />
+
+### Craftable Shields
+* Craftable monster shields were all also substantially buffed, to make them the superior option compared to most other shields, even some named ones (excluding high rolls of course).
+
+* **Lindwurm Scale Shield**
+<img width="310" height="174" alt="Screenshot_315" src="https://github.com/user-attachments/assets/188f6419-e5b1-4157-ab24-04ad5a70a0d4" />
+
+* **Schrat Shield**
+<img width="309" height="245" alt="Screenshot_316" src="https://github.com/user-attachments/assets/d8ad524f-d860-4af5-8377-886b59d63bf8" />
+
+* **Greenwood Schrat Shield**
+<img width="310" height="239" alt="Screenshot_317" src="https://github.com/user-attachments/assets/c55946a2-9194-4ca9-bd24-a31b9d572668" />
+
+* **Kraken Shield**
+<img width="312" height="178" alt="Screenshot_318" src="https://github.com/user-attachments/assets/8a5501bf-2028-4d64-9735-33539d9c65bf" />
