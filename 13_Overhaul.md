@@ -562,3 +562,52 @@ Here are some example screenshots below:
 
 ### Ranged Weapons
 * There was a full ranged weapons rework, and as such, it has its own category/entry further down below
+
+## Monster/Enemy Craftables & Trophies
+* Overall, I wanted to substantially buff all the items related to crafting items from enemy loot, like monster trophies, schrat shields and such. 
+* Trophies that you can get from ambitions were also substantially buffed, to make these ambitions much more worthwhile to seek out and complete.
+* In general, this is in combination with my armor attachments rework. Overall purpose is to make the craftable items much better in comparison, to make them worth seeking out, and rewarding to finally find/craft, and use.
+* This time, for more clarity, instead of posting stat changing, I will post screenshots of the final values of these items.
+   * Some more items were also tweaked, outside of monster craftables.
+
+### Trophies / Accessories
+
+* **Undead Trophy**
+<img width="312" height="226" alt="Screenshot_293" src="https://github.com/user-attachments/assets/1eeab07d-85c3-4f9f-9c9a-eb40c4c38fcc" />
+
+* **Slayer's Necklace**
+   * This is the necklace that the orc slayer event recruit comes with. Decided to add some effect to it, instead of keeping it as a blank item
+<img width="306" height="81" alt="Screenshot_294" src="https://github.com/user-attachments/assets/39cccc09-dc62-4724-a9e7-aa5aa37c1c24" />
+
+* **Orc Trophy**
+<img width="310" height="123" alt="Screenshot_295" src="https://github.com/user-attachments/assets/d3620673-147f-493f-bf48-989f9d08cab3" />
+
+* **Goblin Trophy**
+<img width="308" height="170" alt="Screenshot_300" src="https://github.com/user-attachments/assets/216d5a4a-54bf-4f28-a1dc-4d1c27e50a59" />
+
+* **Hexen Coven Leader Trophy Necklace**
+<img width="310" height="208" alt="Screenshot_296" src="https://github.com/user-attachments/assets/3fd57dc5-9ffd-4345-baa9-4362fef592cd" />
+
+* **Hexen Trophy Necklace**
+<img width="313" height="143" alt="Screenshot_299" src="https://github.com/user-attachments/assets/e6a0d73d-d02d-444c-b1d9-40698b357864" />
+
+* **Demon Alp Trophy Necklace**
+<img width="313" height="131" alt="Screenshot_297" src="https://github.com/user-attachments/assets/a6099e73-4512-4f87-a97b-62a65f6332d8" />
+
+* **Alp Trophy Necklace**
+<img width="309" height="127" alt="Screenshot_302" src="https://github.com/user-attachments/assets/c3640f34-2801-48d2-ae7f-5b20258aebb9" />
+
+* **Demonic Banshee Trophy**
+<img width="311" height="146" alt="Screenshot_298" src="https://github.com/user-attachments/assets/0bc7ea06-d9bc-45e6-b7e4-c4dcdea6190e" />
+
+* **Nachzehrer Trophy Necklace**
+<img width="310" height="123" alt="Screenshot_301" src="https://github.com/user-attachments/assets/038abcf4-9937-4c23-9e48-3d4d4f8b39fb" />
+
+### Misc Accessories
+
+* **Young Anslem's Skull**
+<img width="309" height="121" alt="Screenshot_292" src="https://github.com/user-attachments/assets/0f198e41-622a-48ad-98b8-e9c8331f7bee" />
+
+* **Young Anslem's Skull and Jawbone**
+<img width="309" height="164" alt="Screenshot_291" src="https://github.com/user-attachments/assets/85d9f9c6-4a5c-41dc-b663-bae761fdfc8c" />
+
