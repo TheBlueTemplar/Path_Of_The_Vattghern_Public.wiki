@@ -742,7 +742,7 @@ Here are some example screenshots below:
 
 ## Ranged Weapons Rework
 * Let me just say that this would be SUPER LONG if I wrote in detail, so ill try to keep this part compact. 
-   * Here is my general design around it: Make some usually disregarded weapon choices more viable, town down the latest ranged weapon superiority with recent legends updates, and also provide some new spicy stuff. Here comes:
+   * Here is my general design around it: Make some usually disregarded weapon choices more viable, tone down the latest ranged weapon superiority with recent legends updates, and also provide some new spicy stuff. Here comes:
 
 ### Throwing Weapons
    * Especially viable for hybrid builds, and offer utility that other ranged options might not. *no noteworthy debuffs*
