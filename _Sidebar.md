@@ -1,0 +1,6 @@
+* [PoV Main Page](https://github.com/TheBlueTemplar/Path_Of_The_Vattghern_Public)
+* [PoV Changelog](https://github.com/TheBlueTemplar/Path_Of_The_Vattghern_Public/blob/main/CHANGELOG.md)
+* [PoV Latest Release](https://github.com/TheBlueTemplar/Path_Of_The_Vattghern_Public/releases)
+* [PoV License](https://github.com/TheBlueTemplar/Path_Of_The_Vattghern_Public/blob/main/LICENSE.md)
+* PoV: [Contributing](https://github.com/TheBlueTemplar/Path_Of_The_Vattghern_Public/blob/main/CONTRIBUTING.md) and [Code of Conduct](https://github.com/TheBlueTemplar/Path_Of_The_Vattghern_Public/blob/main/CODE_OF_CONDUCT.md)
+* [PoV Discord](https://discord.com/invite/zhHTjM5bBB)
