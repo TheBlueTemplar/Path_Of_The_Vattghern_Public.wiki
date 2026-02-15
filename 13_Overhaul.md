@@ -536,6 +536,9 @@ Here are some example screenshots below:
 * **Sureshot** 
    * Halved ranged defense penalty (from -10 to -5)
 
+* **Dumb**
+   * -15% Damage taken to the head. It's useless anyways
+
 ## Weapons
 
 ### Misc
