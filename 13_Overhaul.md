@@ -635,6 +635,7 @@ Here are some example screenshots below:
 <img width="310" height="176" alt="Screenshot_308" src="https://github.com/user-attachments/assets/1f3d23b5-3a9e-4bd0-b2c1-8eb3e738cae4" />
 
 * **Unhold Fur Cloak**
+<img width="309" height="157" alt="Screenshot_320" src="https://github.com/user-attachments/assets/0d531fcb-609b-4e0f-8bd9-bd329ee1531c" />
 
 * **Additional Fur Padding**
 <img width="311" height="198" alt="Screenshot_310" src="https://github.com/user-attachments/assets/7736a41b-e721-4141-8002-e42ed9de5215" />
