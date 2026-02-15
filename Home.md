@@ -6,6 +6,8 @@
 * Also, keep in mind that everything that you see in the "Overhaul" section does not apply when playing PoV with some other mods. Currently the other mods include: Fotn. The reason is to maintain proper balance and compatibility with them.
 * If you have any suggestions, about what else could be added in this wiki, or even just spot a type or false information, please do notify me, or open a pr
 * You can use the sidebar to the right to navigate the wiki. By expanding the titles, you can see the different sections of what each page covers.
+   * You can use the search function of the sidebar, so you can look up specific sections of different articles. (Searching works by looking at different titles). 
+   * If you don't find what you are looking for this way, (like if you are looking for a very specific weapon), just go to the relevant page, and search for it there, using control + f
 
 **Current Pages and their Completion:**
 
