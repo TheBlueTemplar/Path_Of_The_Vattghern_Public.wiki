@@ -52,10 +52,10 @@
 * Other then this, **those using the ToG have a chance to die instead**
   * This death chance has a base value, which is then modifier according to the characters level and traits, to decide the final death chance
   * Base death chance depends on the game's combat difficulty
-    * Beginner: 80%
-    * Veteran: 100%
-    * Expert: 110%
-    * Legendary: 120%
+    * Beginner: 60%
+    * Veteran: 80%
+    * Expert: 90%
+    * Legendary: 100%
   * This chance is then modified depending on the person's traits. Each "healthy" trait reduces death chance by 15%, while each "unhealthy" trait increases it by +15%
     * Healthy Traits: Athletic, Iron Lungs, Strong, Touch, Lucky
     * Unhealthy Traits: Ailing, Asthmatic, Bleeder, Fat, Fragile, Old
