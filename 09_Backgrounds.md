@@ -215,3 +215,71 @@
    * Starts with the Old and Bright Traits
    * Starts with the Student and Magic Missile Perks enabled
    * Gets +8% XP Gain
+
+## Forsaken
+<img width="129" height="170" alt="Screenshot_343222" src="https://github.com/user-attachments/assets/66e43acf-0336-4ff7-9aad-aeb06381048c" />
+
+* **Description:** Almost crazed by mutations, this one is an excellent warrior, if not a bit unhinged.
+* **Hiring Cost (Base):** `400`
+* **Daily Cost:** `40`
+* **Excluded Traits:** Weasel, Templayer, Fear Undead, Fear Beasts, Fear Greenskins, Fear Nobles, Ailing, Swift, Clubfooted, Irrational, Hesitant, Loyal, Tiny, Fragile, Clumsy, Fainthearted, Craven, Bleeder, Dastard, Insecure, Asthmatic, Light, Frail, Seductive, Fear Mutants, Hate Mutants, Nyctphobia
+* **Starting Level:** `1 - 3`
+* **Camp Modifiers:**
+   * Repair: `+20%`
+   * Injuries: `+3%`
+   * Training: `+10%`
+   * Hunting: `+20%`
+* **World Speed Modifiers:**
+   * Plains: `+0.5%`
+   * Swamps: `+2%`
+   * Forests: `+1%`
+   * Deserts: `+0.5%`
+   * Mountains: `+0.5%`
+   * Snow: `+0.5%`
+   * Tundra: `+0.5%`
+* **Perk Groups:**
+   * Weapon
+     * Two Handed
+     * Polearm
+     * Axe
+     * Hammer
+     * Mace
+     * Flail
+     * Unarmed
+   * Defense
+     * Heavy Armor
+   * Traits
+     * Vicious
+     * Trained
+     * Large
+     * Indestructible
+     * Martyr
+     * Fit
+     * Aggressive
+     * Sturdy
+   * Enemy (none)
+   * Class (none)
+   * Magic (none)
+* **Talents:**
+   * Cannot have Initiative, Ranged Skill
+* **Base Stats: (not accounting for traits, talents, and other factors)**
+
+| Icon | Stat | Min | Max | Average |
+| :--- | :--- | :---: | :---: | :---: |
+| <img width="30" height="30" alt="health" src="https://github.com/user-attachments/assets/9fe7c716-adac-48d0-9454-18dfba62c371" /> | `Hitpoints` | 40 | 55 | 47 |
+| <img width="30" height="30" alt="bravery" src="https://github.com/user-attachments/assets/002192e0-d251-4c60-843b-0d97970456e5" /> | `Resolve` | 32 | 44 | 38 |
+| <img width="30" height="30" alt="fatigue" src="https://github.com/user-attachments/assets/6d48a40d-f8e1-46db-94ea-1a4eafa0abfb" /> | `Fatigue` | 101 | 115 | 108 |
+| <img width="30" height="30" alt="melee_skill" src="https://github.com/user-attachments/assets/3dbdfa57-6739-4412-85b9-492f126e84d2" /> | `Melee Skill` | 42 | 52 | 47 |
+| <img width="30" height="30" alt="ranged_skill" src="https://github.com/user-attachments/assets/f9ace0ea-53e9-4912-8ef5-8e41eb1263f8" /> | `Ranged Skill` | 39 | 73 | 56 |
+| <img width="30" height="30" alt="melee_defense" src="https://github.com/user-attachments/assets/f8baa9b8-bda1-43b2-ba5d-75739674fcc1" /> | `Melee Defense` | -6 | 2 | -2 |
+| <img width="30" height="30" alt="ranged_defense" src="https://github.com/user-attachments/assets/a1da11ff-6619-47a9-a06b-dd0d87d3f237" /> | `Ranged Defense` | -2 | 3 | 1 |
+| <img width="30" height="30" alt="initiative" src="https://github.com/user-attachments/assets/d2a339b3-070f-4b9b-9764-fe11ed3e1526" /> | `Initiative` | 110 | 125 | 118 |
+
+* **Equipment**
+   * Starts with a Mystic Staff
+* **Armor**
+   * Starts with simple seer robes and hat (~ 25/25 Armor)
+* **Additional Effects:**
+   * Starts with the Old and Bright Traits
+   * Starts with the Student and Magic Missile Perks enabled
+   * Gets +8% XP Gain
