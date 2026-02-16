@@ -53,6 +53,7 @@
 * **Conditions:**
    * Low chance to appear on all settlements
    * Increased chance during any crisis
+   * Increased chance when playing the "Mutants" Origin
 
 ### Anatomists Visit
 <img width="56" height="56" alt="pov_anatomists_situation" src="https://github.com/user-attachments/assets/8defe3ff-bb18-4699-beb6-b075c858bb53" />
