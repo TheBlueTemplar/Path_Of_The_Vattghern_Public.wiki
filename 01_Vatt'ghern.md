@@ -171,7 +171,7 @@
 * **Bront**
   * **Ap Cost:** `4`
   * **Fatigue Cost:** `20` 
-  * **Damage:** `15 - 25`, `100%` Armor ignore, `0%` Armor Effectiveness, `Direct` Damage, `100%` Hit Chance
+  * **Damage:** `15 - 25`, `100%` Armor ignore, `0%` Armor Effectiveness, `Direct` Damage, `100%` Hit Chance, Cannot hit the head
   * **Target:** Targeted Attack, 5 Range. Attack chains to nearby enemies. Can Hit 2 Targets (+1 for every 15% Sign Intensity).
   * **Effect:** Does a negative morale check on enemies hit. Morale check starts at -15 Difficulty, and gets +1 for each point of sign intensity.
   * **Description:** Cast thunder upon your enemies, which chains to multiple ones, and can also frighten them
