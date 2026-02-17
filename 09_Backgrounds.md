@@ -223,7 +223,7 @@
 * **Hiring Cost (Base):** `400`
 * **Daily Cost:** `40`
 * **Excluded Traits:** Weasel, Templayer, Fear Undead, Fear Beasts, Fear Greenskins, Fear Nobles, Ailing, Swift, Clubfooted, Irrational, Hesitant, Loyal, Tiny, Fragile, Clumsy, Fainthearted, Craven, Bleeder, Dastard, Insecure, Asthmatic, Light, Frail, Seductive, Fear Mutants, Hate Mutants, Nyctphobia
-* **Starting Level:** `1 - 3`
+* **Starting Level:** `2 - 4`
 * **Camp Modifiers:**
    * Repair: `+20%`
    * Injuries: `+3%`
@@ -268,7 +268,7 @@
 | :--- | :--- | :---: | :---: | :---: |
 | <img width="30" height="30" alt="health" src="https://github.com/user-attachments/assets/9fe7c716-adac-48d0-9454-18dfba62c371" /> | `Hitpoints` | 64 | 78 | 71 |
 | <img width="30" height="30" alt="bravery" src="https://github.com/user-attachments/assets/002192e0-d251-4c60-843b-0d97970456e5" /> | `Resolve` | 33 | 46 | 40 |
-| <img width="30" height="30" alt="fatigue" src="https://github.com/user-attachments/assets/6d48a40d-f8e1-46db-94ea-1a4eafa0abfb" /> | `Fatigue` | 100| 115 | 107 |
+| <img width="30" height="30" alt="fatigue" src="https://github.com/user-attachments/assets/6d48a40d-f8e1-46db-94ea-1a4eafa0abfb" /> | `Fatigue` | 100 | 115 | 107 |
 | <img width="30" height="30" alt="melee_skill" src="https://github.com/user-attachments/assets/3dbdfa57-6739-4412-85b9-492f126e84d2" /> | `Melee Skill` | 57 | 71 | 64 |
 | <img width="30" height="30" alt="ranged_skill" src="https://github.com/user-attachments/assets/f9ace0ea-53e9-4912-8ef5-8e41eb1263f8" /> | `Ranged Skill` | 33 | 45 | 38 |
 | <img width="30" height="30" alt="melee_defense" src="https://github.com/user-attachments/assets/f8baa9b8-bda1-43b2-ba5d-75739674fcc1" /> | `Melee Defense` | 7 | 15 | 11 |
@@ -284,3 +284,74 @@
    * Starts with Unstable Mutant and Mad Traits
    * Starts with a random mutation, can get 2 more
    * Gets +10 Threat
+* **Additional Notes:**
+   * This background is exclusive to the "Mutants" origin, and may also appear on random company scenarios.
+
+## Caravan Guard
+<img width="120" height="130" alt="Screenshot_347" src="https://github.com/user-attachments/assets/caf9e7bd-a1fa-448d-acd9-41302a8da00f" />
+
+* **Description:** Caravan guards are used to long and exhausting travels, and can put up a fight too! (Can be decent on either melee or ranged)
+* **Hiring Cost (Base):** `125`
+* **Daily Cost:** `20`
+* **Excluded Traits:** Fear Beasts, Ailing, Night Blind, Clumsy, Dastard, Light, Seductive, Clubfooted, Gluttonous, Asthmatic, Fat, Unpredictable, Nyctophobia
+* **Starting Level:** `1 - 3`
+* **Camp Modifiers:**
+   * Scouting: `+20%`
+   * Repairing: `+20%`
+   * Gathering: `+30%`
+   * Training: `+10%`
+* **World Speed Modifiers:**
+   * Plains: `+1.5%`
+   * Swamps: `+2%`
+   * Forests: `+1%`
+   * Deserts: `+1%`
+   * Mountains: `+0.5%`
+   * Snow: `+0.5%`
+   * Tundra: `+0.5%`
+   * Steppe: `+1.5%`
+   * Farmlands: `+1%`
+* **Perk Groups:**
+   * Weapon
+     * Sword
+     * Spear
+     * Axe
+     * Polearm
+     * Shield
+     * Throwing
+     * Crossbow
+   * Defense
+     * Heavy Armor
+     * Medium Armor
+   * Traits
+     * Sturdy
+     * Organised
+     * Large
+     * Indestructible
+     * Fit
+   * Enemy (none)
+   * Class (none)
+   * Magic (none)
+* **Base Stats: (not accounting for traits, talents, and other factors)**
+
+| Icon | Stat | Min | Max | Average |
+| :--- | :--- | :---: | :---: | :---: |
+| <img width="30" height="30" alt="health" src="https://github.com/user-attachments/assets/9fe7c716-adac-48d0-9454-18dfba62c371" /> | `Hitpoints` | 60 | 74 | 67 |
+| <img width="30" height="30" alt="bravery" src="https://github.com/user-attachments/assets/002192e0-d251-4c60-843b-0d97970456e5" /> | `Resolve` | 34 | 48 | 41 |
+| <img width="30" height="30" alt="fatigue" src="https://github.com/user-attachments/assets/6d48a40d-f8e1-46db-94ea-1a4eafa0abfb" /> | `Fatigue` | 98 | 114 | 106 |
+| <img width="30" height="30" alt="melee_skill" src="https://github.com/user-attachments/assets/3dbdfa57-6739-4412-85b9-492f126e84d2" /> | `Melee Skill` | 51 | 66 | 57 |
+| <img width="30" height="30" alt="ranged_skill" src="https://github.com/user-attachments/assets/f9ace0ea-53e9-4912-8ef5-8e41eb1263f8" /> | `Ranged Skill` | 40 | 54 | 47 |
+| <img width="30" height="30" alt="melee_defense" src="https://github.com/user-attachments/assets/f8baa9b8-bda1-43b2-ba5d-75739674fcc1" /> | `Melee Defense` | 3 | 11 | 7 |
+| <img width="30" height="30" alt="ranged_defense" src="https://github.com/user-attachments/assets/a1da11ff-6619-47a9-a06b-dd0d87d3f237" /> | `Ranged Defense` | 3 | 10 | 6 |
+| <img width="30" height="30" alt="initiative" src="https://github.com/user-attachments/assets/d2a339b3-070f-4b9b-9764-fe11ed3e1526" /> | `Initiative` | 103 | 116 | 109 |
+
+* **Equipment**
+   * In general: 43% ranged, 57% Melee (28% xbow, 14% thrown. 28% melee 1h, 14% Melee 2h, 14% melee Polearm)
+   * Weapons can be: Militia Glaive, Goedendag, Falchion, Hand Axe, Throwing Axe, Crossbow + Bolts
+   * Also has a knife in the bag slot
+* **Armor**
+   * Starts with (~ 120 Head / ~ 165 Body Armor)
+* **Additional Effects:**
+   * Worn armor weights 10% less (calculated as a fatigue and initiative bonus)
+   * Damage against brigands increased by 5%
+* **Additional Notes:**
+   * This background is exclusive to the "Donkeys" origin, and may also appear on random company scenarios.
