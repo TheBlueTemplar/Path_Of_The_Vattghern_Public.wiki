@@ -1,7 +1,7 @@
 # PoV Origins
 *The mod includes a few different starting scenarios/origins, that offer an alternative game experience*
 
-# A New Company (PoV)
+## A New Company (PoV)
 <img width="384" height="256" alt="pov_new_company_origin" src="https://github.com/user-attachments/assets/94a4d217-a787-41b8-9c0b-2c29a027e303" />
 
 * **Description:** After years of bloodying your sword for meager pay, you\'ve saved enough crowns to start your very own mercenary company. With you are three experienced mercenaries with whom you\'ve fought side by side in the shieldwall before. Similar to the "A New Company" Scenario, tweaked for PoV and Legends, to offer more interactivity (the usual starting companions in the New Company scenario don't offer much camp or events interactivity).
@@ -37,7 +37,7 @@
    * 1 x Knife
    * 1 x Broken Throwing Net
 
-# Path of the Vatt'ghern
+## Path of the Vatt'ghern
 <img width="384" height="256" alt="pov_vattghern_origin" src="https://github.com/user-attachments/assets/264598a4-222c-4a2c-9d76-42eb4183f1b7" />
 
 * **Description:** You are a Vatt\'ghern, a professional beastslayer who has come to these lands with the ambition of establishing a new School! The challenges are many, as most view you and your kin as mutants, thus it will be hard to earn the people\'s trust, except for those who also fight against vicious beasts... **This Origin is meant to be a \"headstart\" into PoV, easing the players into the mod by immediately granting access into some of its mid-late game mechanics.**
@@ -85,7 +85,7 @@
 * **Additional Notes:**
    * Skips the first PoV Story Events (you already got a vattghern)
 
-# Lone Vatt\'ghern
+## Lone Vatt\'ghern
 <img width="384" height="256" alt="pov_solo_vattghern_origin" src="https://github.com/user-attachments/assets/a41063ef-64dc-478c-b09d-6b65d1ddef77" />
 
 * **Description:** You are an experienced Vatt\'ghern, a professional beastslayer who has come to these lands to further your craft! The challenges are many, as most view you and you as a vile mutant, thus it will be hard to earn the people\'s trust and favor, except for those who also fight against vicious beasts... **A combination of the main PoV Origin, with the vanilla lone wolf. Meant to be a \"PoV Flavored\" lone wolf scenario. More features planned about this for the future.**
@@ -114,3 +114,74 @@
    * 1 x Silvering Kit
 * **Additional Notes:**
    * Skips the first PoV Story Events (you already got a vattghern)
+
+## Mutants Scenario
+<img width="384" height="256" alt="pov_mutants_origin" src="https://github.com/user-attachments/assets/da5611ab-f018-4f58-b999-7da020416cbc" />
+
+* **Description:** The world is sick, and you are part of that sickness. You do not care, you have accepted it long ago. After conversing with a man of peculiar expertise, you have decided to set out in the world, together, to find like minded individuals, and get yourself what life did not grant you.
+* **Effects:**
+   * Start with an anatomist and two battle-ready mutants. Mutants in this origin do not have the penalties of the \"Unstable Mutations\" trait.
+   * Mutants, Anatomists, Alchemists, Taxidermists and Inventors can be found more frequently, and are cheaper to recruit and maintain. You can also find Forsaken, a background exclusive to this origin.
+   * You cannot get corpse drops. Instead, mutagen drop rate from enemy mutants is increased x2.5 . Enemy mutants appear 20% more often, and you deal 10% more damage to them. You also get 15% more loot. You can still create a Vatt\'ghern normally if you wish, but you will not get the guiding \"story\" events.
+   * Start hostile to a random northern and southern faction. Get 10% worse prices overall. All backgrounds for hire not mentioned above are more expensive.
+* **Difficulty:** `3`
+* **Start Renown:** `100`
+* **Starting Brothers:**
+   * Anatomist
+     * Gets bonus HP, Melee Skill, and Defenses
+     * Has the Bright trait
+   * Mutant
+     * Starts with Melee Equipment: Handaxe and Heater Shield
+     * Gets a bonus to melee skill, and defenses
+     * Talents: 2* Hitpoints, 2* Melee Defense, 2* Melee Skill
+   * Mutant
+     * Starts with Ranged Equipment: Crossbow + Bolts
+     * Gets a bonus to Ranged Skill, Defense and Initiative
+     * Talents: 2* Ranged Defense, 2* Initiative, 2* Ranged Skill
+* **Starting Items & Supplies:**
+   * Low Starting Money, Tools and Ammo. Mid Medicine
+   * 1 x Grains
+   * 1 x Mead
+   * 1 x Bread
+   * 1 x Knife
+   * 1 x Broken Throwing Net
+* **Additional Notes:**
+   * Skips most PoV Story Events
+   * Starts with a random Northern and Southern faction hostile
+   * High chance to find additional Mutant and Forsaken Recruits (the latter being an exclusive background to this origin)
+   * Lower chance to find anatomists, alchemists, taxidermists, inventors
+
+## Donkeys Scenario
+<img width="384" height="256" alt="pov_donkeys_origin" src="https://github.com/user-attachments/assets/7417f0b4-14bd-4ae1-bad2-8a56e84ce071" />
+
+* **Description:** After much deliberation, you understand that being a stablemaster simply was not your calling. Armed with your wit - and with the few better donkeys you did not sell - you decide to set out into the world.
+* **Effects:**
+   * Start with an eccentric merchant (your avatar, he must not die), and his 3 trusty donkeys. Donkeys get substantially buffed in this origin (+15% Hp, +10% Damage Resistance, +10% Melee Attack, +10% Resolve, -25% Food Consumed).
+   * Peddlers, caravan hands and donkeys will be cheaper to hire and maintain, and you can find more of them. Your experience and trusty \"steeds\" allow for slightly faster map movespeed. You can also find and recruit an exclusive background: caravan guards.
+   * Any other background will not want to bother joining your bizzare company and thus ask for much more money. You also cannot hire outlaws. You also start with lower tools and ammo.
+* **Difficulty:** `2`
+* **Start Renown:** `200`
+* **Starting Brothers:**
+   * Merchant
+     * Gets bonus HP, Melee & Ranged Skill, and Defenses
+     * Has the Seductive trait
+     * Also gets the Donkey Mutation
+     * Finally, has the player character trait. If he dies, game over
+   * 3 Donkeys
+     * They get various bonuses defenses and melee skill
+     * Start with different stars on stats that will prove helpful (HP, attack, def, fatigue)
+* **Starting Items & Supplies:**
+   * High starting money, medium Meds and Tools, Low Ammo
+   * 2 x Grains
+   * 1 x Mead
+   * 1 x Wine
+   * 1 x Bread
+   * 2 x Peat Bricks
+   * 1 x Salt
+   * 1 x Cloth Rolls
+   * 1 x Knife
+   * 1 x Broken Throwing Net
+* **Additional Notes:**
+   * High chance to find additional Caravan Guard recruits (an exclusive background to this origin)
+   * Chance to find peddlers, Donkeys and Caravan Hands
+   * Slight increase to world movespeed (2%)
